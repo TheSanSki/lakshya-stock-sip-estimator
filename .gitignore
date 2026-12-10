@@ -1,5 +1,25 @@
+# Python
 .venv/
+venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# OS / editor
 .DS_Store
 .env
+
+# Personal data lives outside the repo (~/.lakshya); never commit paths starting with ~
+~*
+/~/
+
+# Raw downloads: only the manifest and README are tracked
+data/raw/*
+!data/raw/manifest.json
+!data/raw/README.md
+!data/raw/labelled_headlines.csv
+
+# HTTP cache
+.cache/

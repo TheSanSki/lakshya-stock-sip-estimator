@@ -1,0 +1,9 @@
+# Daily job + planner build (GitHub Actions / local). Install CPU torch with:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch
+-r requirements-web.txt
+httpx==0.29.0
+feedparser==6.0.14
+yfinance==1.8.0
+arch==9.0.0
+scipy==1.18.1
+transformers>=4.40,<6
