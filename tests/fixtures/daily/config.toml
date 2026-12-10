@@ -1,0 +1,8 @@
+# SYNTHETIC local-mode config for the end-to-end test.
+[watchlist]
+benchmark = "^SYNIDX"
+stocks = ["SYNTHA", "SYNTHB", "SYNTHC", "SYNTHD"]
+
+[[watchlist.funds]]
+name = "SYNTHETIC INDEX FUND"
+scheme_code = "900001"

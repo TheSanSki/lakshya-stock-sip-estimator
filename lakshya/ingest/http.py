@@ -43,6 +43,7 @@ class CachedClient:
         self.min_interval = min_interval
         self.today = today
         self._last_request: dict[str, float] = {}
+        self._dead_hosts: set[str] = set()  # hosts that timed out or refused every retry: skip them for this run
         self._client = httpx.Client(
             headers={"User-Agent": USER_AGENT},
             timeout=timeout,
@@ -77,7 +78,11 @@ class CachedClient:
         path = self._cache_path(url)
         if use_cache and path.exists():
             return path.read_bytes()
+        host = urlparse(url).netloc
+        if host in self._dead_hosts:
+            raise FetchError(f"{host} was unreachable earlier in this run; skipped {url}")
         err: Exception | None = None
+        network_failure = False
         for attempt in range(self.retries):
             self._throttle(url)
             try:
@@ -94,8 +99,11 @@ class CachedClient:
                     break  # client errors (e.g. 403 block) are not retried
             except httpx.HTTPError as exc:
                 err = exc
+                network_failure = isinstance(exc, httpx.TransportError)
             if attempt < self.retries - 1:
                 time.sleep(self.backoff * (2**attempt))
+        if network_failure:
+            self._dead_hosts.add(host)
         log.warning("fetch failed: %s (%s)", url, err)
         raise FetchError(str(err)) from err
 

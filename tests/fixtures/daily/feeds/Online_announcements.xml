@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC fixture in the shape of NSE's announcements RSS. Companies and links are made up. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>NSE News - Latest Announcements</title>
+<link>https://example.invalid/</link>
+<description>Synthetic</description>
+<item>
+<title>Synthetic Alpha Limited</title>
+<link>https://example.invalid/corporate/SYNTHA_10122026101500_result.pdf</link>
+<description>Synthetic Alpha Limited has informed the Exchange about Financial Results |SUBJECT: Outcome of Board Meeting</description>
+<pubDate>10-Dec-2026 10:15:00</pubDate>
+</item>
+<item>
+<title>Synthetic Charlie Limited</title>
+<link>https://example.invalid/corporate/SYNTHC_08122026090000_agm.pdf</link>
+<description>Synthetic Charlie Limited has informed the Exchange about AGM</description>
+<pubDate>08-Dec-2026 09:00:00</pubDate>
+</item>
+<item>
+<title>Not On Watchlist Limited</title>
+<link>https://example.invalid/corporate/OTHERCO_10122026120000_x.pdf</link>
+<description>Other company update</description>
+<pubDate>10-Dec-2026 12:00:00</pubDate>
+</item>
+</channel>
+</rss>

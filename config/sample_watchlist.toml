@@ -1,0 +1,20 @@
+# Public sample watchlist (section 2). Large NIFTY 50 stocks plus three funds used as examples of the monitor.
+# Listing here is NOT a recommendation. Fund scheme codes were verified against api.mfapi.in on 2026-12-11.
+[watchlist]
+benchmark = "^NSEI"
+stocks = [
+  "RELIANCE", "HDFCBANK", "ICICIBANK", "INFY", "TCS", "BHARTIARTL",
+  "ITC", "SBIN", "LT", "HINDUNILVR", "KOTAKBANK", "AXISBANK",
+]
+
+[[watchlist.funds]]
+name = "UTI Nifty 50 Index Fund - Regular Plan - Growth"
+scheme_code = "100822"
+
+[[watchlist.funds]]
+name = "ICICI Prudential Short Term Fund - Regular Plan - Growth"
+scheme_code = "101758"
+
+[[watchlist.funds]]
+name = "HDFC Liquid Fund - Regular Plan - Growth Option"
+scheme_code = "100868"

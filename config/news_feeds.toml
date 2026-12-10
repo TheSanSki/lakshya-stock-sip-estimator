@@ -1,0 +1,24 @@
+# Feed list. NSE feeds were copied by hand from https://www.nseindia.com/rss-feed on 2026-12-11.
+# NSE: official RSS feeds; scraping NSE web pages is not permitted (NSE circular, 2020) and is never done.
+
+[[nse]]
+feed = "announcements"
+url = "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"
+
+[[nse]]
+feed = "financial_results"
+url = "https://nsearchives.nseindia.com/content/RSS/Financial_Results.xml"
+
+[[nse]]
+feed = "board_meetings"
+url = "https://nsearchives.nseindia.com/content/RSS/Board_Meetings.xml"
+
+[[nse]]
+feed = "insider_trading"
+url = "https://nsearchives.nseindia.com/content/RSS/InsiderTrading.xml"
+
+[[nse]]
+feed = "corporate_actions"
+url = "https://nsearchives.nseindia.com/content/RSS/Corporate_action.xml"
+
+# Publisher feeds (headline + link only) are added in phase 3.
