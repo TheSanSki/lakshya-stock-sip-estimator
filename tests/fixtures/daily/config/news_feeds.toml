@@ -1,0 +1,68 @@
+# Feed list. NSE feeds were copied by hand from https://www.nseindia.com/rss-feed on 2026-12-11.
+# NSE: official RSS feeds; scraping NSE web pages is not permitted (NSE circular, 2020) and is never done.
+
+[[nse]]
+feed = "announcements"
+url = "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"
+
+[[nse]]
+feed = "financial_results"
+url = "https://nsearchives.nseindia.com/content/RSS/Financial_Results.xml"
+
+[[nse]]
+feed = "board_meetings"
+url = "https://nsearchives.nseindia.com/content/RSS/Board_Meetings.xml"
+
+[[nse]]
+feed = "insider_trading"
+url = "https://nsearchives.nseindia.com/content/RSS/InsiderTrading.xml"
+
+[[nse]]
+feed = "corporate_actions"
+url = "https://nsearchives.nseindia.com/content/RSS/Corporate_action.xml"
+
+
+
+# Publisher feeds: business/markets sections of major Indian outlets. Only the headline and link are stored.
+# Each was fetched successfully on 2026-12-11. 'terms' is the publisher's RSS page; the owner should read each one
+# before the public deployment (see docs/DATA.md). Business Standard was excluded: its feeds returned HTTP 403.
+
+[[publisher]]
+name = "The Economic Times"
+url = "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"
+terms = "https://economictimes.indiatimes.com/rss.cms"
+
+[[publisher]]
+name = "The Economic Times"
+url = "https://economictimes.indiatimes.com/markets/stocks/news/rssfeeds/2146842.cms"
+terms = "https://economictimes.indiatimes.com/rss.cms"
+
+[[publisher]]
+name = "Moneycontrol"
+url = "https://www.moneycontrol.com/rss/business.xml"
+terms = "https://www.moneycontrol.com/rss/"
+
+[[publisher]]
+name = "Moneycontrol"
+url = "https://www.moneycontrol.com/rss/marketreports.xml"
+terms = "https://www.moneycontrol.com/rss/"
+
+[[publisher]]
+name = "Mint"
+url = "https://www.livemint.com/rss/markets"
+terms = "https://www.livemint.com/rss"
+
+[[publisher]]
+name = "Mint"
+url = "https://www.livemint.com/rss/companies"
+terms = "https://www.livemint.com/rss"
+
+[[publisher]]
+name = "The Hindu BusinessLine"
+url = "https://www.thehindubusinessline.com/markets/feeder/default.rss"
+terms = "https://www.thehindubusinessline.com/rssfeeds/"
+
+[[publisher]]
+name = "The Hindu BusinessLine"
+url = "https://www.thehindubusinessline.com/companies/feeder/default.rss"
+terms = "https://www.thehindubusinessline.com/rssfeeds/"

@@ -17,6 +17,8 @@ def local_env(tmp_path, monkeypatch):
     home.mkdir()
     shutil.copy(FIX / "config.toml", home / "config.toml")
     monkeypatch.setenv("LAKSHYA_HOME", str(home))
+    monkeypatch.setenv("LAKSHYA_CONFIG_DIR", str(FIX / "config"))
+    monkeypatch.setenv("LAKSHYA_RAW_DIR", str(FIX / "raw"))
     monkeypatch.setenv("LAKSHYA_MODE", "public")
     monkeypatch.delenv("LAKSHYA_STORE_DIR", raising=False)
     return home
@@ -36,6 +38,18 @@ def test_daily_job_end_to_end(local_env):
     assert [a["symbol"] for a in dig["alerts"]] == ["SYNTHA"]
     assert dig["funds"][0]["name"] == "SYNTHETIC INDEX FUND"
     assert {a["symbol"] for a in dig["announcements"]} == {"SYNTHA", "SYNTHC"}
+
+    news = store.read_jsonl(st / "news" / "2026-12.jsonl")
+    assert {tuple(n["symbols"]) for n in news} == {("SYNTHA",), ("SYNTHB",)}  # the unrelated headline is dropped
+    alpha = [n for n in news if n["symbols"] == ["SYNTHA"]]
+    assert len(alpha) == 2 and len({n["cluster_id"] for n in alpha}) == 1  # ET + Google News copy = one story
+    rep = next(n for n in alpha if n["id"] == n["cluster_id"])
+    assert rep["source"] == "Synthetic Mint"  # earliest headline represents the cluster; publisher credited
+    assert all("description" not in n and "body" not in n for n in news)
+    bravo = next(n for n in news if n["symbols"] == ["SYNTHB"])
+    assert bravo["lex_score"] < 0  # (0 pos - 2 neg) / 3
+    assert set(news[0]) >= {"id", "published_at", "source", "title", "link", "symbols", "cluster_id", "score", "label"}
+    assert any(e["type"] == "news" for e in syn_a["explanations"])
     status = store.read_status(st)["sources"]
     assert all(status[k]["ok"] for k in ("prices", "funds", "announcements", "alerts", "digest"))
 

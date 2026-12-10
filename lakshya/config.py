@@ -7,7 +7,7 @@ Two modes:
   ``~/.lakshya/store`` and enables Google News RSS.
 
 Environment overrides (used by tests): ``LAKSHYA_STORE_DIR``, ``LAKSHYA_PLANNER_DIR``, ``LAKSHYA_HOME``,
-``LAKSHYA_CACHE_DIR``.
+``LAKSHYA_CACHE_DIR``, ``LAKSHYA_CONFIG_DIR``, ``LAKSHYA_RAW_DIR``.
 """
 
 from __future__ import annotations
@@ -71,8 +71,8 @@ def get_settings(mode: str | None = None) -> Settings:
     return Settings(
         mode=mode,
         root=ROOT,
-        config_dir=ROOT / "config",
-        raw_dir=ROOT / "data" / "raw",
+        config_dir=Path(os.environ.get("LAKSHYA_CONFIG_DIR", ROOT / "config")),
+        raw_dir=Path(os.environ.get("LAKSHYA_RAW_DIR", ROOT / "data" / "raw")),
         planner_dir=Path(os.environ.get("LAKSHYA_PLANNER_DIR", ROOT / "data" / "planner")),
         store_dir=Path(os.environ.get("LAKSHYA_STORE_DIR", default_store)),
         cache_dir=Path(os.environ.get("LAKSHYA_CACHE_DIR", ROOT / ".cache" / "http")),

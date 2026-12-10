@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC fixture in the shape of a publisher RSS feed. Headlines and links are made up. -->
+<rss version="2.0"><channel><title>Synthetic Markets</title><link>https://example.invalid/</link><description>Synthetic</description>
+<item><title>Synthetic Alpha Q3 profit jumps 40%, beats estimates</title><link>https://example.invalid/news/1</link><pubDate>Thu, 10 Dec 2026 09:30:00 +0530</pubDate><description>body text that must not be stored</description></item>
+<item><title>Synthetic Bravo announces plant shutdown after fire, loss feared</title><link>https://example.invalid/news/2</link><pubDate>Thu, 10 Dec 2026 11:00:00 +0530</pubDate></item>
+<item><title>Monsoon session of parliament to begin next week</title><link>https://example.invalid/news/3</link><pubDate>Thu, 10 Dec 2026 08:00:00 +0530</pubDate></item>
+</channel></rss>

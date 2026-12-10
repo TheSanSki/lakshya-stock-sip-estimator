@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC fixture in the shape of a Google News RSS search feed (local mode only). -->
+<rss version="2.0"><channel><title>Synthetic search</title><link>https://example.invalid/</link><description>Synthetic</description>
+<item><title>Synthetic Alpha Q3 profit jumps 40%, beats estimates - Synthetic Mint</title><link>https://example.invalid/g/1</link><pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate><source url="https://example.invalid">Synthetic Mint</source></item>
+</channel></rss>
