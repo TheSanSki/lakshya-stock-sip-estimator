@@ -240,7 +240,17 @@ def step_digest(ctx: Context) -> str:
     return f"digest for {ctx.day}"
 
 
-STEPS = [step_prices, step_funds, step_announcements, step_news, step_alerts, step_explanations, step_digest]
+STEPS = [
+    step_prices,
+    step_funds,
+    step_announcements,
+    step_news,
+    step_alerts,
+    step_explanations,
+    step_lab,
+    step_goals,
+    step_digest,
+]
 
 
 def run(ctx: Context) -> int:

@@ -29,6 +29,54 @@
    "retrieved": "2026-12-11",
    "terms": "mfapi.in: free public API serving AMFI NAV data",
    "path": null
+  },
+  {
+   "name": "CPI Combined General, base 2024=100 (MoSPI)",
+   "source_url": "https://esankhyiki.mospi.gov.in/",
+   "retrieved": null,
+   "terms": "Government of India open data; credit MoSPI",
+   "path": "data/raw/cpi/cpi_2024.csv",
+   "status": "MANUAL DOWNLOAD REQUIRED: not served by the MoSPI API endpoint used for base 2012 (checked 2026-12-11). Needed for months from Jan 2026."
+  },
+  {
+   "name": "CPI-IW, All-India (Labour Bureau), proxy for months before 2011",
+   "source_url": "https://labourbureau.gov.in/",
+   "retrieved": null,
+   "terms": "Government of India; credit Labour Bureau",
+   "path": "data/raw/cpi/cpi_iw.csv",
+   "status": "MANUAL DOWNLOAD REQUIRED: would extend the planner table back to 2006 (fund NAVs start Apr 2006)."
+  },
+  {
+   "name": "NSE equity list (EQUITY_L.csv)",
+   "source_url": "https://www.nseindia.com/market-data/securities-available-for-trading",
+   "retrieved": null,
+   "terms": "NSE website terms; download by hand in a browser, never by script",
+   "path": "data/raw/EQUITY_L.csv",
+   "status": "MANUAL DOWNLOAD REQUIRED: seeds config/aliases.csv via python -m lakshya.news.entities --seed-nse"
+  },
+  {
+   "name": "Loughran-McDonald Master Dictionary",
+   "source_url": "https://sraf.nd.edu/loughranmcdonald-master-dictionary/",
+   "retrieved": null,
+   "terms": "Free for academic / non-commercial use; see the page",
+   "path": "data/raw/lm/LoughranMcDonald_MasterDictionary.csv",
+   "status": "MANUAL DOWNLOAD REQUIRED: lexicon baseline is skipped until present."
+  },
+  {
+   "name": "SEntFiN 1.0 (headlines + entity database)",
+   "source_url": "https://github.com/pyRis/SEntFiN",
+   "retrieved": null,
+   "terms": "UNVERIFIED: no licence could be confirmed on 2026-12-11",
+   "path": null,
+   "status": "NOT DOWNLOADED: licence unverified (docs/DECISIONS.md)."
+  },
+  {
+   "name": "Owner-labelled headlines (sentiment evaluation)",
+   "source_url": null,
+   "retrieved": null,
+   "terms": "Owner's own labels",
+   "path": "data/raw/labelled_headlines.csv",
+   "status": "TEMPLATE ONLY: owner labels 200 recent headlines (data/raw/README.md)."
   }
  ]
 }

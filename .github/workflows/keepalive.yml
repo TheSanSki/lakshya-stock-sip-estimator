@@ -1,0 +1,23 @@
+name: keepalive
+# Scheduled workflows are disabled after 60 days without repository activity. The daily data commit keeps the repo
+# active; this monthly check fails loudly if that has stopped (data older than 7 days).
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if data/store/status.json is older than 7 days
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          from datetime import datetime, timezone, timedelta
+          s = json.load(open("data/store/status.json"))
+          last = datetime.fromisoformat(s["updated_at"])
+          age = datetime.now(timezone.utc) - last
+          print(f"last data update {last.isoformat()} ({age.days} days ago)")
+          sys.exit(1 if age > timedelta(days=7) else 0)
+          PY

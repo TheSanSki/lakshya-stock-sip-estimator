@@ -1,4 +1,4 @@
-/* Shared helpers. No innerHTML with data: everything is built with textContent. */
+/* Shared helpers. Data is only ever inserted with textContent / createElement, never as HTML. */
 "use strict";
 
 const L = (window.Lakshya = {});
@@ -77,3 +77,6 @@ document.addEventListener("DOMContentLoaded", async function () {
     if (p && p.last_success) slot.textContent = "Prices last updated: " + L.fmtTime(p.last_success) + ".";
   } catch (e) { /* status is optional */ }
 });
+
+/* Charts get taller on narrow screens so the legend doesn't crush the plot. */
+L.aspect = () => (window.innerWidth < 600 ? 0.8 : 1.8);

@@ -6,3 +6,15 @@ stocks = ["SYNTHA", "SYNTHB", "SYNTHC", "SYNTHD"]
 [[watchlist.funds]]
 name = "SYNTHETIC INDEX FUND"
 scheme_code = "900001"
+
+[[goals]]
+name = "SYNTHETIC goal"
+goal_today = 2000000
+goal_year = 2036
+sip_month1 = 10000
+step_up = 0.05
+w_equity = 0.7
+holdings = [
+  { scheme_code = "900001", units = 1000 },
+  { symbol = "SYNTHA", quantity = 50 },
+]

@@ -80,3 +80,8 @@ def calibration() -> dict:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
     cal["label"] = PROJECTION_LABEL
     return cal
+
+
+@router.get("/plan/meta")
+def plan_meta() -> dict:
+    return _data_info(_data())

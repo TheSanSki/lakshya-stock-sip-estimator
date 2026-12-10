@@ -35,7 +35,7 @@
       { label: "25th percentile", data: p.p25, borderColor: "rgba(31,95,168,.5)", borderWidth: 1, pointRadius: 0, fill: false },
       { label: "Middle 50% of futures (25th–75th percentile)", data: p.p75, borderColor: "rgba(31,95,168,.5)", borderWidth: 1, pointRadius: 0, backgroundColor: "rgba(31,95,168,.25)", fill: 2 },
       { label: "Median future", data: p.p50, borderColor: accent, borderWidth: 3, pointRadius: 2, fill: false },
-      { label: res.fixed_rate.label + " (dashed)", data: res.fixed_rate.values, borderColor: "#b4570b", borderDash: [8, 5], borderWidth: 2, pointRadius: 0, fill: false },
+      { label: res.fixed_rate.label, data: res.fixed_rate.values, borderColor: "#b4570b", borderDash: [8, 5], borderWidth: 2, pointRadius: 0, fill: false },
       { label: "Your goal (dotted)", data: res.years.map(() => goal), borderColor: "#333", borderDash: [2, 4], borderWidth: 2, pointRadius: 0, fill: false },
     ];
     if (chart) chart.destroy();
@@ -43,7 +43,7 @@
       type: "line",
       data: { labels, datasets: ds },
       options: {
-        responsive: true, maintainAspectRatio: true, aspectRatio: 1.8, animation: false,
+        responsive: true, maintainAspectRatio: true, aspectRatio: L.aspect(), animation: false,
         interaction: { mode: "index", intersect: false },
         scales: { y: { title: { display: true, text: "Today's rupees" }, ticks: { callback: (v) => L.inrWords(v) } } },
         plugins: {

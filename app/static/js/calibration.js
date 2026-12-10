@@ -36,7 +36,7 @@
         ],
       },
       options: {
-        animation: false, aspectRatio: 1.8,
+        animation: false, aspectRatio: L.aspect(),
         scales: {
           x: { stacked: true, title: { display: true, text: "Real final value per rupee invested" } },
           y: { stacked: true, title: { display: true, text: "Number of real SIPs" }, ticks: { precision: 0 } },

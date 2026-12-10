@@ -35,6 +35,13 @@ async def security_headers(request: Request, call_next):
     response.headers["Content-Security-Policy"] = CSP
     response.headers["X-Content-Type-Options"] = "nosniff"
     response.headers["Referrer-Policy"] = "no-referrer"
+    path = request.url.path
+    if path.startswith("/static/vendor/"):
+        response.headers["Cache-Control"] = "public, max-age=604800"
+    elif not path.startswith("/api/"):
+        response.headers["Cache-Control"] = "no-cache"  # revalidate (ETag) so a deploy is picked up at once
+    else:
+        response.headers["Cache-Control"] = "no-store"
     return response
 
 

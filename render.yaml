@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: lakshya
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-web.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: LAKSHYA_MODE
+        value: public
+      - key: PYTHON_VERSION
+        value: 3.12.7

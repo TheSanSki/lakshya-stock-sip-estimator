@@ -1,0 +1,21 @@
+{
+ "groups": [],
+ "n_events": 0,
+ "windows": {
+  "estimation": [
+   -250,
+   -30
+  ],
+  "event": [
+   -1,
+   5
+  ],
+  "placebo": [
+   -10,
+   -2
+  ]
+ },
+ "generated_at": "2026-12-10T19:06:32+00:00",
+ "data_from": "2025-04-21",
+ "data_to": "2026-12-09"
+}

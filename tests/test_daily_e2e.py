@@ -21,6 +21,8 @@ def local_env(tmp_path, monkeypatch):
     monkeypatch.setenv("LAKSHYA_RAW_DIR", str(FIX / "raw"))
     monkeypatch.setenv("LAKSHYA_MODE", "public")
     monkeypatch.delenv("LAKSHYA_STORE_DIR", raising=False)
+    # No network in tests: the FinBERT model is exercised only by the slow test.
+    monkeypatch.setattr("lakshya.news.sentiment.available", lambda: False)
     return home
 
 
@@ -51,7 +53,12 @@ def test_daily_job_end_to_end(local_env):
     assert set(news[0]) >= {"id", "published_at", "source", "title", "link", "symbols", "cluster_id", "score", "label"}
     assert any(e["type"] == "news" for e in syn_a["explanations"])
     status = store.read_status(st)["sources"]
-    assert all(status[k]["ok"] for k in ("prices", "funds", "announcements", "alerts", "digest"))
+    assert all(status[k]["ok"] for k in ("prices", "funds", "announcements", "news", "alerts", "lab", "digest"))
+
+    lab = store.read_json(st / "lab" / "summary.json")
+    assert "groups" in lab and lab["n_events"] >= 0
+    goals = dig["goals"]["goals"]
+    assert goals[0]["name"] == "SYNTHETIC goal" and goals[0]["corpus"] > 0 and 0 <= goals[0]["probability"] <= 1
 
     # second run is idempotent (dedupe) and still succeeds
     assert daily.main(["--local", "--fixtures", str(FIX), "--today", "2026-12-10"]) == 0
