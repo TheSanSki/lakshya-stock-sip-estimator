@@ -2,6 +2,8 @@
 # Listing here is NOT a recommendation. Fund scheme codes were verified against api.mfapi.in on 2026-12-11.
 [watchlist]
 benchmark = "^NSEI"
+# Index charts on the dashboard (end-of-day): NIFTY 50 and BSE SENSEX.
+indices = ["^NSEI", "^BSESN"]
 stocks = [
   "RELIANCE", "HDFCBANK", "ICICIBANK", "INFY", "TCS", "BHARTIARTL",
   "ITC", "SBIN", "LT", "HINDUNILVR", "KOTAKBANK", "AXISBANK",

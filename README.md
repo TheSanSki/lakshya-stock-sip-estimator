@@ -12,7 +12,9 @@ and has no accounts.
    checks the simulated range against every real 10-year SIP in the data.
 2. **Watchlist monitor.** A daily digest of what was *statistically unusual* for each watched stock or fund, after
    removing the market's move, with the matching NSE announcement or headlines alongside.
-3. **Insights lab.** An event study, on data Lakshya collects itself, of whether headline tone was followed by unusual
+3. **Market overview.** End-of-day NIFTY 50 and BSE SENSEX charts (candles or line, 1M–ALL), refreshed by the daily
+   job after the market closes. Not live prices.
+4. **Insights lab.** An event study, on data Lakshya collects itself, of whether headline tone was followed by unusual
    returns. It reports the sample size, and "no effect" is a valid answer.
 
 ## What's new
@@ -51,7 +53,8 @@ Sources ──► Daily job (GitHub Actions, 19:00 IST weekdays) ──► data/
 ```
 
 - `lakshya/`: the Python package (ingest, planner, monitor, news, lab, store, jobs)
-- `app/`: the FastAPI app (read-only) and plain HTML/CSS/JS pages, with Chart.js vendored
+- `app/`: the FastAPI app (read-only) and plain HTML/CSS/JS pages, with Chart.js vendored. The page shells come from
+  `tools/build_pages.py` (edit it, then run `python tools/build_pages.py app/static`).
 - `data/planner/`: the planner table built from real data; `data/store/`: the daily job's output
 - `docs/METHODS.md` (every formula), `docs/DATA.md` (every source), `docs/DECISIONS.md` (deviations from the spec)
 - `data/raw/manifest.json`: every downloaded dataset with source, date and terms

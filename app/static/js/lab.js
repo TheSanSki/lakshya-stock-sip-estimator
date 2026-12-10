@@ -28,7 +28,7 @@
       box.appendChild(L.el("article", { class: "item" }, parts));
     }
     if (!ready.length) return;
-    const palette = ["#1f5fa8", "#a3271d", "#0f7b6c", "#b4570b", "#5b3a9e"];
+    const palette = ["#8ea6ff", "#f6465d", "#16c784", "#f5a524", "#c084fc"];
     const dashes = [[], [8, 4], [2, 3], [12, 3, 2, 3], [4, 4]];
     const ds = [];
     ready.forEach((g, i) => {

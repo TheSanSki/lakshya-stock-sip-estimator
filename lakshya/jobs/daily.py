@@ -87,7 +87,7 @@ def step(name: str, source: str | None = None):
 @step("prices", "prices")
 def step_prices(ctx: Context) -> str:
     existing = store.read_prices(ctx.settings.store_dir)
-    symbols = ctx.watchlist.stocks + [ctx.watchlist.benchmark]
+    symbols = list(dict.fromkeys(ctx.watchlist.stocks + [ctx.watchlist.benchmark] + ctx.watchlist.indices))
     have = set(existing["symbol"]) if not existing.empty else set()
     if existing.empty or not set(symbols) <= have:
         start = ctx.today - timedelta(days=FIRST_RUN_DAYS)

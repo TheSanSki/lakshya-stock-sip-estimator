@@ -68,14 +68,46 @@ L.fmtTime = function (iso) {
   return isNaN(d) ? iso : d.toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kolkata" }) + " IST";
 };
 
+L.num = (v, d) => Number(v).toLocaleString("en-IN", { minimumFractionDigits: d === undefined ? 2 : d, maximumFractionDigits: d === undefined ? 2 : d });
+/* Signed change with an arrow, so colour is never the only cue. */
+L.changeText = (chg, pct) => (chg >= 0 ? "▲ +" : "▼ −") + L.num(Math.abs(chg)) + " (" + (pct >= 0 ? "+" : "−") + Math.abs(pct).toFixed(2) + "%)";
+L.changeClass = (chg) => (chg >= 0 ? "chg up" : "chg down");
+
+/* Index data is shared by the top ticker and the overview page: fetch it once per page. */
+let indicesPromise = null;
+L.indices = () => (indicesPromise = indicesPromise || L.getJSON("/api/indices"));
+
+/* Dark theme for Chart.js charts. */
+if (window.Chart) {
+  Chart.defaults.color = "#8f93ad";
+  Chart.defaults.borderColor = "rgba(255,255,255,0.07)";
+  Chart.defaults.font.family = getComputedStyle(document.documentElement).getPropertyValue("--font") || "system-ui";
+}
+
 document.addEventListener("DOMContentLoaded", async function () {
-  const slot = document.getElementById("last-updated");
-  if (!slot) return;
+  const toggle = document.querySelector(".menu-toggle");
+  if (toggle) {
+    toggle.addEventListener("click", () => {
+      const open = document.getElementById("sidebar").classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+  }
+  const ticker = document.getElementById("ticker");
+  const meta = document.getElementById("last-updated");
   try {
-    const s = await L.getJSON("/api/status");
-    const p = (s.sources || {}).prices;
-    if (p && p.last_success) slot.textContent = "Prices last updated: " + L.fmtTime(p.last_success) + ".";
-  } catch (e) { /* status is optional */ }
+    const d = await L.indices();
+    for (const ix of d.indices) {
+      const s = ix.summary;
+      ticker.appendChild(L.el("li", null, [
+        L.el("span", { class: "t-name", text: ix.name }),
+        L.el("span", { class: "t-val", text: L.num(s.close) }),
+        s.change !== undefined ? L.el("span", { class: L.changeClass(s.change), text: L.changeText(s.change, s.change_pct) }) : null,
+      ]));
+    }
+    if (meta) meta.textContent = "End of day " + d.indices[0].summary.date + (d.stale ? " · latest refresh failed" : "");
+  } catch (e) {
+    if (meta) meta.textContent = "Index data not available yet";
+  }
 });
 
 /* Charts get taller on narrow screens so the legend doesn't crush the plot. */

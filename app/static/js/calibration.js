@@ -30,9 +30,9 @@
       data: {
         labels,
         datasets: [
-          { type: "bar", label: "Real outcomes inside the simulated range", data: inside, backgroundColor: "rgba(15,123,108,.8)", stack: "r", yAxisID: "y" },
-          { type: "bar", label: "Real outcomes outside the simulated range", data: outside, backgroundColor: "rgba(163,39,29,.55)", borderColor: "#a3271d", borderWidth: 2, stack: "r", yAxisID: "y" },
-          { type: "line", label: "Simulated futures (share, right axis)", data: cal.histogram.simulated_share, borderColor: "#1f5fa8", pointRadius: 0, borderWidth: 2, yAxisID: "y2" },
+          { type: "bar", label: "Real outcomes inside the simulated range", data: inside, backgroundColor: "rgba(22,199,132,.8)", stack: "r", yAxisID: "y" },
+          { type: "bar", label: "Real outcomes outside the simulated range", data: outside, backgroundColor: "rgba(246,70,93,.45)", borderColor: "#f6465d", borderWidth: 2, stack: "r", yAxisID: "y" },
+          { type: "line", label: "Simulated futures (share, right axis)", data: cal.histogram.simulated_share, borderColor: "#8ea6ff", pointRadius: 0, borderWidth: 2, yAxisID: "y2" },
         ],
       },
       options: {

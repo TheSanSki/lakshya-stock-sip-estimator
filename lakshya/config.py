@@ -25,6 +25,10 @@ DISCLAIMER = (
     "Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. "
     "Past performance does not indicate future results."
 )
+# Market indices shown on the dashboard (end-of-day bars from the daily job).
+INDEX_NAMES = {"^NSEI": "NIFTY 50", "^BSESN": "BSE SENSEX"}
+DEFAULT_INDICES = ("^NSEI", "^BSESN")
+
 PROJECTION_LABEL = "Based on past data. Not a prediction or a guarantee."
 
 
@@ -39,6 +43,7 @@ class Watchlist:
     stocks: list[str] = field(default_factory=list)
     funds: list[Fund] = field(default_factory=list)
     benchmark: str = "^NSEI"
+    indices: list[str] = field(default_factory=lambda: list(DEFAULT_INDICES))
 
 
 @dataclass(frozen=True)
@@ -87,6 +92,7 @@ def _parse_watchlist(data: dict) -> Watchlist:
         stocks=[s.strip().upper() for s in wl.get("stocks", [])],
         funds=funds,
         benchmark=wl.get("benchmark", "^NSEI"),
+        indices=list(wl.get("indices", DEFAULT_INDICES)),
     )
 
 

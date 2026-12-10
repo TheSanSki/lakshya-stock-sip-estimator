@@ -8,7 +8,7 @@ from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from app import routes_digest, routes_lab, routes_planner
+from app import routes_digest, routes_lab, routes_market, routes_planner
 from lakshya import store
 from lakshya.config import DISCLAIMER, get_settings
 
@@ -59,6 +59,7 @@ app.mount("/static", StaticFiles(directory=STATIC), name="static")
 app.include_router(routes_planner.router)
 app.include_router(routes_digest.router)
 app.include_router(routes_lab.router)
+app.include_router(routes_market.router)
 
 
 @app.get("/healthz")

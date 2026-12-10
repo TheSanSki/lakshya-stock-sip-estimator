@@ -23,20 +23,19 @@
     return null;
   }
 
-  function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
 
   function drawFan(res, goal) {
     const labels = res.years.map((y) => "Year " + y);
     const p = res.percentiles;
-    const accent = cssVar("--accent") || "#1f5fa8";
+    const accent = "#8ea6ff";
     const ds = [
-      { label: "10th percentile", data: p.p10, borderColor: "rgba(31,95,168,.35)", borderWidth: 1, pointRadius: 0, fill: false },
-      { label: "Middle 80% of futures (10th–90th percentile)", data: p.p90, borderColor: "rgba(31,95,168,.35)", borderWidth: 1, pointRadius: 0, backgroundColor: "rgba(31,95,168,.13)", fill: 0 },
-      { label: "25th percentile", data: p.p25, borderColor: "rgba(31,95,168,.5)", borderWidth: 1, pointRadius: 0, fill: false },
-      { label: "Middle 50% of futures (25th–75th percentile)", data: p.p75, borderColor: "rgba(31,95,168,.5)", borderWidth: 1, pointRadius: 0, backgroundColor: "rgba(31,95,168,.25)", fill: 2 },
+      { label: "10th percentile", data: p.p10, borderColor: "rgba(110,140,255,.45)", borderWidth: 1, pointRadius: 0, fill: false },
+      { label: "Middle 80% of futures (10th–90th percentile)", data: p.p90, borderColor: "rgba(110,140,255,.45)", borderWidth: 1, pointRadius: 0, backgroundColor: "rgba(110,140,255,.14)", fill: 0 },
+      { label: "25th percentile", data: p.p25, borderColor: "rgba(110,140,255,.6)", borderWidth: 1, pointRadius: 0, fill: false },
+      { label: "Middle 50% of futures (25th–75th percentile)", data: p.p75, borderColor: "rgba(110,140,255,.6)", borderWidth: 1, pointRadius: 0, backgroundColor: "rgba(110,140,255,.3)", fill: 2 },
       { label: "Median future", data: p.p50, borderColor: accent, borderWidth: 3, pointRadius: 2, fill: false },
-      { label: res.fixed_rate.label, data: res.fixed_rate.values, borderColor: "#b4570b", borderDash: [8, 5], borderWidth: 2, pointRadius: 0, fill: false },
-      { label: "Your goal (dotted)", data: res.years.map(() => goal), borderColor: "#333", borderDash: [2, 4], borderWidth: 2, pointRadius: 0, fill: false },
+      { label: res.fixed_rate.label, data: res.fixed_rate.values, borderColor: "#f5a524", borderDash: [8, 5], borderWidth: 2, pointRadius: 0, fill: false },
+      { label: "Your goal (dotted)", data: res.years.map(() => goal), borderColor: "#e8eaf4", borderDash: [2, 4], borderWidth: 2, pointRadius: 0, fill: false },
     ];
     if (chart) chart.destroy();
     chart = new Chart($("fan"), {

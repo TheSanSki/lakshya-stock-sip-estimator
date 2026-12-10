@@ -48,6 +48,14 @@ def test_pages_and_apis(fixture_store):
     assert d["alerts"][0]["symbol"] == "SYNTHA"
     assert {"r", "AR", "z", "explanations"} <= set(d["alerts"][0])
 
+    idx = c.get("/api/indices").json()
+    assert [i["symbol"] for i in idx["indices"]] == ["^SYNIDX"]
+    first = idx["indices"][0]
+    assert {"date", "open", "high", "low", "close"} <= set(first["bars"][-1])
+    summ = first["summary"]
+    assert summ["date"] == "2026-12-10" and summ["low_52w"] <= summ["close"] <= summ["high_52w"]
+    assert "change_pct" in summ and "Not live" in idx["note"]
+
     lab = c.get("/api/lab").json()
     assert {"groups", "n_events", "windows"} <= set(lab)
 
@@ -65,6 +73,7 @@ def test_missing_data_returns_503(tmp_path, monkeypatch):
     c = TestClient(app)
     assert c.get("/api/digest").status_code == 503
     assert c.get("/api/lab").status_code == 503
+    assert c.get("/api/indices").status_code == 503
     assert c.get("/api/status").status_code == 200
 
 

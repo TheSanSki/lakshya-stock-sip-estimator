@@ -1,6 +1,7 @@
 # SYNTHETIC local-mode config for the end-to-end test.
 [watchlist]
 benchmark = "^SYNIDX"
+indices = ["^SYNIDX"]
 stocks = ["SYNTHA", "SYNTHB", "SYNTHC", "SYNTHD"]
 
 [[watchlist.funds]]
