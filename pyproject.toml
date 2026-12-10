@@ -10,12 +10,13 @@ requires-python = ">=3.12,<3.13"
 include = ["lakshya*", "app*"]
 
 [tool.ruff]
-line-length = 110
+line-length = 120
 target-version = "py312"
 extend-exclude = ["notebooks"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]  # ruff format handles wrapping
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

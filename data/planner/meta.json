@@ -1,0 +1,37 @@
+{
+  "funds": {
+    "equity": {
+      "scheme_code": "100822",
+      "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
+      "fund_house": "UTI Mutual Fund",
+      "role": "data source (not a recommendation)"
+    },
+    "debt": {
+      "scheme_code": "101758",
+      "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
+      "fund_house": "ICICI Prudential Mutual Fund",
+      "role": "data source (not a recommendation)"
+    }
+  },
+  "cpi_series": [
+    "CPI Combined General, base 2012=100 (MoSPI)",
+    "CPI Combined General, base 2012=100, back series (MoSPI)"
+  ],
+  "cpi_links": [
+    {
+      "into": "CPI Combined General, base 2012=100 (MoSPI)",
+      "factor": 1.0,
+      "splice": "2013-01",
+      "jump_ok": true
+    }
+  ],
+  "first_month": "2011-02",
+  "last_month": "2025-12",
+  "rows": 179,
+  "block_length": 16,
+  "outliers_for_review": {
+    "equity": [],
+    "debt": []
+  },
+  "build_date": "2026-12-11"
+}

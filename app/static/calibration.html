@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calibration · Lakshya</title>
+  <meta name="description" content="Lakshya: open-source goal planner and watchlist monitor for Indian investors. Educational; not investment advice.">
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="icon" href="data:,">
+  <script src="/static/vendor/chart.umd.min.js" defer></script>
+  <script src="/static/js/common.js" defer></script>
+  <script src="/static/js/calibration.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Lakshya <span>लक्ष्य</span></a>
+      <nav aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plan">Plan my goal</a></li>
+        <li><a href="/calibration" aria-current="page">Calibration</a></li>
+        <li><a href="/digest">Daily digest</a></li>
+        <li><a href="/lab">Insights lab</a></li>
+        <li><a href="/about">About & methods</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Calibration: does the planner's range hold up?</h1>
+    <p class="lead">For every month where 10 years of later data exist, we ran a real ₹10,000-a-month SIP (70% equity /
+      30% debt, rebalanced yearly) through what actually happened, then asked the simulator for its 10–90% range for the
+      same plan. If the simulator is honest, about 8 in 10 real outcomes should land inside its range.</p>
+    <p class="label-warn">Based on past data. Not a prediction or a guarantee.</p>
+    <div id="cal-missing" class="banner warn" hidden></div>
+    <section id="cal" hidden>
+      <h2 class="big" id="cal-headline"></h2>
+      <figure class="chart">
+        <canvas id="cal-chart" role="img" aria-label="Histogram of real 10-year SIP outcomes compared with the simulated range"></canvas>
+        <figcaption>Bars: real 10-year SIP outcomes, split into those inside (solid green) and outside (red with a dark outline)
+          the simulated 10–90% range. Line: share of simulated futures in each bin.</figcaption>
+      </figure>
+      <p id="cal-band"></p>
+      <p id="cal-note" class="hint"></p>
+      <details><summary>Every real outcome</summary><div class="table-wrap"><table id="cal-table"></table></div></details>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. Past performance does not indicate future results.</strong></p>
+      <p>Data sources: <a href="https://www.amfiindia.com/">AMFI</a> NAVs via <a href="https://www.mfapi.in/">mfapi.in</a>;
+        CPI from <a href="https://www.mospi.gov.in/">MoSPI</a> (and Labour Bureau CPI-IW for early history);
+        corporate announcements from <a href="https://www.nseindia.com/rss-feed">NSE RSS feeds</a>;
+        stock prices from Yahoo Finance via <a href="https://github.com/ranaroussi/yfinance">yfinance</a>
+        (unofficial, for personal and educational use; not affiliated with Yahoo);
+        headlines are credited to and linked to each publisher.</p>
+      <p>Open source (MIT). <a href="/about">Methods, limits and data dates</a>.
+        <span id="last-updated" aria-live="polite"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

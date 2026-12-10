@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About & methods · Lakshya</title>
+  <meta name="description" content="Lakshya: open-source goal planner and watchlist monitor for Indian investors. Educational; not investment advice.">
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="icon" href="data:,">
+  <script src="/static/js/common.js" defer></script>
+  <script src="/static/js/about.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Lakshya <span>लक्ष्य</span></a>
+      <nav aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plan">Plan my goal</a></li>
+        <li><a href="/calibration">Calibration</a></li>
+        <li><a href="/digest">Daily digest</a></li>
+        <li><a href="/lab">Insights lab</a></li>
+        <li><a href="/about" aria-current="page">About & methods</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>About Lakshya</h1>
+    <p class="lead">Lakshya ("goal") is an open-source, educational investing companion for Indian investors. It
+      recommends nothing, sells nothing and has no accounts.</p>
+    <section><h2>Limits</h2>
+      <ul>
+        <li>Indian market history in the data covers only about two decades; the bootstrap can only replay crashes that happened.</li>
+        <li>Index-fund regular-plan NAVs include higher fees than direct plans.</li>
+        <li>Tax is a single simplified redemption.</li>
+        <li>Sentiment describes a headline's tone; it isn't a forecast.</li>
+        <li>The lab's sample is small at first and comes from a self-selected watchlist.</li>
+        <li>Stock prices come from an unofficial source and may occasionally be missing.</li>
+      </ul></section>
+    <section><h2>Data and dates</h2><div id="data-dates"><p class="hint">Loading…</p></div></section>
+    <section><h2>Sources and credits</h2>
+      <ul>
+        <li>Mutual fund NAVs: <a href="https://www.amfiindia.com/">AMFI</a>, served by <a href="https://www.mfapi.in/">mfapi.in</a>.</li>
+        <li>Inflation: CPI (All-India, Combined, General) from <a href="https://www.mospi.gov.in/">MoSPI</a>, chain-linked across base years; CPI-IW from the Labour Bureau as a proxy for earlier years where used.</li>
+        <li>Announcements: official <a href="https://www.nseindia.com/rss-feed">NSE RSS feeds</a>. Lakshya never scrapes NSE pages.</li>
+        <li>Stock prices: Yahoo Finance via the open-source <a href="https://github.com/ranaroussi/yfinance">yfinance</a> library — unofficial, for personal and educational use, not affiliated with Yahoo.</li>
+        <li>Headlines: publisher RSS feeds; only the headline and link are kept, and each is linked to its publisher.</li>
+        <li>Charts: <a href="https://www.chartjs.org/">Chart.js</a> (MIT).</li>
+      </ul></section>
+    <section><h2>Methods</h2>
+      <p>The planner uses a stationary block bootstrap (Politis &amp; Romano, 1994) of real monthly equity, debt and
+        inflation rows, with block length chosen by the Politis–White (2004) method. The monitor uses a market model
+        (MacKinlay, 1997), RiskMetrics EWMA volatility (λ = 0.94) and Benjamini–Hochberg (1995) false-discovery control.
+        Full details, formulas and dated tax rules are in <a href="https://github.com/TheSanSki/Stock-Market-Predictor/blob/main/docs/METHODS.md">docs/METHODS.md</a>.</p>
+      <p>Tax is illustrative: equity long-term gains above ₹1.25 lakh at 12.5%; debt funds bought after 1 April 2023 at
+        your slab rate; rules as of February 2026. Confirm with a tax professional.</p></section>
+    <section><h2>Code</h2><p><a href="https://github.com/TheSanSki/Stock-Market-Predictor">Source on GitHub</a> (MIT licence).</p></section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. Past performance does not indicate future results.</strong></p>
+      <p>Data sources: <a href="https://www.amfiindia.com/">AMFI</a> NAVs via <a href="https://www.mfapi.in/">mfapi.in</a>;
+        CPI from <a href="https://www.mospi.gov.in/">MoSPI</a> (and Labour Bureau CPI-IW for early history);
+        corporate announcements from <a href="https://www.nseindia.com/rss-feed">NSE RSS feeds</a>;
+        stock prices from Yahoo Finance via <a href="https://github.com/ranaroussi/yfinance">yfinance</a>
+        (unofficial, for personal and educational use; not affiliated with Yahoo);
+        headlines are credited to and linked to each publisher.</p>
+      <p>Open source (MIT). <a href="/about">Methods, limits and data dates</a>.
+        <span id="last-updated" aria-live="polite"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

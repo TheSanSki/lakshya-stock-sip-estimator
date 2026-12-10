@@ -1,0 +1,34 @@
+{
+ "datasets": [
+  {
+   "name": "CPI Combined General, base 2012=100, back series (MoSPI)",
+   "source_url": "https://api.mospi.gov.in/api/cpi/getCPIIndex?base_year=2012&series=Back&state_code=99&sector_code=3&group_code=0",
+   "retrieved": "2026-12-11",
+   "terms": "Government of India open data (MoSPI eSankhyiki API); credit MoSPI",
+   "path": "data/raw/cpi/cpi_2012_back.csv",
+   "months": "2011-01 to 2012-12"
+  },
+  {
+   "name": "CPI Combined General, base 2012=100 (MoSPI)",
+   "source_url": "https://api.mospi.gov.in/api/cpi/getCPIIndex?base_year=2012&series=Current&state_code=99&sector_code=3&group_code=0",
+   "retrieved": "2026-12-11",
+   "terms": "Government of India open data (MoSPI eSankhyiki API); credit MoSPI",
+   "path": "data/raw/cpi/cpi_2012_current.csv",
+   "months": "2013-01 to 2025-12"
+  },
+  {
+   "name": "NAV history: UTI Nifty 50 Index Fund - Regular Plan - Growth",
+   "source_url": "https://api.mfapi.in/mf/100822",
+   "retrieved": "2026-12-11",
+   "terms": "mfapi.in: free public API serving AMFI NAV data",
+   "path": null
+  },
+  {
+   "name": "NAV history: ICICI Prudential Short Term Fund - Regular Plan - Growth",
+   "source_url": "https://api.mfapi.in/mf/101758",
+   "retrieved": "2026-12-11",
+   "terms": "mfapi.in: free public API serving AMFI NAV data",
+   "path": null
+  }
+ ]
+}

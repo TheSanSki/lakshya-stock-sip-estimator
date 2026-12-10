@@ -23,3 +23,6 @@ data/raw/*
 
 # HTTP cache
 .cache/
+
+# local dev preview config
+.claude/

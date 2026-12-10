@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insights lab · Lakshya</title>
+  <meta name="description" content="Lakshya: open-source goal planner and watchlist monitor for Indian investors. Educational; not investment advice.">
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="icon" href="data:,">
+  <script src="/static/vendor/chart.umd.min.js" defer></script>
+  <script src="/static/js/common.js" defer></script>
+  <script src="/static/js/lab.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Lakshya <span>लक्ष्य</span></a>
+      <nav aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plan">Plan my goal</a></li>
+        <li><a href="/calibration">Calibration</a></li>
+        <li><a href="/digest">Daily digest</a></li>
+        <li><a href="/lab" aria-current="page">Insights lab</a></li>
+        <li><a href="/about">About & methods</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Insights lab</h1>
+    <p class="lead">Was headline tone (or an NSE announcement) followed by unusual returns for the watched stocks? Tested
+      on data Lakshya collected itself, with the sample size shown. "No effect" is a valid answer.</p>
+    <div id="lab-missing" class="banner warn" hidden></div>
+    <div id="groups"></div>
+    <figure class="chart" id="lab-figure" hidden>
+      <canvas id="lab-chart" role="img" aria-label="Average cumulative abnormal return from day -1 to day +5 by event group"></canvas>
+      <figcaption>Average cumulative abnormal return (CAR) from the day before to five days after events, with a 95%
+        band, for groups with enough events.</figcaption>
+    </figure>
+    <details class="how"><summary>Method</summary>
+      <p>An event is a headline cluster with a strong tone score (|score| ≥ 0.5) or an NSE announcement. Day 0 is the
+        first trading day whose close comes after publication. Abnormal returns use a market model fitted on trading days
+        −250 to −30. We report the average CAR over [0, +1] and [−1, +5], a cross-sectional t-test, a permutation test
+        (2,000 sets of random non-event dates per stock) and a placebo over [−10, −2], which should be near zero.
+        Conclusions are shown only once a group has at least 50 events.</p></details>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. Past performance does not indicate future results.</strong></p>
+      <p>Data sources: <a href="https://www.amfiindia.com/">AMFI</a> NAVs via <a href="https://www.mfapi.in/">mfapi.in</a>;
+        CPI from <a href="https://www.mospi.gov.in/">MoSPI</a> (and Labour Bureau CPI-IW for early history);
+        corporate announcements from <a href="https://www.nseindia.com/rss-feed">NSE RSS feeds</a>;
+        stock prices from Yahoo Finance via <a href="https://github.com/ranaroussi/yfinance">yfinance</a>
+        (unofficial, for personal and educational use; not affiliated with Yahoo);
+        headlines are credited to and linked to each publisher.</p>
+      <p>Open source (MIT). <a href="/about">Methods, limits and data dates</a>.
+        <span id="last-updated" aria-live="polite"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

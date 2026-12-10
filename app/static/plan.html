@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan my goal · Lakshya</title>
+  <meta name="description" content="Lakshya: open-source goal planner and watchlist monitor for Indian investors. Educational; not investment advice.">
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="icon" href="data:,">
+  <script src="/static/vendor/chart.umd.min.js" defer></script>
+  <script src="/static/js/common.js" defer></script>
+  <script src="/static/js/plan.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Lakshya <span>लक्ष्य</span></a>
+      <nav aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plan" aria-current="page">Plan my goal</a></li>
+        <li><a href="/calibration">Calibration</a></li>
+        <li><a href="/digest">Daily digest</a></li>
+        <li><a href="/lab">Insights lab</a></li>
+        <li><a href="/about">About & methods</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Plan my goal</h1>
+    <p class="label-warn">Based on past data. Not a prediction or a guarantee.</p>
+    <div id="data-missing" class="banner warn" hidden></div>
+    <form id="plan-form" class="form-grid" novalidate>
+      <div class="field"><label for="goal">Goal, in today's rupees (₹)</label>
+        <input id="goal" name="goal_today" type="number" inputmode="numeric" min="10000" max="1000000000" step="1000" value="5000000" required>
+        <small id="goal-words" class="hint"></small></div>
+      <div class="field"><label for="years">Years until the goal</label>
+        <input id="years" name="years" type="number" min="1" max="30" step="1" value="12" required></div>
+      <div class="field"><label for="sip">Monthly SIP in the first year (₹)</label>
+        <input id="sip" name="sip_month1" type="number" inputmode="numeric" min="0" max="1000000" step="500" value="15000" required></div>
+      <div class="field"><label for="stepup">Yearly step-up of the SIP (%)</label>
+        <input id="stepup" name="step_up" type="number" min="0" max="25" step="1" value="10" required></div>
+      <div class="field"><label for="corpus">Already invested for this goal (₹)</label>
+        <input id="corpus" name="current_corpus" type="number" inputmode="numeric" min="0" step="1000" value="0" required></div>
+      <div class="field"><label for="equity">Share in equity (%)</label>
+        <input id="equity" name="w_equity" type="number" min="0" max="100" step="5" value="70" required>
+        <small class="hint">The rest goes to debt. Rebalanced once a year.</small></div>
+      <div class="field"><label for="slab">Your income-tax slab for debt gains (%)</label>
+        <input id="slab" name="slab_rate" type="number" min="0" max="50" step="1" value="30" required></div>
+      <div class="field check"><input id="cautious" name="cautious" type="checkbox">
+        <label for="cautious">Cautious future: equity about 2 percentage points a year lower than history</label></div>
+      <details class="field wide"><summary>Advanced</summary>
+        <label for="seed">Random seed (same seed, same answer)</label>
+        <input id="seed" name="seed" type="number" min="0" step="1" value="42"></details>
+      <div class="field wide"><button type="submit" id="run">Run 10,000 simulated futures</button>
+        <span id="busy" class="hint" role="status" aria-live="polite"></span></div>
+      <p id="form-error" class="error" role="alert" hidden></p>
+    </form>
+
+    <section id="results" hidden aria-live="polite">
+      <h2 class="big" id="headline"></h2>
+      <p id="range" class="lead"></p>
+      <div class="stats">
+        <div class="stat"><span class="k">SIP needed for an 80% chance</span><span class="v" id="needed">…</span></div>
+        <div class="stat"><span class="k">If the worst 24 months in the data came at the end</span><span class="v" id="stress"></span></div>
+        <div class="stat"><span class="k">Total you would put in</span><span class="v" id="invested"></span></div>
+      </div>
+      <figure class="chart">
+        <canvas id="fan" role="img" aria-label="Fan chart of simulated goal value by year, in today's rupees"></canvas>
+        <figcaption>Value at each year-end in today's rupees, after illustrative tax if you redeemed then.
+          Shaded bands: middle 80% and middle 50% of simulated futures; solid line: median; dashed line: a typical
+          fixed-rate calculator; dotted line: your goal.</figcaption>
+      </figure>
+      <details><summary>Show the numbers as a table</summary><div class="table-wrap"><table id="fan-table"></table></div></details>
+      <p class="hint" id="tax-note"></p>
+      <p class="hint" id="data-note"></p>
+    </section>
+
+    <details class="how">
+      <summary>How this works</summary>
+      <ol>
+        <li>The data is a monthly table of real returns from a Nifty 50 index fund and a short-duration debt fund (both
+          only as <em>data sources</em>, net of their fees) together with CPI inflation for the same months.</li>
+        <li>Each simulated future strings together blocks of real consecutive months picked at random (a "stationary
+          bootstrap"). Equity, debt and inflation always come from the same month, so crashes and inflation spikes stay
+          together, as they happened.</li>
+        <li>Your SIP goes in at the start of each month, steps up once a year, and the mix is rebalanced yearly.</li>
+        <li>At the goal date the gains are taxed once (illustrative rules) and the result is converted to today's rupees.</li>
+        <li>The chance is the share of 10,000 futures that end at or above your goal.</li>
+      </ol>
+      <p>History can only replay crashes that already happened, and Indian data here covers about two decades.
+        See <a href="/calibration">calibration</a> for how the method has done on real past SIPs.</p>
+    </details>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. Past performance does not indicate future results.</strong></p>
+      <p>Data sources: <a href="https://www.amfiindia.com/">AMFI</a> NAVs via <a href="https://www.mfapi.in/">mfapi.in</a>;
+        CPI from <a href="https://www.mospi.gov.in/">MoSPI</a> (and Labour Bureau CPI-IW for early history);
+        corporate announcements from <a href="https://www.nseindia.com/rss-feed">NSE RSS feeds</a>;
+        stock prices from Yahoo Finance via <a href="https://github.com/ranaroussi/yfinance">yfinance</a>
+        (unofficial, for personal and educational use; not affiliated with Yahoo);
+        headlines are credited to and linked to each publisher.</p>
+      <p>Open source (MIT). <a href="/about">Methods, limits and data dates</a>.
+        <span id="last-updated" aria-live="polite"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

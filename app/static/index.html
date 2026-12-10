@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · Lakshya</title>
+  <meta name="description" content="Lakshya: open-source goal planner and watchlist monitor for Indian investors. Educational; not investment advice.">
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="icon" href="data:,">
+  <script src="/static/js/common.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Lakshya <span>लक्ष्य</span></a>
+      <nav aria-label="Main">
+      <ul>
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/plan">Plan my goal</a></li>
+        <li><a href="/calibration">Calibration</a></li>
+        <li><a href="/digest">Daily digest</a></li>
+        <li><a href="/lab">Insights lab</a></li>
+        <li><a href="/about">About & methods</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <h1>Plan for a goal using real Indian market history</h1>
+      <p class="lead">Lakshya is a free, open-source companion for Indian investors. It recommends nothing and sells nothing.
+        Your numbers stay in your browser request; nothing is stored.</p>
+    </section>
+    <div class="cards">
+      <section class="card">
+        <h2>Goal &amp; SIP planner</h2>
+        <p>"I invest ₹15,000 a month, stepping up 10% a year. What's my chance of reaching ₹50 lakh in today's money in
+          12 years?" Lakshya replays real index-fund and inflation history thousands of times and answers with a
+          probability and a range, never a single assumed return.</p>
+        <p><a class="button" href="/plan">Plan my goal</a> <a href="/calibration">How well has this worked in the past?</a></p>
+      </section>
+      <section class="card">
+        <h2>Watchlist monitor</h2>
+        <p>A once-a-day digest of what was <em>statistically unusual</em> for a sample watchlist of large NIFTY 50
+          stocks and funds, after removing the market's move, with the matching NSE announcement or headlines alongside.</p>
+        <p><a class="button" href="/digest">Today's digest</a></p>
+      </section>
+      <section class="card">
+        <h2>Insights lab</h2>
+        <p>Tests, on data Lakshya has collected itself, whether headline tone was followed by unusual returns, and
+          publishes the answer with its sample size, including "no effect".</p>
+        <p><a class="button" href="/lab">See the lab</a></p>
+      </section>
+    </div>
+    <section class="note">
+      <h2>What Lakshya will never do</h2>
+      <ul>
+        <li>Predict prices or say what to buy, sell or hold.</li>
+        <li>Name a fund or stock for you. Funds appear only as historical <em>data sources</em>.</li>
+        <li>Promise a return. Every projection is based on past data and is not a prediction or a guarantee.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. Past performance does not indicate future results.</strong></p>
+      <p>Data sources: <a href="https://www.amfiindia.com/">AMFI</a> NAVs via <a href="https://www.mfapi.in/">mfapi.in</a>;
+        CPI from <a href="https://www.mospi.gov.in/">MoSPI</a> (and Labour Bureau CPI-IW for early history);
+        corporate announcements from <a href="https://www.nseindia.com/rss-feed">NSE RSS feeds</a>;
+        stock prices from Yahoo Finance via <a href="https://github.com/ranaroussi/yfinance">yfinance</a>
+        (unofficial, for personal and educational use; not affiliated with Yahoo);
+        headlines are credited to and linked to each publisher.</p>
+      <p>Open source (MIT). <a href="/about">Methods, limits and data dates</a>.
+        <span id="last-updated" aria-live="polite"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

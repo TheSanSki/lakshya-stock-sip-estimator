@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily digest · Lakshya</title>
+  <meta name="description" content="Lakshya: open-source goal planner and watchlist monitor for Indian investors. Educational; not investment advice.">
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="icon" href="data:,">
+  <script src="/static/js/common.js" defer></script>
+  <script src="/static/js/digest.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Lakshya <span>लक्ष्य</span></a>
+      <nav aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plan">Plan my goal</a></li>
+        <li><a href="/calibration">Calibration</a></li>
+        <li><a href="/digest" aria-current="page">Daily digest</a></li>
+        <li><a href="/lab">Insights lab</a></li>
+        <li><a href="/about">About & methods</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Daily digest</h1>
+    <p class="lead">What was statistically unusual for each watched stock or fund today, after removing the market's move.
+      This describes what happened; it is not a signal to act.</p>
+    <p id="digest-date" class="meta"></p>
+    <div id="stale" class="banner warn" hidden></div>
+    <div id="digest-missing" class="banner warn" hidden></div>
+    <section aria-labelledby="h-alerts"><h2 id="h-alerts">Unusual moves</h2><div id="alerts"></div></section>
+    <section aria-labelledby="h-funds"><h2 id="h-funds">Funds</h2><div id="funds"></div></section>
+    <section aria-labelledby="h-ann"><h2 id="h-ann">Announcements for the watchlist</h2><div id="announcements"></div></section>
+    <section aria-labelledby="h-news"><h2 id="h-news">Headlines</h2>
+      <p class="hint">Tags show the <strong>tone of the headline, not a forecast</strong>.</p><div id="news"></div></section>
+    <section id="goal-link" hidden aria-labelledby="h-goal"><h2 id="h-goal">Your goals (local mode)</h2><div id="goals"></div></section>
+    <details class="how"><summary>How "unusual" is decided</summary>
+      <p>Each stock's daily return is compared with what its usual relationship with the NIFTY 50 would predict (a market
+        model fitted on the past year). The leftover move is divided by that stock's recent typical leftover move (EWMA
+        volatility). Across the whole watchlist, a false-discovery-rate control (Benjamini–Hochberg, 10%) keeps the
+        number of chance alerts low, and moves under 1.5% are never called unusual. Volume is flagged when it is far
+        above its 60-day median.</p></details>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. Past performance does not indicate future results.</strong></p>
+      <p>Data sources: <a href="https://www.amfiindia.com/">AMFI</a> NAVs via <a href="https://www.mfapi.in/">mfapi.in</a>;
+        CPI from <a href="https://www.mospi.gov.in/">MoSPI</a> (and Labour Bureau CPI-IW for early history);
+        corporate announcements from <a href="https://www.nseindia.com/rss-feed">NSE RSS feeds</a>;
+        stock prices from Yahoo Finance via <a href="https://github.com/ranaroussi/yfinance">yfinance</a>
+        (unofficial, for personal and educational use; not affiliated with Yahoo);
+        headlines are credited to and linked to each publisher.</p>
+      <p>Open source (MIT). <a href="/about">Methods, limits and data dates</a>.
+        <span id="last-updated" aria-live="polite"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
