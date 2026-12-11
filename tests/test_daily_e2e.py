@@ -76,3 +76,55 @@ def test_failed_source_marks_stale_and_exits_nonzero(local_env, tmp_path):
     assert store.read_status(st)["sources"]["announcements"]["ok"] is False
     dig = store.read_json(st / "digest" / "latest.json")
     assert dig["stale"]["announcements"] is True
+
+
+def test_open_session_date():
+    from datetime import datetime
+
+    from lakshya.ingest.intraday import IST
+    from lakshya.jobs.daily import open_session_date
+
+    assert open_session_date(datetime(2026, 12, 11, 10, 40, tzinfo=IST)) == "2026-12-11"  # Friday, trading
+    assert open_session_date(datetime(2026, 12, 11, 15, 59, tzinfo=IST)) == "2026-12-11"
+    assert open_session_date(datetime(2026, 12, 11, 16, 0, tzinfo=IST)) is None  # closed: today's bar is final
+    assert open_session_date(datetime(2026, 12, 12, 10, 0, tzinfo=IST)) is None  # Saturday
+
+
+def test_prices_step_skips_unfinished_session(tmp_path, monkeypatch):
+    import pandas as pd
+
+    from lakshya.config import Watchlist, get_settings
+    from lakshya.jobs import daily
+
+    class Provider:
+        def daily_bars(self, symbols, start, end):
+            rows = [(d, s) for d in ("2026-12-10", "2026-12-11") for s in symbols]
+            return pd.DataFrame(
+                [
+                    {
+                        "date": d,
+                        "symbol": s,
+                        "open": 1.0,
+                        "high": 1.0,
+                        "low": 1.0,
+                        "close": 1.0,
+                        "adj_close": 1.0,
+                        "volume": 1.0,
+                    }
+                    for d, s in rows
+                ]
+            )
+
+    monkeypatch.setenv("LAKSHYA_STORE_DIR", str(tmp_path))
+    ctx = daily.Context(
+        get_settings(),
+        Watchlist(stocks=["AAA"], benchmark="^NSEI", indices=[]),
+        Provider(),
+        lambda url: b"",
+        __import__("datetime").date(2026, 12, 11),
+        {},
+    )
+    ctx.open_session = "2026-12-11"
+    daily.step_prices(ctx)
+    stored = daily.store.read_prices(tmp_path)
+    assert set(stored["date"]) == {"2026-12-10"}

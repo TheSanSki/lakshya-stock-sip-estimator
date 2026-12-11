@@ -21,12 +21,14 @@ import tomllib
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
+from datetime import time as dtime
 from pathlib import Path
 
 from lakshya import store
 from lakshya.config import Settings, Watchlist, get_settings, load_watchlist
 from lakshya.ingest import announcements as ann_mod
 from lakshya.ingest import mf
+from lakshya.ingest.intraday import IST
 from lakshya.ingest.prices import CSVProvider, PriceProvider, YFinanceProvider
 from lakshya.monitor import digest as dg
 
@@ -54,6 +56,19 @@ class Context:
     alerts: list[dict] = field(default_factory=list)
     fund_records: list[dict] = field(default_factory=list)
     day: str | None = None
+    # date of a trading session that hasn't finished yet (a manual daytime run); its bars are not stored
+    open_session: str | None = None
+
+
+# Yahoo's daily bar for today is still moving until the close; treat a session as final from 16:00 IST.
+SESSION_FINAL = dtime(16, 0)
+
+
+def open_session_date(now: datetime) -> str | None:
+    """The IST date of today's session if it may still be trading, else None. Holidays aren't known; that is harmless
+    here (no bars are dated on a holiday)."""
+    t = now.astimezone(IST)
+    return t.date().isoformat() if t.weekday() < 5 and t.time() < SESSION_FINAL else None
 
 
 def load_feeds(settings: Settings) -> dict:
@@ -94,11 +109,17 @@ def step_prices(ctx: Context) -> str:
     else:
         start = date.fromisoformat(existing["date"].max()) - timedelta(days=OVERLAP_DAYS)
     bars = ctx.provider.daily_bars(symbols, start, ctx.today)
+    skipped = ""
+    if ctx.open_session and not bars.empty:
+        unfinished = bars["date"] == ctx.open_session
+        if unfinished.any():
+            bars = bars[~unfinished]
+            skipped = f"; skipped {int(unfinished.sum())} bars of the unfinished {ctx.open_session} session"
     if bars.empty:
         raise RuntimeError("no price bars returned")
     added = store.append_prices(ctx.settings.store_dir, bars)
     ctx.counts["prices"] = added
-    return f"{len(bars)} bars fetched, {added} new, latest {bars['date'].max()}"
+    return f"{len(bars)} bars fetched, {added} new, latest {bars['date'].max()}{skipped}"
 
 
 @step("funds", "funds")
@@ -305,6 +326,8 @@ def main(argv: list[str] | None = None) -> int:
         fetch = client.get_bytes
     try:
         ctx = Context(settings, load_watchlist(settings), provider, fetch, today, feeds)
+        if not args.fixtures and not args.today:
+            ctx.open_session = open_session_date(datetime.now(IST))
         return run(ctx)
     finally:
         if client:

@@ -18,7 +18,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO_URL = "https://github.com/TheSanSki/Stock-Market-Predictor"
+REPO_URL = "https://github.com/TheSanSki/lakshya-stock-sip-estimator"
 USER_AGENT = f"Lakshya/1.0 (+{REPO_URL})"
 
 DISCLAIMER = (

@@ -24,7 +24,7 @@ SECTIONS = [
     ("Planner", [("/plan", "Plan my goal", "plan"), ("/calibration", "Calibration", "calibration")]),
     ("About", [("/about", "About & methods", "about")]),
 ]
-REPO = "https://github.com/TheSanSki/Stock-Market-Predictor"
+REPO = "https://github.com/TheSanSki/lakshya-stock-sip-estimator"
 DISCLAIMER = (
     "Lakshya is an educational tool. It does not provide investment advice and is not registered with SEBI. "
     "Past performance does not indicate future results."
@@ -346,10 +346,10 @@ PAGES["about.html"] = (
       <p>The planner uses a stationary block bootstrap (Politis &amp; Romano, 1994) of real monthly equity, debt and
         inflation rows, with block length chosen by the Politis–White (2004) method. The monitor uses a market model
         (MacKinlay, 1997), RiskMetrics EWMA volatility (λ = 0.94) and Benjamini–Hochberg (1995) false-discovery control.
-        Full details, formulas and dated tax rules are in <a href="https://github.com/TheSanSki/Stock-Market-Predictor/blob/main/docs/METHODS.md">docs/METHODS.md</a>.</p>
+        Full details, formulas and dated tax rules are in <a href="https://github.com/TheSanSki/lakshya-stock-sip-estimator/blob/main/docs/METHODS.md">docs/METHODS.md</a>.</p>
       <p>Tax is illustrative: equity long-term gains above ₹1.25 lakh at 12.5%; debt funds bought after 1 April 2023 at
         your slab rate; rules as of February 2026. Confirm with a tax professional.</p></section>
-    <section><h2>Code</h2><p><a href="https://github.com/TheSanSki/Stock-Market-Predictor">Source on GitHub</a> (MIT licence).</p></section>""",
+    <section><h2>Code</h2><p><a href="https://github.com/TheSanSki/lakshya-stock-sip-estimator">Source on GitHub</a> (MIT licence).</p></section>""",
     ["js/common.js", "js/about.js"],
 )
 
