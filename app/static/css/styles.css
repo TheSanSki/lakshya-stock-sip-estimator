@@ -17,6 +17,7 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { font-size: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font); line-height: 1.55; -webkit-font-smoothing: antialiased; }
 a { color: #8ea6ff; text-underline-offset: 2px; }
@@ -110,6 +111,14 @@ input:invalid { border-color: var(--down); }
 .chart-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; }
 .ohlc { margin: .8rem 0 .3rem; font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; min-height: 1.4em; }
 .ohlc b { color: var(--fg); font-weight: 600; margin-right: .2rem; }
+.live-status { margin: .8rem 0 0; font-size: .85rem; color: var(--muted); display: flex; align-items: center; gap: .45rem; flex-wrap: wrap; }
+.live-status strong { color: var(--fg); }
+.live-status .dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--muted); flex: none; }
+.live-status.is-live strong { color: var(--up); }
+.live-status.is-live .dot { background: var(--up); box-shadow: 0 0 0 0 rgba(22, 199, 132, .6); animation: pulse 2s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 .45rem rgba(22, 199, 132, 0); } 100% { box-shadow: 0 0 0 0 rgba(22, 199, 132, 0); } }
+@media (prefers-reduced-motion: reduce) { .live-status.is-live .dot { animation: none; } }
+.topbar-meta.is-live { color: var(--up); }
 #idx-chart { display: block; width: 100%; height: 26rem; border-radius: 8px; cursor: crosshair; }
 
 /* ---------- plan / digest / lab ---------- */

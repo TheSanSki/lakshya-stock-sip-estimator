@@ -73,18 +73,92 @@ L.num = (v, d) => Number(v).toLocaleString("en-IN", { minimumFractionDigits: d =
 L.changeText = (chg, pct) => (chg >= 0 ? "▲ +" : "▼ −") + L.num(Math.abs(chg)) + " (" + (pct >= 0 ? "+" : "−") + Math.abs(pct).toFixed(2) + "%)";
 L.changeClass = (chg) => (chg >= 0 ? "chg up" : "chg down");
 
-/* Index data is shared by the top ticker and the overview page: fetch it once per page. */
-let indicesPromise = null;
-L.indices = () => (indicesPromise = indicesPromise || L.getJSON("/api/indices"));
-
-/* Dark theme for Chart.js charts. */
-if (window.Chart) {
-  Chart.defaults.color = "#8f93ad";
-  Chart.defaults.borderColor = "rgba(255,255,255,0.07)";
-  Chart.defaults.font.family = getComputedStyle(document.documentElement).getPropertyValue("--font") || "system-ui";
+/* Index feed shared by the top ticker and the market overview page. It fires DOM events instead of being fetched by
+   each user, and keeps itself up to date without a page reload:
+   - "lakshya:eod" with /api/indices (end-of-day bars), re-checked every 5 minutes;
+   - "lakshya:live" with /api/indices/live (local mode only), polled every 30 s while the market is open.
+   Polling pauses while the tab is hidden and resumes at once when it is shown again. */
+L.feed = { eod: null, live: null };
+const emit = (name, detail) => document.dispatchEvent(new CustomEvent(name, { detail: detail }));
+function loop(step) {
+  let timer = null, busy = false;
+  async function run() {
+    clearTimeout(timer);
+    if (document.hidden || busy) return;
+    busy = true;
+    let wait = null;
+    try { wait = await step(); } finally { busy = false; }
+    if (wait) timer = setTimeout(run, wait * 1000);
+  }
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) run(); });
+  run();
+}
+let liveStarted = false;
+function startLive() {
+  if (liveStarted) return;
+  liveStarted = true;
+  loop(async () => {
+    try {
+      const d = await L.getJSON("/api/indices/live");
+      L.feed.live = d;
+      emit("lakshya:live", d);
+      return d.poll_seconds || 60;
+    } catch (e) {
+      emit("lakshya:live-error", e);
+      return e.status === 404 ? null : 60; // 404: public mode, no live data
+    }
+  });
+}
+function startFeed() {
+  loop(async () => {
+    try {
+      const d = await L.getJSON("/api/indices");
+      const changed = !L.feed.eod || d.last_updated !== L.feed.eod.last_updated;
+      L.feed.eod = d;
+      if (changed) emit("lakshya:eod", d);
+      if (d.live) startLive();
+    } catch (e) {
+      if (!L.feed.eod) { emit("lakshya:eod-error", e); startLive(); }
+    }
+    return 300;
+  });
 }
 
-document.addEventListener("DOMContentLoaded", async function () {
+function renderTicker() {
+  const ticker = document.getElementById("ticker");
+  const meta = document.getElementById("last-updated");
+  if (!ticker) return;
+  const live = L.feed.live, eod = L.feed.eod;
+  const rows = [];
+  if (live) {
+    for (const ix of live.indices) rows.push({ name: ix.name, value: ix.quote.last, change: ix.quote.change, pct: ix.quote.change_pct });
+  } else if (eod) {
+    for (const ix of eod.indices) rows.push({ name: ix.name, value: ix.summary.close, change: ix.summary.change, pct: ix.summary.change_pct });
+  }
+  L.clear(ticker);
+  for (const r of rows) {
+    ticker.appendChild(L.el("li", null, [
+      L.el("span", { class: "t-name", text: r.name }),
+      L.el("span", { class: "t-val", text: L.num(r.value) }),
+      r.change !== undefined ? L.el("span", { class: L.changeClass(r.change), text: L.changeText(r.change, r.pct) }) : null,
+    ]));
+  }
+  if (!meta) return;
+  if (live) {
+    const q = live.indices[0].quote;
+    meta.textContent = live.market_open ? "Live (may be delayed) · last bar " + q.time + " IST" : "Market closed · session " + q.session;
+    meta.className = "topbar-meta" + (live.market_open ? " is-live" : "");
+  } else if (eod) {
+    meta.textContent = "End of day " + eod.indices[0].summary.date + (eod.stale ? " · latest refresh failed" : "");
+  } else {
+    meta.textContent = "Index data not available yet";
+  }
+}
+document.addEventListener("lakshya:eod", renderTicker);
+document.addEventListener("lakshya:live", renderTicker);
+document.addEventListener("lakshya:eod-error", renderTicker);
+
+document.addEventListener("DOMContentLoaded", function () {
   const toggle = document.querySelector(".menu-toggle");
   if (toggle) {
     toggle.addEventListener("click", () => {
@@ -92,22 +166,7 @@ document.addEventListener("DOMContentLoaded", async function () {
       toggle.setAttribute("aria-expanded", String(open));
     });
   }
-  const ticker = document.getElementById("ticker");
-  const meta = document.getElementById("last-updated");
-  try {
-    const d = await L.indices();
-    for (const ix of d.indices) {
-      const s = ix.summary;
-      ticker.appendChild(L.el("li", null, [
-        L.el("span", { class: "t-name", text: ix.name }),
-        L.el("span", { class: "t-val", text: L.num(s.close) }),
-        s.change !== undefined ? L.el("span", { class: L.changeClass(s.change), text: L.changeText(s.change, s.change_pct) }) : null,
-      ]));
-    }
-    if (meta) meta.textContent = "End of day " + d.indices[0].summary.date + (d.stale ? " · latest refresh failed" : "");
-  } catch (e) {
-    if (meta) meta.textContent = "Index data not available yet";
-  }
+  startFeed();
 });
 
 /* Charts get taller on narrow screens so the legend doesn't crush the plot. */

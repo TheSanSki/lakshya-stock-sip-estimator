@@ -1,6 +1,9 @@
-"""Market overview API: end-of-day NIFTY 50 / BSE SENSEX bars written by the daily job. Read-only.
+"""Market overview API for NIFTY 50 / BSE SENSEX.
 
-These are daily bars (Yahoo Finance via yfinance, unofficial), refreshed once each weekday evening. Not live prices.
+- ``/api/indices``: end-of-day bars written by the daily job (Yahoo Finance via yfinance, unofficial), read from the
+  store. Read-only; this is all the public (Render) site serves.
+- ``/api/indices/live``: local mode only. 1-minute intraday bars fetched from Yahoo at most once a minute while the
+  market is open, kept in memory and never written to the store. 404 in public mode.
 """
 
 from __future__ import annotations
@@ -9,6 +12,7 @@ from fastapi import APIRouter, HTTPException
 
 from lakshya import store
 from lakshya.config import INDEX_NAMES, get_settings, load_watchlist
+from lakshya.ingest.intraday import LiveQuotes
 
 router = APIRouter(prefix="/api")
 YEAR = 252
@@ -66,4 +70,30 @@ def indices() -> dict:
         "last_updated": status.get("last_success"),
         "stale": not status.get("ok", False),
         "note": "End-of-day data from Yahoo Finance via yfinance (unofficial), refreshed after market close on weekdays. Not live.",
+        "live": s.is_local,
     }
+
+
+live_quotes = LiveQuotes()
+LIVE_NOTE = (
+    "Intraday 1-minute bars from Yahoo Finance via yfinance (unofficial; personal and educational use). May be delayed "
+    "by a few minutes. Shown only when Lakshya runs on your own machine."
+)
+
+
+@router.get("/indices/live")
+def indices_live() -> dict:
+    s = get_settings()
+    if not s.is_local:
+        raise HTTPException(status_code=404, detail="Live index data is only available when Lakshya runs locally.")
+    wanted = load_watchlist(s).indices
+    try:
+        data = live_quotes.get(wanted, INDEX_NAMES)
+    except ImportError as e:
+        raise HTTPException(
+            status_code=503, detail="Live data needs yfinance: pip install -r requirements-jobs.txt"
+        ) from e
+    except Exception as e:  # network, Yahoo changes, empty data
+        raise HTTPException(status_code=503, detail=f"Live data unavailable right now ({type(e).__name__}).") from e
+    data["note"] = LIVE_NOTE
+    return data

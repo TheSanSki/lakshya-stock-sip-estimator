@@ -12,8 +12,9 @@ and has no accounts.
    checks the simulated range against every real 10-year SIP in the data.
 2. **Watchlist monitor.** A daily digest of what was *statistically unusual* for each watched stock or fund, after
    removing the market's move, with the matching NSE announcement or headlines alongside.
-3. **Market overview.** End-of-day NIFTY 50 and BSE SENSEX charts (candles or line, 1M–ALL), refreshed by the daily
-   job after the market closes. Not live prices.
+3. **Market overview.** NIFTY 50 and BSE SENSEX charts (candles or line, 1D–ALL). The public site shows end-of-day
+   bars refreshed by the daily job. When you run Lakshya locally, the charts also show live intraday candles (1, 5 or
+   15 minutes) that update themselves every 30 seconds while the market is open.
 4. **Insights lab.** An event study, on data Lakshya collects itself, of whether headline tone was followed by unusual
    returns. It reports the sample size, and "no effect" is a valid answer.
 
@@ -136,6 +137,11 @@ python -m lakshya.jobs.daily --local
 ```bash
 LAKSHYA_MODE=local uvicorn app.main:app
 ```
+
+In local mode the market overview also shows **live intraday candles** for NIFTY 50 and SENSEX: 1-minute bars from
+Yahoo Finance via yfinance (needs `requirements-jobs.txt`), fetched at most once a minute while the market is open
+(09:15–15:30 IST), kept in memory only. They can be delayed by a few minutes (SENSEX was about 15 minutes behind in
+testing), exchange holidays are not detected, and the data is for your personal use. The public site never shows it.
 
 ## Building the planner data
 

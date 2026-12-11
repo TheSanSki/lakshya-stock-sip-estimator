@@ -23,6 +23,7 @@ def fixture_store(tmp_path, monkeypatch, synthetic_planner_dir):
     monkeypatch.setenv("LAKSHYA_MODE", "public")
     monkeypatch.setattr("lakshya.news.sentiment.available", lambda: False)
     assert daily.main(["--local", "--fixtures", str(FIX), "--today", "2026-12-10"]) == 0
+    # Note: the job's --local flag switches the process to local mode, so the app below serves the local store.
     return home / "store"
 
 
@@ -55,6 +56,7 @@ def test_pages_and_apis(fixture_store):
     summ = first["summary"]
     assert summ["date"] == "2026-12-10" and summ["low_52w"] <= summ["close"] <= summ["high_52w"]
     assert "change_pct" in summ and "Not live" in idx["note"]
+    assert idx["live"] is True  # local mode (see the fixture); public mode is checked in test_empty_store
 
     lab = c.get("/api/lab").json()
     assert {"groups", "n_events", "windows"} <= set(lab)
@@ -70,11 +72,30 @@ def test_pages_and_apis(fixture_store):
 
 def test_missing_data_returns_503(tmp_path, monkeypatch):
     monkeypatch.setenv("LAKSHYA_STORE_DIR", str(tmp_path / "empty"))
+    monkeypatch.setenv("LAKSHYA_MODE", "public")
     c = TestClient(app)
     assert c.get("/api/digest").status_code == 503
     assert c.get("/api/lab").status_code == 503
     assert c.get("/api/indices").status_code == 503
     assert c.get("/api/status").status_code == 200
+    assert c.get("/api/indices/live").status_code == 404  # live intraday data is local mode only
+
+
+def test_live_indices_local_mode(fixture_store, monkeypatch):
+    """Local mode serves intraday bars from the (here: synthetic) fetcher; nothing touches the network."""
+    from app import routes_market
+    from lakshya.ingest.intraday import LiveQuotes
+    from tests.test_intraday import fake_fetcher
+
+    monkeypatch.setenv("LAKSHYA_MODE", "local")
+    monkeypatch.setenv("LAKSHYA_STORE_DIR", str(fixture_store))
+    monkeypatch.setattr(routes_market, "live_quotes", LiveQuotes(fetcher=fake_fetcher))
+    c = TestClient(app)
+    assert c.get("/api/indices").json()["live"] is True
+    d = c.get("/api/indices/live").json()
+    ix = d["indices"][0]
+    assert ix["symbol"] == "^SYNIDX" and ix["bars"][0]["t"].endswith("09:15")
+    assert ix["quote"]["prev_close"] == 100.0 and "delayed" in d["note"]
 
 
 def test_no_inner_html_in_scripts():

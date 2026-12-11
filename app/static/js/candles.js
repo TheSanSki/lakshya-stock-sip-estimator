@@ -33,10 +33,21 @@
       canvas.addEventListener("keydown", (e) => this.key(e));
     }
 
-    setData(bars) { this.all = bars || []; this.focus = null; this.draw(); }
+    /* meta.intraday: bars carry "t" (YYYY-MM-DDTHH:MM) and the x-axis is a whole session of meta.slots bars, so the
+       chart fills from left to right during the day. meta.keep: keep the crosshair (live updates). */
+    setData(bars, meta) {
+      meta = meta || {};
+      this.all = bars || [];
+      this.intraday = !!meta.intraday;
+      this.slots = meta.slots || 0;
+      if (!meta.keep) this.focus = null;
+      else if (this.focus !== null) this.focus = Math.min(this.focus, this.visible().length - 1);
+      this.draw();
+    }
     setKind(kind) { this.kind = kind; this.draw(); }
     setRange(n) { this.range = n; this.focus = null; this.draw(); }
-    visible() { return this.range > 0 ? this.all.slice(-this.range) : this.all; }
+    visible() { return this.intraday || this.range <= 0 ? this.all : this.all.slice(-this.range); }
+    width(n) { return Math.max(n, this.slots || 0); }
 
     layout() {
       const w = this.canvas.clientWidth, h = this.canvas.clientHeight;
@@ -54,7 +65,7 @@
       if (!bars.length) return;
       const rect = this.canvas.getBoundingClientRect();
       const lay = this.layout();
-      const i = Math.floor(((e.clientX - rect.left) - 6) / (lay.plotW / bars.length));
+      const i = Math.floor(((e.clientX - rect.left) - 6) / (lay.plotW / this.width(bars.length)));
       this.focus = Math.max(0, Math.min(bars.length - 1, i));
       this.mouseY = e.clientY - rect.top;
       this.draw();
@@ -83,7 +94,7 @@
       ctx.clearRect(0, 0, lay.w, lay.h);
       const bars = this.visible();
       if (!bars.length) return;
-      const n = bars.length;
+      const n = this.width(bars.length);
       let lo = Infinity, hi = -Infinity, vmax = 0;
       for (const b of bars) { lo = Math.min(lo, b.low); hi = Math.max(hi, b.high); vmax = Math.max(vmax, b.volume || 0); }
       const pad = (hi - lo) * 0.06 || hi * 0.01;
@@ -101,18 +112,18 @@
         ctx.beginPath(); ctx.moveTo(6, yy); ctx.lineTo(6 + lay.plotW, yy); ctx.stroke();
         ctx.fillText(L.num(v, 0), 6 + lay.plotW + 8, yy);
       }
-      // month separators + labels
+      // month (daily) or hour (intraday) separators + labels
       ctx.textBaseline = "top";
       let prevMonth = null, lastLabelX = -1e9;
       bars.forEach((b, i) => {
-        const m = b.date.slice(0, 7);
+        const m = this.intraday ? b.t.slice(11, 13) : b.date.slice(0, 7);
         if (prevMonth !== null && m !== prevMonth) {
           const xx = Math.round(this.xOf(i, n, lay) - (lay.plotW / n) / 2) + 0.5;
           ctx.strokeStyle = C.grid;
           ctx.beginPath(); ctx.moveTo(xx, 8); ctx.lineTo(xx, lay.volTop + lay.volH); ctx.stroke();
           if (xx - lastLabelX > 44) {
-            const mi = Number(b.date.slice(5, 7)) - 1;
-            const label = mi === 0 ? MONTHS[mi] + " '" + b.date.slice(2, 4) : MONTHS[mi];
+            const mi = this.intraday ? 0 : Number(b.date.slice(5, 7)) - 1;
+            const label = this.intraday ? m + ":00" : mi === 0 ? MONTHS[mi] + " '" + b.date.slice(2, 4) : MONTHS[mi];
             ctx.fillStyle = C.text; ctx.fillText(label, xx + 3, lay.h - lay.axisH + 5);
             lastLabelX = xx;
           }
@@ -131,14 +142,14 @@
       }
       // price
       if (this.kind === "line") {
-        const first = bars[0].close, last = bars[n - 1].close;
+        const first = bars[0].close, last = bars[bars.length - 1].close;
         const col = last >= first ? C.up : C.down;
         const grad = ctx.createLinearGradient(0, 8, 0, lay.priceH);
         grad.addColorStop(0, col + "40"); grad.addColorStop(1, col + "00");
         ctx.beginPath();
         bars.forEach((b, i) => { const xx = this.xOf(i, n, lay); i ? ctx.lineTo(xx, y(b.close)) : ctx.moveTo(xx, y(b.close)); });
         ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke();
-        ctx.lineTo(this.xOf(n - 1, n, lay), lay.priceH); ctx.lineTo(this.xOf(0, n, lay), lay.priceH); ctx.closePath();
+        ctx.lineTo(this.xOf(bars.length - 1, n, lay), lay.priceH); ctx.lineTo(this.xOf(0, n, lay), lay.priceH); ctx.closePath();
         ctx.fillStyle = grad; ctx.fill();
       } else {
         bars.forEach((b, i) => {
@@ -151,11 +162,11 @@
         });
       }
       // last close marker on the axis
-      const lastBar = bars[n - 1];
+      const lastBar = bars[bars.length - 1];
       this.axisTag(lay, y(lastBar.close), L.num(lastBar.close, 0), lastBar.close >= lastBar.open ? C.up : C.down);
 
       // crosshair
-      const f = this.focus === null ? n - 1 : this.focus;
+      const f = this.focus === null ? bars.length - 1 : Math.min(this.focus, bars.length - 1);
       if (this.focus !== null) {
         const xx = Math.round(this.xOf(f, n, lay)) + 0.5;
         ctx.setLineDash([4, 4]); ctx.strokeStyle = "rgba(255,255,255,0.35)";

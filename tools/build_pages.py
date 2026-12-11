@@ -124,7 +124,13 @@ PAGES["index.html"] = (
           <button type="button" data-kind="candles" aria-pressed="true">Candles</button>
           <button type="button" data-kind="line" aria-pressed="false">Line</button>
         </div>
+        <div class="seg" role="group" aria-label="Candle interval" id="intervals" hidden>
+          <button type="button" data-interval="1" aria-pressed="false">1m</button>
+          <button type="button" data-interval="5" aria-pressed="true">5m</button>
+          <button type="button" data-interval="15" aria-pressed="false">15m</button>
+        </div>
         <div class="seg" role="group" aria-label="Range" id="ranges">
+          <button type="button" data-range="day" aria-pressed="false" hidden>1D</button>
           <button type="button" data-range="22" aria-pressed="false">1M</button>
           <button type="button" data-range="66" aria-pressed="false">3M</button>
           <button type="button" data-range="132" aria-pressed="true">6M</button>
@@ -132,10 +138,11 @@ PAGES["index.html"] = (
           <button type="button" data-range="0" aria-pressed="false">ALL</button>
         </div>
       </div>
-      <p class="ohlc" id="ohlc" aria-live="polite"></p>
-      <canvas id="idx-chart" tabindex="0" role="img" aria-label="Daily candlestick chart"></canvas>
-      <p class="hint">Daily (end-of-day) bars, refreshed after the market closes on weekdays. Not live prices. Use the
-        arrow keys on the chart to step through days. <span id="idx-updated"></span></p>
+      <p class="live-status" id="live-status"></p>
+      <p class="ohlc" id="ohlc"></p>
+      <canvas id="idx-chart" tabindex="0" role="img" aria-label="Index chart"></canvas>
+      <p class="hint" id="idx-hint">Daily (end-of-day) bars, refreshed after the market closes on weekdays. Use the arrow
+        keys on the chart to step through bars. <span id="idx-updated"></span></p>
       <div id="idx-missing" class="banner warn" hidden></div>
       <details><summary>Last 15 trading days as a table</summary><div class="table-wrap"><table id="idx-table"></table></div></details>
     </section>
