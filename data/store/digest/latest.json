@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-12T06:44:15+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T10:59:04+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -28,297 +28,266 @@
   ],
   "benchmark": "^NSEI"
  },
- "tested": 0,
+ "tested": 12,
  "alerts": [],
  "volume_flags": [],
  "funds": [
   {
    "scheme_code": "100822",
    "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-   "date": "2026-12-10",
-   "nav": 178.3855,
-   "r": -0.009406,
-   "sigma": 0.010084,
-   "z": -0.932784,
+   "date": "2026-12-14",
+   "nav": 179.8506,
+   "r": 0.00035,
+   "sigma": 0.009927,
+   "z": 0.0353,
    "flag": false
   },
   {
    "scheme_code": "101758",
    "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-   "date": "2026-12-10",
-   "nav": 64.7568,
-   "r": -0.000432,
-   "sigma": 0.000794,
-   "z": -0.544359,
+   "date": "2026-12-14",
+   "nav": 64.8684,
+   "r": 0.000889,
+   "sigma": 0.000781,
+   "z": 1.13861,
    "flag": false
   },
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-10",
-   "nav": 5592.8494,
-   "r": 0.000151,
-   "sigma": 0.000202,
-   "z": 0.746671,
+   "date": "2026-12-14",
+   "nav": 5597.3524,
+   "r": 0.000192,
+   "sigma": 0.000216,
+   "z": 0.888174,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
   {
-   "id": "383242f56cff06c3afef",
-   "published_at": "2026-12-11T21:34:26+05:30",
+   "id": "7f007a8f153a6f36390f",
+   "published_at": "2026-12-15T15:56:53+05:30",
    "source": "The Hindu BusinessLine",
-   "title": "Supreme Court hails mediation as RIL, Centre settle KG Basin gas migration case amicably",
-   "link": "https://www.thehindubusinessline.com/companies/supreme-court-hails-mediation-as-ril-centre-settle-kg-basin-gas-migration-case-amicably/article71803264.ece",
+   "title": "Sensex today | Stock Market Live: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
+   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "7f007a8f153a6f36390f",
+   "label": "negative",
+   "p_pos": 0.0038,
+   "p_neg": 0.989,
+   "p_neu": 0.0072,
+   "score": -0.9852,
+   "cluster_size": 1
+  },
+  {
+   "id": "4e550edd1079e514e110",
+   "published_at": "2026-12-15T13:44:57+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "Reliance Industries exports record volume of fuels to EU in November: CREA",
+   "link": "https://www.thehindubusinessline.com/companies/reliance-industries-exports-record-volume-of-fuels-to-eu-in-november-crea/article71817131.ece",
    "symbols": [
     "RELIANCE"
    ],
-   "cluster_id": "383242f56cff06c3afef",
-   "label": "neutral",
-   "p_pos": 0.0149,
-   "p_neg": 0.0056,
-   "p_neu": 0.9795,
-   "score": 0.0093,
+   "cluster_id": "4e550edd1079e514e110",
+   "label": "positive",
+   "p_pos": 0.646,
+   "p_neg": 0.0057,
+   "p_neu": 0.3483,
+   "score": 0.6403,
    "cluster_size": 1
   },
   {
-   "id": "4dc813a4ad538479f95a",
-   "published_at": "2026-12-11T20:48:58+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "RIL to pay $1.8 billion to govt to settle decade-old KGD6 gas migration dispute",
-   "link": "https://www.thehindubusinessline.com/companies/ril-to-pay-18-billion-to-govt-to-settle-decade-old-kgd6-gas-migration-dispute/article71805015.ece",
+   "id": "0c12d3942014ebf688fb",
+   "published_at": "2026-12-15T13:21:31+05:30",
+   "source": "Mint",
+   "title": "Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB | Target, SL",
+   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html",
    "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "4dc813a4ad538479f95a",
-   "label": "neutral",
-   "p_pos": 0.0079,
-   "p_neg": 0.0115,
-   "p_neu": 0.9806,
-   "score": -0.0036,
-   "cluster_size": 1
-  },
-  {
-   "id": "444b45a386403ec9bfee",
-   "published_at": "2026-12-11T14:26:55+05:30",
-   "source": "The Economic Times",
-   "title": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms",
-   "symbols": [
-    "INFY",
-    "HDFCBANK"
-   ],
-   "cluster_id": "444b45a386403ec9bfee",
-   "label": "neutral",
-   "p_pos": 0.0209,
-   "p_neg": 0.0214,
-   "p_neu": 0.9577,
-   "score": -0.0005,
-   "cluster_size": 1
-  },
-  {
-   "id": "57567c736295cbd61bbc",
-   "published_at": "2026-12-11T13:42:45+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Reliance to pay govt ₹16,371 crore for settling KGD6 gas migration dispute",
-   "link": "https://www.thehindubusinessline.com/news/variety/reliance-to-pay-rs-16371-cr-to-settle-kg-d6-gas-migration-dispute-with-govt/article71803051.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "57567c736295cbd61bbc",
-   "label": "neutral",
-   "p_pos": 0.009,
-   "p_neg": 0.0304,
-   "p_neu": 0.9606,
-   "score": -0.0215,
-   "cluster_size": 1
-  },
-  {
-   "id": "3720d4c49f469d761720",
-   "published_at": "2026-12-11T12:25:25+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "RIL, Centre amicably settle KG basin gas migration dispute: SC",
-   "link": "https://www.thehindubusinessline.com/companies/ril-centre-amicably-settle-kg-basin-gas-migration-dispute-through-mediation-sc/article71802932.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "3720d4c49f469d761720",
-   "label": "neutral",
-   "p_pos": 0.0161,
-   "p_neg": 0.0084,
-   "p_neu": 0.9755,
-   "score": 0.0077,
-   "cluster_size": 1
-  },
-  {
-   "id": "00581bf255600f8b7f88",
-   "published_at": "2026-12-11T12:21:32+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "HDFC Bank shares flat as stock hovers near ₹854",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-flat-as-stock-hovers-near-854/article71802877.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "00581bf255600f8b7f88",
-   "label": "neutral",
-   "p_pos": 0.0035,
-   "p_neg": 0.022,
-   "p_neu": 0.9745,
-   "score": -0.0186,
-   "cluster_size": 1
-  },
-  {
-   "id": "d72e76bf20225661b562",
-   "published_at": "2026-12-11T12:14:37+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "H-1B wage shock hits IT stocks, Infosys in focus",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/h-1b-wage-shock-hits-it-stocks-infosys-in-focus/article71802976.ece",
-   "symbols": [
+    "HDFCBANK",
     "INFY"
    ],
-   "cluster_id": "d72e76bf20225661b562",
-   "label": "negative",
-   "p_pos": 0.0109,
-   "p_neg": 0.7131,
-   "p_neu": 0.2761,
-   "score": -0.7022,
+   "cluster_id": "0c12d3942014ebf688fb",
+   "label": "positive",
+   "p_pos": 0.9792,
+   "p_neg": 0.0042,
+   "p_neu": 0.0166,
+   "score": 0.975,
    "cluster_size": 1
   },
   {
-   "id": "8a6901f6814784745a1c",
-   "published_at": "2026-12-11T12:03:24+05:30",
+   "id": "bc535dc9ff7800459c12",
+   "published_at": "2026-12-15T12:06:46+05:30",
    "source": "The Hindu BusinessLine",
-   "title": "Repsol, Reliance, ONGC close to signing Venezuela oil deal",
-   "link": "https://www.thehindubusinessline.com/companies/repsol-reliance-ongc-close-to-signing-venezuela-oil-deal/article71802975.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "8a6901f6814784745a1c",
-   "label": "neutral",
-   "p_pos": 0.0485,
-   "p_neg": 0.0069,
-   "p_neu": 0.9446,
-   "score": 0.0416,
-   "cluster_size": 1
-  },
-  {
-   "id": "8c48134bb707263331b2",
-   "published_at": "2026-12-11T11:40:21+05:30",
-   "source": "Mint",
-   "title": "KG Basin Case: Reliance Industries, Govt reach settlement through mediation - What was the matter all about? Explained",
-   "link": "https://www.livemint.com/companies/kg-basin-case-reliance-industries-govt-reach-settlement-through-mediation-what-was-the-matter-all-about-explained-11796968951142.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "8c48134bb707263331b2",
-   "label": "neutral",
-   "p_pos": 0.0088,
-   "p_neg": 0.041,
-   "p_neu": 0.9501,
-   "score": -0.0322,
-   "cluster_size": 1
-  },
-  {
-   "id": "9fac416c6f52cca3176c",
-   "published_at": "2026-12-11T11:29:36+05:30",
-   "source": "Mint",
-   "title": "RIL to pay ₹16,371 crore to settle 13-year ONGC gas migration dispute",
-   "link": "https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "9fac416c6f52cca3176c",
-   "label": "neutral",
-   "p_pos": 0.0166,
-   "p_neg": 0.0178,
-   "p_neu": 0.9656,
-   "score": -0.0013,
-   "cluster_size": 1
-  },
-  {
-   "id": "1ea5813292706af66f97",
-   "published_at": "2026-12-10T19:23:24+05:30",
-   "source": "Mint",
-   "title": "Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders?",
-   "link": "https://www.livemint.com/market/stock-market-news/why-reliance-industries-shares-plunged-3-64-800-crore-wiped-out-in-a-day-what-s-next-for-ril-shareholders-11796908211121.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "1ea5813292706af66f97",
-   "label": "negative",
-   "p_pos": 0.0081,
-   "p_neg": 0.9449,
-   "p_neu": 0.0469,
-   "score": -0.9368,
-   "cluster_size": 1
-  },
-  {
-   "id": "443d2017643c232abdd9",
-   "published_at": "2026-12-10T17:47:55+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh; Reliance, JSW Steel top losers",
-   "link": "https://www.thehindubusinessline.com/markets/nifty-breaks-4-day-winning-streak-as-us-feds-hawkish-outlook-it-sell-off-weigh-reliance-jsw-steel-top-losers/article71799361.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "443d2017643c232abdd9",
-   "label": "negative",
-   "p_pos": 0.4298,
-   "p_neg": 0.4481,
-   "p_neu": 0.1221,
-   "score": -0.0184,
-   "cluster_size": 1
-  },
-  {
-   "id": "c946204928a925eb2e7e",
-   "published_at": "2026-12-10T13:02:48+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "HDFC Bank shares in focus as Macquarie flags management churn",
-   "link": "https://www.thehindubusinessline.com/markets/hdfc-bank-shares-in-focus-as-macquarie-flags-management-churn/article71798418.ece",
+   "title": "HDFC Bank edges higher after management reshuffle, ESOP grant",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-edges-higher-after-management-reshuffle-esop-grant/article71816775.ece",
    "symbols": [
     "HDFCBANK"
    ],
-   "cluster_id": "c946204928a925eb2e7e",
-   "label": "neutral",
-   "p_pos": 0.0276,
-   "p_neg": 0.0474,
-   "p_neu": 0.925,
-   "score": -0.0197,
+   "cluster_id": "bc535dc9ff7800459c12",
+   "label": "positive",
+   "p_pos": 0.9908,
+   "p_neg": 0.0048,
+   "p_neu": 0.0044,
+   "score": 0.986,
    "cluster_size": 1
   },
   {
-   "id": "180902c360eeeae5c610",
-   "published_at": "2026-12-10T07:08:03+05:30",
+   "id": "e1f3473f3dd7ffc33fb2",
+   "published_at": "2026-12-15T11:49:22+05:30",
    "source": "The Economic Times",
-   "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms",
+   "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
+   "symbols": [
+    "HDFCBANK",
+    "TCS"
+   ],
+   "cluster_id": "e1f3473f3dd7ffc33fb2",
+   "label": "positive",
+   "p_pos": 0.8901,
+   "p_neg": 0.0032,
+   "p_neu": 0.1067,
+   "score": 0.8868,
+   "cluster_size": 1
+  },
+  {
+   "id": "58e22a805e055175adb0",
+   "published_at": "2026-12-15T10:15:13+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "Stocks to Watch, Dec 15: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech",
+   "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
+   "symbols": [
+    "LT"
+   ],
+   "cluster_id": "58e22a805e055175adb0",
+   "label": "positive",
+   "p_pos": 0.5393,
+   "p_neg": 0.0077,
+   "p_neu": 0.453,
+   "score": 0.5316,
+   "cluster_size": 1
+  },
+  {
+   "id": "629e23c43a525816e982",
+   "published_at": "2026-12-15T07:02:23+05:30",
+   "source": "The Economic Times",
+   "title": "Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat; Infosys drops 2%, SBI Life up 2%",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lt-mm-share-price-15-december-2026/liveblog/136744055.cms",
+   "symbols": [
+    "INFY",
+    "SBIN"
+   ],
+   "cluster_id": "629e23c43a525816e982",
+   "label": "negative",
+   "p_pos": 0.0046,
+   "p_neg": 0.9891,
+   "p_neu": 0.0063,
+   "score": -0.9845,
+   "cluster_size": 1
+  },
+  {
+   "id": "8eb543386087ff36e3f4",
+   "published_at": "2026-12-14T17:43:31+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "PepsiCo not worried by competition from Reliance's Campa, says CEO",
+   "link": "https://www.thehindubusinessline.com/companies/pepsico-not-worried-by-competition-from-reliances-campa-says-ceo/article71813502.ece",
    "symbols": [
     "RELIANCE"
    ],
-   "cluster_id": "180902c360eeeae5c610",
-   "label": "negative",
-   "p_pos": 0.0033,
-   "p_neg": 0.9896,
-   "p_neu": 0.0071,
-   "score": -0.9863,
+   "cluster_id": "8eb543386087ff36e3f4",
+   "label": "neutral",
+   "p_pos": 0.0143,
+   "p_neg": 0.305,
+   "p_neu": 0.6807,
+   "score": -0.2907,
    "cluster_size": 1
   },
   {
-   "id": "d12ac12f36d7c5bf0d61",
-   "published_at": "2026-12-09T19:57:47+05:30",
+   "id": "6fb8b19bf8e3f3f8cb92",
+   "published_at": "2026-12-14T14:39:55+05:30",
    "source": "The Hindu BusinessLine",
-   "title": "ITC focuses on wider consumption occasions, doubles down on innovation, distribution for frozen foods biz",
-   "link": "https://www.thehindubusinessline.com/companies/itc-focuses-on-wider-consumption-ocassions-doubles-down-on-innovation-distribution-for-frozen-foods-biz/article71794797.ece",
+   "title": "SBI MF launches NFO on MSCI India ETF",
+   "link": "https://www.thehindubusinessline.com/markets/sbi-mf-launches-nfo-on-msci-india-etf/article71813197.ece",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "6fb8b19bf8e3f3f8cb92",
+   "label": "neutral",
+   "p_pos": 0.0035,
+   "p_neg": 0.0085,
+   "p_neu": 0.988,
+   "score": -0.005,
+   "cluster_size": 1
+  },
+  {
+   "id": "2110cc5ab000df5bfa1d",
+   "published_at": "2026-12-14T13:07:10+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "HDFC Bank shares holds flat after early gains fade",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-holds-flat-after-early-gains-fade/article71813043.ece",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "2110cc5ab000df5bfa1d",
+   "label": "neutral",
+   "p_pos": 0.004,
+   "p_neg": 0.069,
+   "p_neu": 0.9271,
+   "score": -0.065,
+   "cluster_size": 1
+  },
+  {
+   "id": "17d3bd1362269f1443c5",
+   "published_at": "2026-12-14T12:52:19+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "Kotak Bank outage hits Net banking, UPI, apps & ATMs",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/kotak-mahindra-bank-outage-disrupts-upi-mobile-banking-atms-across-india/article71813123.ece",
+   "symbols": [
+    "KOTAKBANK"
+   ],
+   "cluster_id": "17d3bd1362269f1443c5",
+   "label": "negative",
+   "p_pos": 0.0036,
+   "p_neg": 0.952,
+   "p_neu": 0.0444,
+   "score": -0.9484,
+   "cluster_size": 1
+  },
+  {
+   "id": "1b94a5754c183db2eeb1",
+   "published_at": "2026-12-14T07:09:21+05:30",
+   "source": "The Economic Times",
+   "title": "Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop 2% each",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms",
    "symbols": [
     "ITC"
    ],
-   "cluster_id": "d12ac12f36d7c5bf0d61",
+   "cluster_id": "1b94a5754c183db2eeb1",
    "label": "negative",
-   "p_pos": 0.1606,
-   "p_neg": 0.6694,
-   "p_neu": 0.17,
-   "score": -0.5088,
+   "p_pos": 0.0036,
+   "p_neg": 0.9892,
+   "p_neu": 0.0072,
+   "score": -0.9855,
+   "cluster_size": 1
+  },
+  {
+   "id": "fe15c915c8c113f56d44",
+   "published_at": "2026-12-12T15:20:34+05:30",
+   "source": "The Economic Times",
+   "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
+   "symbols": [
+    "SBIN",
+    "BHARTIARTL"
+   ],
+   "cluster_id": "fe15c915c8c113f56d44",
+   "label": "neutral",
+   "p_pos": 0.4916,
+   "p_neg": 0.0061,
+   "p_neu": 0.5023,
+   "score": 0.4855,
    "cluster_size": 1
   }
  ]
