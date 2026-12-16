@@ -12,21 +12,21 @@
  {
   "scheme_code": "101758",
   "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-  "date": "2026-12-15",
-  "nav": 64.8882,
-  "r": 0.000305,
-  "sigma": 0.000787,
-  "z": 0.387618,
+  "date": "2026-12-16",
+  "nav": 64.8861,
+  "r": -3.2e-05,
+  "sigma": 0.000767,
+  "z": -0.042188,
   "flag": false
  },
  {
   "scheme_code": "100868",
   "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-  "date": "2026-12-15",
-  "nav": 5598.4948,
-  "r": 0.000204,
-  "sigma": 0.000215,
-  "z": 0.95113,
+  "date": "2026-12-16",
+  "nav": 5599.781,
+  "r": 0.00023,
+  "sigma": 0.000214,
+  "z": 1.073711,
   "flag": false
  }
 ]

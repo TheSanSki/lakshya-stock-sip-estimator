@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-16T06:46:14+00:00",
+ "generated_at": "2026-12-16T21:55:09+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -45,26 +45,129 @@
   {
    "scheme_code": "101758",
    "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-   "date": "2026-12-15",
-   "nav": 64.8882,
-   "r": 0.000305,
-   "sigma": 0.000787,
-   "z": 0.387618,
+   "date": "2026-12-16",
+   "nav": 64.8861,
+   "r": -3.2e-05,
+   "sigma": 0.000767,
+   "z": -0.042188,
    "flag": false
   },
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-15",
-   "nav": 5598.4948,
-   "r": 0.000204,
-   "sigma": 0.000215,
-   "z": 0.95113,
+   "date": "2026-12-16",
+   "nav": 5599.781,
+   "r": 0.00023,
+   "sigma": 0.000214,
+   "z": 1.073711,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "f0be870dbedd289a661a",
+   "published_at": "2026-12-16T22:12:30+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "L&T architect AM Naik dies at 84",
+   "link": "https://www.thehindubusinessline.com/companies/lt-architect-am-naik-dies-at-84/article71824212.ece",
+   "symbols": [
+    "LT"
+   ],
+   "cluster_id": "f0be870dbedd289a661a",
+   "label": "neutral",
+   "p_pos": 0.0096,
+   "p_neg": 0.0301,
+   "p_neu": 0.9603,
+   "score": -0.0206,
+   "cluster_size": 1
+  },
+  {
+   "id": "f69b0df0fe5b3741e58f",
+   "published_at": "2026-12-16T21:40:52+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "Reliance Industries set to join Repsol and ONGC in Venezuela oil project, sources say",
+   "link": "https://www.thehindubusinessline.com/companies/reliance-industries-set-to-join-repsol-and-ongc-in-venezuela-oil-project-sources-say/article71824086.ece",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "f69b0df0fe5b3741e58f",
+   "label": "neutral",
+   "p_pos": 0.0165,
+   "p_neg": 0.004,
+   "p_neu": 0.9795,
+   "score": 0.0125,
+   "cluster_size": 1
+  },
+  {
+   "id": "10cac97c2668f1ebc99f",
+   "published_at": "2026-12-16T21:02:49+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "L&T Chairman Emeritus AM Naik passes away at 84",
+   "link": "https://www.thehindubusinessline.com/companies/lt-chairman-emeritus-am-naik-passes-away-at-84/article71823316.ece",
+   "symbols": [
+    "LT"
+   ],
+   "cluster_id": "10cac97c2668f1ebc99f",
+   "label": "neutral",
+   "p_pos": 0.0073,
+   "p_neg": 0.0138,
+   "p_neu": 0.979,
+   "score": -0.0065,
+   "cluster_size": 1
+  },
+  {
+   "id": "4104165f38371143b23f",
+   "published_at": "2026-12-16T18:31:22+05:30",
+   "source": "Mint",
+   "title": "Infosys tightens WFH rules: 6 hours required in office for a full workday from January 2027",
+   "link": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+   "symbols": [
+    "INFY"
+   ],
+   "cluster_id": "4104165f38371143b23f",
+   "label": "neutral",
+   "p_pos": 0.0038,
+   "p_neg": 0.0583,
+   "p_neu": 0.9379,
+   "score": -0.0545,
+   "cluster_size": 1
+  },
+  {
+   "id": "5f39e8dd5a0eaa4ff40b",
+   "published_at": "2026-12-16T16:29:46+05:30",
+   "source": "Mint",
+   "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+   "symbols": [
+    "HDFCBANK",
+    "SBIN"
+   ],
+   "cluster_id": "5f39e8dd5a0eaa4ff40b",
+   "label": "positive",
+   "p_pos": 0.9836,
+   "p_neg": 0.0082,
+   "p_neu": 0.0082,
+   "score": 0.9755,
+   "cluster_size": 1
+  },
+  {
+   "id": "a9226a7acf7c123227b8",
+   "published_at": "2026-12-16T14:17:57+05:30",
+   "source": "Mint",
+   "title": "Stocks to buy and sell: Jefferies cuts weight on RIL, Coforge, exits Hindustan Zinc; adds LG Electronics, M&amp;M | List",
+   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-and-sell-jefferies-cuts-weight-on-ril-coforge-exits-hindustan-zinc-adds-lg-electronics-m-m-list-11797409218255.html",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "a9226a7acf7c123227b8",
+   "label": "negative",
+   "p_pos": 0.082,
+   "p_neg": 0.8592,
+   "p_neu": 0.0588,
+   "score": -0.7772,
+   "cluster_size": 1
+  },
   {
    "id": "94ab613f90a991b743e3",
    "published_at": "2026-12-16T10:53:01+05:30",
