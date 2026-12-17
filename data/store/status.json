@@ -1,51 +1,51 @@
 {
  "sources": {
   "prices": {
-   "last_attempt": "2026-12-16T21:53:46+00:00",
+   "last_attempt": "2026-12-17T18:35:34+00:00",
    "ok": true,
-   "detail": "98 bars fetched, 0 new, latest 2026-12-15",
-   "last_success": "2026-12-16T21:53:46+00:00"
+   "detail": "112 bars fetched, 14 new, latest 2026-12-16",
+   "last_success": "2026-12-17T18:35:34+00:00"
   },
   "funds": {
-   "last_attempt": "2026-12-16T21:53:49+00:00",
+   "last_attempt": "2026-12-17T18:35:37+00:00",
    "ok": true,
    "detail": "3 funds",
-   "last_success": "2026-12-16T21:53:49+00:00"
+   "last_success": "2026-12-17T18:35:37+00:00"
   },
   "announcements": {
-   "last_attempt": "2026-12-16T21:54:52+00:00",
+   "last_attempt": "2026-12-17T18:36:40+00:00",
    "ok": false,
    "detail": "RuntimeError: announcements: The read operation timed out; financial_results: nsearchives.nseindia.com was unreachable earlier in this run; skipped https://nsearchives.nseindia.com/content/RSS/Financial_Results.xml; board_meetings: nsearchives.nseindia.com was unreachable earlier in this run; skippe"
   },
   "alerts": {
-   "last_attempt": "2026-12-16T21:55:09+00:00",
+   "last_attempt": "2026-12-17T18:36:55+00:00",
    "ok": true,
-   "detail": "12 stocks tested on 2026-12-15, 0 moves, 0 volume flags",
-   "last_success": "2026-12-16T21:55:09+00:00"
+   "detail": "12 stocks tested on 2026-12-16, 1 moves, 0 volume flags",
+   "last_success": "2026-12-17T18:36:55+00:00"
   },
   "digest": {
-   "last_attempt": "2026-12-16T21:55:09+00:00",
+   "last_attempt": "2026-12-17T18:36:56+00:00",
    "ok": true,
-   "detail": "digest for 2026-12-15",
-   "last_success": "2026-12-16T21:55:09+00:00"
+   "detail": "digest for 2026-12-16",
+   "last_success": "2026-12-17T18:36:56+00:00"
   },
   "daily_job": {
-   "last_attempt": "2026-12-16T21:55:09+00:00",
+   "last_attempt": "2026-12-17T18:36:56+00:00",
    "ok": false,
    "detail": "failed steps: ['announcements']"
   },
   "news": {
-   "last_attempt": "2026-12-16T21:55:09+00:00",
+   "last_attempt": "2026-12-17T18:36:55+00:00",
    "ok": true,
-   "detail": "17 watchlist headlines fetched, 6 new, 29 stories; model: scored 9",
-   "last_success": "2026-12-16T21:55:09+00:00"
+   "detail": "21 watchlist headlines fetched, 11 new, 39 stories; model: scored 14",
+   "last_success": "2026-12-17T18:36:55+00:00"
   },
   "lab": {
-   "last_attempt": "2026-12-16T21:55:09+00:00",
+   "last_attempt": "2026-12-17T18:36:56+00:00",
    "ok": true,
    "detail": "0 usable events in 0 groups",
-   "last_success": "2026-12-16T21:55:09+00:00"
+   "last_success": "2026-12-17T18:36:56+00:00"
   }
  },
- "updated_at": "2026-12-16T21:55:09+00:00"
+ "updated_at": "2026-12-17T18:36:56+00:00"
 }

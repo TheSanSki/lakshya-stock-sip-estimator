@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-16T21:55:09+00:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-17T18:36:56+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -29,17 +29,54 @@
   "benchmark": "^NSEI"
  },
  "tested": 12,
- "alerts": [],
+ "alerts": [
+  {
+   "id": "2026-12-16:SBIN",
+   "date": "2026-12-16",
+   "symbol": "SBIN",
+   "r": -0.040557,
+   "r_market": -0.009031,
+   "beta": 1.048878,
+   "AR": -0.031797,
+   "sigma": 0.011056,
+   "z": -2.876033,
+   "p": 0.004027,
+   "bh_pass": true,
+   "volume_M": 3.110097,
+   "move_alert": true,
+   "volume_flag": false,
+   "explanations": [
+    {
+     "type": "news",
+     "title": "Sensex today | Stock Market Highlights: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
+     "published_at": "2026-12-15T16:24:39+05:30",
+     "source": "The Hindu BusinessLine",
+     "label": "negative",
+     "score": -0.9847
+    },
+    {
+     "type": "news",
+     "title": "Sensex today | Stock Market Live: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
+     "published_at": "2026-12-15T15:56:53+05:30",
+     "source": "The Hindu BusinessLine",
+     "label": "negative",
+     "score": -0.9852
+    }
+   ]
+  }
+ ],
  "volume_flags": [],
  "funds": [
   {
    "scheme_code": "100822",
    "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-   "date": "2026-12-15",
-   "nav": 179.635,
-   "r": -0.001199,
-   "sigma": 0.009625,
-   "z": -0.124551,
+   "date": "2026-12-16",
+   "nav": 178.0113,
+   "r": -0.009039,
+   "sigma": 0.009336,
+   "z": -0.96816,
    "flag": false
   },
   {
@@ -65,6 +102,197 @@
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "3517cea5a4f1c708d021",
+   "published_at": "2026-12-17T17:19:45+05:30",
+   "source": "Mint",
+   "title": "Private banks may outperform PSBs, says Motilal Oswal; ICICI Bank, HDFC Bank, Kotak among top picks | What lies ahead?",
+   "link": "https://www.livemint.com/market/stock-market-news/private-banks-may-outperform-psbs-says-motilal-oswal-icici-bank-hdfc-bank-kotak-among-top-picks-what-lies-ahead-11797506070706.html",
+   "symbols": [
+    "ICICIBANK",
+    "HDFCBANK"
+   ],
+   "cluster_id": "3517cea5a4f1c708d021",
+   "label": "positive",
+   "p_pos": 0.9467,
+   "p_neg": 0.0037,
+   "p_neu": 0.0496,
+   "score": 0.9431,
+   "cluster_size": 1
+  },
+  {
+   "id": "e597d2d51d97eadc3a80",
+   "published_at": "2026-12-17T16:41:39+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "Reliance-led consortium to develop Venezuela oil block, to target 30-fold jump in heavy crude output",
+   "link": "https://www.thehindubusinessline.com/companies/reliance-led-consortium-to-develop-venezuela-oil-block-to-target-30-fold-jump-in-heavy-crude-output/article71825533.ece",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "e597d2d51d97eadc3a80",
+   "label": "positive",
+   "p_pos": 0.9755,
+   "p_neg": 0.0028,
+   "p_neu": 0.0217,
+   "score": 0.9728,
+   "cluster_size": 1
+  },
+  {
+   "id": "7112e8fbe6ad866266b0",
+   "published_at": "2026-12-17T15:12:07+05:30",
+   "source": "Mint",
+   "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
+   "link": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
+   "symbols": [
+    "TCS",
+    "HDFCBANK",
+    "ITC",
+    "INFY"
+   ],
+   "cluster_id": "7112e8fbe6ad866266b0",
+   "label": "neutral",
+   "p_pos": 0.0477,
+   "p_neg": 0.0065,
+   "p_neu": 0.9459,
+   "score": 0.0412,
+   "cluster_size": 1
+  },
+  {
+   "id": "88789584559626045d7f",
+   "published_at": "2026-12-17T15:09:23+05:30",
+   "source": "Mint",
+   "title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
+   "link": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "88789584559626045d7f",
+   "label": "negative",
+   "p_pos": 0.0032,
+   "p_neg": 0.9895,
+   "p_neu": 0.0073,
+   "score": -0.9863,
+   "cluster_size": 1
+  },
+  {
+   "id": "3e91bab8499a97a673b4",
+   "published_at": "2026-12-17T13:03:18+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "3e91bab8499a97a673b4",
+   "label": "negative",
+   "p_pos": 0.0028,
+   "p_neg": 0.9883,
+   "p_neu": 0.0089,
+   "score": -0.9855,
+   "cluster_size": 1
+  },
+  {
+   "id": "c58903587d567a76f9cf",
+   "published_at": "2026-12-17T11:27:42+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "LT Foods launches new DAAWAT Super Basmati ad campaign",
+   "link": "https://www.thehindubusinessline.com/markets/lt-foods-launches-new-daawat-super-basmati-ad-campaign/article71825833.ece",
+   "symbols": [
+    "LT"
+   ],
+   "cluster_id": "c58903587d567a76f9cf",
+   "label": "neutral",
+   "p_pos": 0.0227,
+   "p_neg": 0.0044,
+   "p_neu": 0.9729,
+   "score": 0.0183,
+   "cluster_size": 1
+  },
+  {
+   "id": "96ac67d1ac24b9b35153",
+   "published_at": "2026-12-17T10:16:42+05:30",
+   "source": "Mint",
+   "title": "Reliance taps into Venezuela, with OVL and Repsol as partners",
+   "link": "https://www.livemint.com/companies/news/reliance-industries-ongc-videsh-repsol-venezuela-oil-gas-deal-11797478549561.html",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "96ac67d1ac24b9b35153",
+   "label": "neutral",
+   "p_pos": 0.3906,
+   "p_neg": 0.0033,
+   "p_neu": 0.6061,
+   "score": 0.3874,
+   "cluster_size": 1
+  },
+  {
+   "id": "b6a0b41a41cc94a76e25",
+   "published_at": "2026-12-17T10:13:04+05:30",
+   "source": "Mint",
+   "title": "‘Doing everything other than increasing salaries’: Infosys office attendance rule sparks backlash",
+   "link": "https://www.livemint.com/companies/news/doing-everything-other-than-increasing-salaries-infosys-office-attendance-rule-sparks-backlash-11797482175800.html",
+   "symbols": [
+    "INFY"
+   ],
+   "cluster_id": "b6a0b41a41cc94a76e25",
+   "label": "negative",
+   "p_pos": 0.0092,
+   "p_neg": 0.934,
+   "p_neu": 0.0568,
+   "score": -0.9249,
+   "cluster_size": 1
+  },
+  {
+   "id": "022a82290de7c6f502ac",
+   "published_at": "2026-12-17T10:09:31+05:30",
+   "source": "The Economic Times",
+   "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "022a82290de7c6f502ac",
+   "label": "positive",
+   "p_pos": 0.7856,
+   "p_neg": 0.0931,
+   "p_neu": 0.1213,
+   "score": 0.6925,
+   "cluster_size": 1
+  },
+  {
+   "id": "9c1d21a6aac3d47e4f8c",
+   "published_at": "2026-12-17T09:06:10+05:30",
+   "source": "The Economic Times",
+   "title": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "9c1d21a6aac3d47e4f8c",
+   "label": "neutral",
+   "p_pos": 0.025,
+   "p_neg": 0.0044,
+   "p_neu": 0.9706,
+   "score": 0.0206,
+   "cluster_size": 1
+  },
+  {
+   "id": "70b072a399b085df1362",
+   "published_at": "2026-12-17T09:00:49+05:30",
+   "source": "Mint",
+   "title": "Reliance enters Venezuela's oil exploration and production sector with $7.5 billion project alongside Repsol, ONGC",
+   "link": "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "70b072a399b085df1362",
+   "label": "neutral",
+   "p_pos": 0.3843,
+   "p_neg": 0.0037,
+   "p_neu": 0.6121,
+   "score": 0.3806,
+   "cluster_size": 1
+  },
   {
    "id": "f0be870dbedd289a661a",
    "published_at": "2026-12-16T22:12:30+05:30",
@@ -390,109 +618,6 @@
    "p_neg": 0.0077,
    "p_neu": 0.453,
    "score": 0.5316,
-   "cluster_size": 1
-  },
-  {
-   "id": "629e23c43a525816e982",
-   "published_at": "2026-12-15T07:02:23+05:30",
-   "source": "The Economic Times",
-   "title": "Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat; Infosys drops 2%, SBI Life up 2%",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lt-mm-share-price-15-december-2026/liveblog/136744055.cms",
-   "symbols": [
-    "INFY",
-    "SBIN"
-   ],
-   "cluster_id": "629e23c43a525816e982",
-   "label": "negative",
-   "p_pos": 0.0046,
-   "p_neg": 0.9891,
-   "p_neu": 0.0063,
-   "score": -0.9845,
-   "cluster_size": 1
-  },
-  {
-   "id": "8eb543386087ff36e3f4",
-   "published_at": "2026-12-14T17:43:31+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "PepsiCo not worried by competition from Reliance's Campa, says CEO",
-   "link": "https://www.thehindubusinessline.com/companies/pepsico-not-worried-by-competition-from-reliances-campa-says-ceo/article71813502.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "8eb543386087ff36e3f4",
-   "label": "neutral",
-   "p_pos": 0.0143,
-   "p_neg": 0.305,
-   "p_neu": 0.6807,
-   "score": -0.2907,
-   "cluster_size": 1
-  },
-  {
-   "id": "6fb8b19bf8e3f3f8cb92",
-   "published_at": "2026-12-14T14:39:55+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "SBI MF launches NFO on MSCI India ETF",
-   "link": "https://www.thehindubusinessline.com/markets/sbi-mf-launches-nfo-on-msci-india-etf/article71813197.ece",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "6fb8b19bf8e3f3f8cb92",
-   "label": "neutral",
-   "p_pos": 0.0035,
-   "p_neg": 0.0085,
-   "p_neu": 0.988,
-   "score": -0.005,
-   "cluster_size": 1
-  },
-  {
-   "id": "2110cc5ab000df5bfa1d",
-   "published_at": "2026-12-14T13:07:10+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "HDFC Bank shares holds flat after early gains fade",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-holds-flat-after-early-gains-fade/article71813043.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "2110cc5ab000df5bfa1d",
-   "label": "neutral",
-   "p_pos": 0.004,
-   "p_neg": 0.069,
-   "p_neu": 0.9271,
-   "score": -0.065,
-   "cluster_size": 1
-  },
-  {
-   "id": "17d3bd1362269f1443c5",
-   "published_at": "2026-12-14T12:52:19+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Kotak Bank outage hits Net banking, UPI, apps & ATMs",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/kotak-mahindra-bank-outage-disrupts-upi-mobile-banking-atms-across-india/article71813123.ece",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "cluster_id": "17d3bd1362269f1443c5",
-   "label": "negative",
-   "p_pos": 0.0036,
-   "p_neg": 0.952,
-   "p_neu": 0.0444,
-   "score": -0.9484,
-   "cluster_size": 1
-  },
-  {
-   "id": "1b94a5754c183db2eeb1",
-   "published_at": "2026-12-14T07:09:21+05:30",
-   "source": "The Economic Times",
-   "title": "Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop 2% each",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms",
-   "symbols": [
-    "ITC"
-   ],
-   "cluster_id": "1b94a5754c183db2eeb1",
-   "label": "negative",
-   "p_pos": 0.0036,
-   "p_neg": 0.9892,
-   "p_neu": 0.0072,
-   "score": -0.9855,
    "cluster_size": 1
   }
  ]
