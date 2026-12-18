@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-17T18:36:56+00:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T18:18:45+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -29,79 +29,161 @@
   "benchmark": "^NSEI"
  },
  "tested": 12,
- "alerts": [
-  {
-   "id": "2026-12-16:SBIN",
-   "date": "2026-12-16",
-   "symbol": "SBIN",
-   "r": -0.040557,
-   "r_market": -0.009031,
-   "beta": 1.048878,
-   "AR": -0.031797,
-   "sigma": 0.011056,
-   "z": -2.876033,
-   "p": 0.004027,
-   "bh_pass": true,
-   "volume_M": 3.110097,
-   "move_alert": true,
-   "volume_flag": false,
-   "explanations": [
-    {
-     "type": "news",
-     "title": "Sensex today | Stock Market Highlights: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
-     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
-     "published_at": "2026-12-15T16:24:39+05:30",
-     "source": "The Hindu BusinessLine",
-     "label": "negative",
-     "score": -0.9847
-    },
-    {
-     "type": "news",
-     "title": "Sensex today | Stock Market Live: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
-     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
-     "published_at": "2026-12-15T15:56:53+05:30",
-     "source": "The Hindu BusinessLine",
-     "label": "negative",
-     "score": -0.9852
-    }
-   ]
-  }
- ],
+ "alerts": [],
  "volume_flags": [],
  "funds": [
   {
    "scheme_code": "100822",
    "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-   "date": "2026-12-16",
-   "nav": 178.0113,
-   "r": -0.009039,
-   "sigma": 0.009336,
-   "z": -0.96816,
+   "date": "2026-12-17",
+   "nav": 177.9651,
+   "r": -0.00026,
+   "sigma": 0.009319,
+   "z": -0.027851,
    "flag": false
   },
   {
    "scheme_code": "101758",
    "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-   "date": "2026-12-16",
-   "nav": 64.8861,
-   "r": -3.2e-05,
-   "sigma": 0.000767,
-   "z": -0.042188,
+   "date": "2026-12-17",
+   "nav": 64.8741,
+   "r": -0.000185,
+   "sigma": 0.000744,
+   "z": -0.248643,
    "flag": false
   },
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-16",
-   "nav": 5599.781,
-   "r": 0.00023,
-   "sigma": 0.000214,
-   "z": 1.073711,
+   "date": "2026-12-17",
+   "nav": 5601.1382,
+   "r": 0.000242,
+   "sigma": 0.000215,
+   "z": 1.127563,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "d2c8d6f169a93d1b3f1a",
+   "published_at": "2026-12-18T23:17:33+05:30",
+   "source": "Mint",
+   "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+   "link": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+   "symbols": [
+    "KOTAKBANK"
+   ],
+   "cluster_id": "d2c8d6f169a93d1b3f1a",
+   "label": "positive",
+   "p_pos": 0.9247,
+   "p_neg": 0.0038,
+   "p_neu": 0.0715,
+   "score": 0.9209,
+   "cluster_size": 1
+  },
+  {
+   "id": "229d3f3545224177cd2b",
+   "published_at": "2026-12-18T19:46:27+05:30",
+   "source": "Mint",
+   "title": "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?",
+   "link": "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "229d3f3545224177cd2b",
+   "label": "neutral",
+   "p_pos": 0.1675,
+   "p_neg": 0.0048,
+   "p_neu": 0.8277,
+   "score": 0.1627,
+   "cluster_size": 1
+  },
+  {
+   "id": "2eb97a4aef5b96d6e84e",
+   "published_at": "2026-12-18T15:23:44+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "20 Stocks to watch, Dec 17: BSE, E2E Networks, ICICI Bank, Shalimar Paints, KEC International",
+   "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-bse-e2e-networks-icici-bank-shalimar-paints-kec-international/article71829646.ece",
+   "symbols": [
+    "ICICIBANK"
+   ],
+   "cluster_id": "2eb97a4aef5b96d6e84e",
+   "label": "neutral",
+   "p_pos": 0.0151,
+   "p_neg": 0.006,
+   "p_neu": 0.9789,
+   "score": 0.0091,
+   "cluster_size": 1
+  },
+  {
+   "id": "a1dea25b20682daae5f1",
+   "published_at": "2026-12-18T13:27:52+05:30",
+   "source": "Mint",
+   "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
+   "link": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "a1dea25b20682daae5f1",
+   "label": "positive",
+   "p_pos": 0.9894,
+   "p_neg": 0.0059,
+   "p_neu": 0.0046,
+   "score": 0.9835,
+   "cluster_size": 1
+  },
+  {
+   "id": "ca51824e1df010b67317",
+   "published_at": "2026-12-18T13:01:19+05:30",
+   "source": "Mint",
+   "title": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
+   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
+   "symbols": [
+    "ITC"
+   ],
+   "cluster_id": "ca51824e1df010b67317",
+   "label": "positive",
+   "p_pos": 0.9742,
+   "p_neg": 0.0047,
+   "p_neu": 0.0211,
+   "score": 0.9695,
+   "cluster_size": 1
+  },
+  {
+   "id": "769f15b6529d18da7c6f",
+   "published_at": "2026-12-18T11:43:27+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "HDFC Bank shares slips, stock hovers near ₹874",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "769f15b6529d18da7c6f",
+   "label": "negative",
+   "p_pos": 0.0027,
+   "p_neg": 0.988,
+   "p_neu": 0.0093,
+   "score": -0.9854,
+   "cluster_size": 1
+  },
+  {
+   "id": "0ebb17eb66918aab20f9",
+   "published_at": "2026-12-18T09:41:01+05:30",
+   "source": "The Economic Times",
+   "title": "ITC among 4 stocks closed above VWAP. Do you own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/itc-among-4-stocks-closed-above-vwap-do-you-own-any/slideshow/136839461.cms",
+   "symbols": [
+    "ITC"
+   ],
+   "cluster_id": "0ebb17eb66918aab20f9",
+   "label": "positive",
+   "p_pos": 0.4965,
+   "p_neg": 0.016,
+   "p_neu": 0.4875,
+   "score": 0.4805,
+   "cluster_size": 1
+  },
   {
    "id": "3517cea5a4f1c708d021",
    "published_at": "2026-12-17T17:19:45+05:30",
@@ -497,127 +579,6 @@
    "p_neg": 0.075,
    "p_neu": 0.92,
    "score": -0.0701,
-   "cluster_size": 1
-  },
-  {
-   "id": "eaab53213e494b6767f4",
-   "published_at": "2026-12-15T16:24:39+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Sensex today | Stock Market Highlights: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "eaab53213e494b6767f4",
-   "label": "negative",
-   "p_pos": 0.0042,
-   "p_neg": 0.9889,
-   "p_neu": 0.0069,
-   "score": -0.9847,
-   "cluster_size": 1
-  },
-  {
-   "id": "7f007a8f153a6f36390f",
-   "published_at": "2026-12-15T15:56:53+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Sensex today | Stock Market Live: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "7f007a8f153a6f36390f",
-   "label": "negative",
-   "p_pos": 0.0038,
-   "p_neg": 0.989,
-   "p_neu": 0.0072,
-   "score": -0.9852,
-   "cluster_size": 1
-  },
-  {
-   "id": "4e550edd1079e514e110",
-   "published_at": "2026-12-15T13:44:57+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Reliance Industries exports record volume of fuels to EU in November: CREA",
-   "link": "https://www.thehindubusinessline.com/companies/reliance-industries-exports-record-volume-of-fuels-to-eu-in-november-crea/article71817131.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "4e550edd1079e514e110",
-   "label": "positive",
-   "p_pos": 0.646,
-   "p_neg": 0.0057,
-   "p_neu": 0.3483,
-   "score": 0.6403,
-   "cluster_size": 1
-  },
-  {
-   "id": "0c12d3942014ebf688fb",
-   "published_at": "2026-12-15T13:21:31+05:30",
-   "source": "Mint",
-   "title": "Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB | Target, SL",
-   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html",
-   "symbols": [
-    "HDFCBANK",
-    "INFY"
-   ],
-   "cluster_id": "0c12d3942014ebf688fb",
-   "label": "positive",
-   "p_pos": 0.9792,
-   "p_neg": 0.0042,
-   "p_neu": 0.0166,
-   "score": 0.975,
-   "cluster_size": 1
-  },
-  {
-   "id": "bc535dc9ff7800459c12",
-   "published_at": "2026-12-15T12:06:46+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "HDFC Bank edges higher after management reshuffle, ESOP grant",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-edges-higher-after-management-reshuffle-esop-grant/article71816775.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "bc535dc9ff7800459c12",
-   "label": "positive",
-   "p_pos": 0.9908,
-   "p_neg": 0.0048,
-   "p_neu": 0.0044,
-   "score": 0.986,
-   "cluster_size": 1
-  },
-  {
-   "id": "e1f3473f3dd7ffc33fb2",
-   "published_at": "2026-12-15T11:49:22+05:30",
-   "source": "The Economic Times",
-   "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
-   "symbols": [
-    "HDFCBANK",
-    "TCS"
-   ],
-   "cluster_id": "e1f3473f3dd7ffc33fb2",
-   "label": "positive",
-   "p_pos": 0.8901,
-   "p_neg": 0.0032,
-   "p_neu": 0.1067,
-   "score": 0.8868,
-   "cluster_size": 1
-  },
-  {
-   "id": "58e22a805e055175adb0",
-   "published_at": "2026-12-15T10:15:13+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Stocks to Watch, Dec 15: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech",
-   "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
-   "symbols": [
-    "LT"
-   ],
-   "cluster_id": "58e22a805e055175adb0",
-   "label": "positive",
-   "p_pos": 0.5393,
-   "p_neg": 0.0077,
-   "p_neu": 0.453,
-   "score": 0.5316,
    "cluster_size": 1
   }
  ]

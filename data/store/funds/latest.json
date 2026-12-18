@@ -2,31 +2,31 @@
  {
   "scheme_code": "100822",
   "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-  "date": "2026-12-16",
-  "nav": 178.0113,
-  "r": -0.009039,
-  "sigma": 0.009336,
-  "z": -0.96816,
+  "date": "2026-12-17",
+  "nav": 177.9651,
+  "r": -0.00026,
+  "sigma": 0.009319,
+  "z": -0.027851,
   "flag": false
  },
  {
   "scheme_code": "101758",
   "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-  "date": "2026-12-16",
-  "nav": 64.8861,
-  "r": -3.2e-05,
-  "sigma": 0.000767,
-  "z": -0.042188,
+  "date": "2026-12-17",
+  "nav": 64.8741,
+  "r": -0.000185,
+  "sigma": 0.000744,
+  "z": -0.248643,
   "flag": false
  },
  {
   "scheme_code": "100868",
   "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-  "date": "2026-12-16",
-  "nav": 5599.781,
-  "r": 0.00023,
-  "sigma": 0.000214,
-  "z": 1.073711,
+  "date": "2026-12-17",
+  "nav": 5601.1382,
+  "r": 0.000242,
+  "sigma": 0.000215,
+  "z": 1.127563,
   "flag": false
  }
 ]
