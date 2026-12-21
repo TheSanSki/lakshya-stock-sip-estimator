@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T18:18:45+00:00",
+ "generated_at": "2026-12-21T21:49:35+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -35,36 +35,155 @@
   {
    "scheme_code": "100822",
    "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-   "date": "2026-12-17",
-   "nav": 177.9651,
-   "r": -0.00026,
-   "sigma": 0.009319,
-   "z": -0.027851,
+   "date": "2026-12-18",
+   "nav": 178.4378,
+   "r": 0.002656,
+   "sigma": 0.009035,
+   "z": 0.293986,
    "flag": false
   },
   {
    "scheme_code": "101758",
    "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-   "date": "2026-12-17",
-   "nav": 64.8741,
-   "r": -0.000185,
-   "sigma": 0.000744,
-   "z": -0.248643,
+   "date": "2026-12-18",
+   "nav": 64.8612,
+   "r": -0.000199,
+   "sigma": 0.000723,
+   "z": -0.275198,
    "flag": false
   },
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-17",
-   "nav": 5601.1382,
-   "r": 0.000242,
-   "sigma": 0.000215,
-   "z": 1.127563,
+   "date": "2026-12-21",
+   "nav": 5605.4508,
+   "r": 0.000178,
+   "sigma": 0.00023,
+   "z": 0.774778,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "01dafada918c7199f3aa",
+   "published_at": "2026-12-21T14:59:18+05:30",
+   "source": "Mint",
+   "title": "Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra",
+   "link": "https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "01dafada918c7199f3aa",
+   "label": "positive",
+   "p_pos": 0.9737,
+   "p_neg": 0.0025,
+   "p_neu": 0.0238,
+   "score": 0.9712,
+   "cluster_size": 1
+  },
+  {
+   "id": "451dc142df45383d6d2c",
+   "published_at": "2026-12-21T14:55:21+05:30",
+   "source": "Mint",
+   "title": "HDFC Bank, Nestle India, Godawari Power, Rentomojo and more: Nirmal Bang shares New Year 2027 picks; check targets",
+   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-nestle-india-godawari-power-rentomojo-and-more-nirmal-bang-shares-new-year-2027-picks-check-targets-11797844159678.html",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "451dc142df45383d6d2c",
+   "label": "positive",
+   "p_pos": 0.8962,
+   "p_neg": 0.005,
+   "p_neu": 0.0988,
+   "score": 0.8912,
+   "cluster_size": 1
+  },
+  {
+   "id": "c40ee6438863929cf4d7",
+   "published_at": "2026-12-21T14:44:09+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "HDFC Bank shares dip after flat opening; down 0.39% weekly",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-slip-after-flat-opening/article71840199.ece",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "c40ee6438863929cf4d7",
+   "label": "negative",
+   "p_pos": 0.0037,
+   "p_neg": 0.9894,
+   "p_neu": 0.0069,
+   "score": -0.9858,
+   "cluster_size": 1
+  },
+  {
+   "id": "09001bcd8b57c19a2e32",
+   "published_at": "2026-12-21T12:54:37+05:30",
+   "source": "The Economic Times",
+   "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "09001bcd8b57c19a2e32",
+   "label": "positive",
+   "p_pos": 0.507,
+   "p_neg": 0.0065,
+   "p_neu": 0.4866,
+   "score": 0.5005,
+   "cluster_size": 1
+  },
+  {
+   "id": "2b074bff669b17c5fd81",
+   "published_at": "2026-12-21T12:43:40+05:30",
+   "source": "The Economic Times",
+   "title": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "2b074bff669b17c5fd81",
+   "label": "positive",
+   "p_pos": 0.566,
+   "p_neg": 0.0065,
+   "p_neu": 0.4275,
+   "score": 0.5594,
+   "cluster_size": 1
+  },
+  {
+   "id": "2251e8c074892ea5e206",
+   "published_at": "2026-12-21T11:02:43+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy’s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin",
+   "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece",
+   "symbols": [
+    "KOTAKBANK"
+   ],
+   "cluster_id": "2251e8c074892ea5e206",
+   "label": "neutral",
+   "p_pos": 0.2944,
+   "p_neg": 0.0066,
+   "p_neu": 0.699,
+   "score": 0.2877,
+   "cluster_size": 1
+  },
+  {
+   "id": "683e56cba2fe055ef6f4",
+   "published_at": "2026-12-19T15:16:41+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "Reliance Industries dissolves China-based subsidiary Radisys Shanghai",
+   "link": "https://www.thehindubusinessline.com/companies/reliance-industries-dissolves-china-based-subsidiary-radisys-shanghai/article71834617.ece",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "683e56cba2fe055ef6f4",
+   "label": "neutral",
+   "p_pos": 0.0045,
+   "p_neg": 0.1484,
+   "p_neu": 0.8471,
+   "score": -0.1439,
+   "cluster_size": 1
+  },
   {
    "id": "d2c8d6f169a93d1b3f1a",
    "published_at": "2026-12-18T23:17:33+05:30",
@@ -182,403 +301,6 @@
    "p_neg": 0.016,
    "p_neu": 0.4875,
    "score": 0.4805,
-   "cluster_size": 1
-  },
-  {
-   "id": "3517cea5a4f1c708d021",
-   "published_at": "2026-12-17T17:19:45+05:30",
-   "source": "Mint",
-   "title": "Private banks may outperform PSBs, says Motilal Oswal; ICICI Bank, HDFC Bank, Kotak among top picks | What lies ahead?",
-   "link": "https://www.livemint.com/market/stock-market-news/private-banks-may-outperform-psbs-says-motilal-oswal-icici-bank-hdfc-bank-kotak-among-top-picks-what-lies-ahead-11797506070706.html",
-   "symbols": [
-    "ICICIBANK",
-    "HDFCBANK"
-   ],
-   "cluster_id": "3517cea5a4f1c708d021",
-   "label": "positive",
-   "p_pos": 0.9467,
-   "p_neg": 0.0037,
-   "p_neu": 0.0496,
-   "score": 0.9431,
-   "cluster_size": 1
-  },
-  {
-   "id": "e597d2d51d97eadc3a80",
-   "published_at": "2026-12-17T16:41:39+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Reliance-led consortium to develop Venezuela oil block, to target 30-fold jump in heavy crude output",
-   "link": "https://www.thehindubusinessline.com/companies/reliance-led-consortium-to-develop-venezuela-oil-block-to-target-30-fold-jump-in-heavy-crude-output/article71825533.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "e597d2d51d97eadc3a80",
-   "label": "positive",
-   "p_pos": 0.9755,
-   "p_neg": 0.0028,
-   "p_neu": 0.0217,
-   "score": 0.9728,
-   "cluster_size": 1
-  },
-  {
-   "id": "7112e8fbe6ad866266b0",
-   "published_at": "2026-12-17T15:12:07+05:30",
-   "source": "Mint",
-   "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
-   "link": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
-   "symbols": [
-    "TCS",
-    "HDFCBANK",
-    "ITC",
-    "INFY"
-   ],
-   "cluster_id": "7112e8fbe6ad866266b0",
-   "label": "neutral",
-   "p_pos": 0.0477,
-   "p_neg": 0.0065,
-   "p_neu": 0.9459,
-   "score": 0.0412,
-   "cluster_size": 1
-  },
-  {
-   "id": "88789584559626045d7f",
-   "published_at": "2026-12-17T15:09:23+05:30",
-   "source": "Mint",
-   "title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
-   "link": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "88789584559626045d7f",
-   "label": "negative",
-   "p_pos": 0.0032,
-   "p_neg": 0.9895,
-   "p_neu": 0.0073,
-   "score": -0.9863,
-   "cluster_size": 1
-  },
-  {
-   "id": "3e91bab8499a97a673b4",
-   "published_at": "2026-12-17T13:03:18+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "3e91bab8499a97a673b4",
-   "label": "negative",
-   "p_pos": 0.0028,
-   "p_neg": 0.9883,
-   "p_neu": 0.0089,
-   "score": -0.9855,
-   "cluster_size": 1
-  },
-  {
-   "id": "c58903587d567a76f9cf",
-   "published_at": "2026-12-17T11:27:42+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "LT Foods launches new DAAWAT Super Basmati ad campaign",
-   "link": "https://www.thehindubusinessline.com/markets/lt-foods-launches-new-daawat-super-basmati-ad-campaign/article71825833.ece",
-   "symbols": [
-    "LT"
-   ],
-   "cluster_id": "c58903587d567a76f9cf",
-   "label": "neutral",
-   "p_pos": 0.0227,
-   "p_neg": 0.0044,
-   "p_neu": 0.9729,
-   "score": 0.0183,
-   "cluster_size": 1
-  },
-  {
-   "id": "96ac67d1ac24b9b35153",
-   "published_at": "2026-12-17T10:16:42+05:30",
-   "source": "Mint",
-   "title": "Reliance taps into Venezuela, with OVL and Repsol as partners",
-   "link": "https://www.livemint.com/companies/news/reliance-industries-ongc-videsh-repsol-venezuela-oil-gas-deal-11797478549561.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "96ac67d1ac24b9b35153",
-   "label": "neutral",
-   "p_pos": 0.3906,
-   "p_neg": 0.0033,
-   "p_neu": 0.6061,
-   "score": 0.3874,
-   "cluster_size": 1
-  },
-  {
-   "id": "b6a0b41a41cc94a76e25",
-   "published_at": "2026-12-17T10:13:04+05:30",
-   "source": "Mint",
-   "title": "‘Doing everything other than increasing salaries’: Infosys office attendance rule sparks backlash",
-   "link": "https://www.livemint.com/companies/news/doing-everything-other-than-increasing-salaries-infosys-office-attendance-rule-sparks-backlash-11797482175800.html",
-   "symbols": [
-    "INFY"
-   ],
-   "cluster_id": "b6a0b41a41cc94a76e25",
-   "label": "negative",
-   "p_pos": 0.0092,
-   "p_neg": 0.934,
-   "p_neu": 0.0568,
-   "score": -0.9249,
-   "cluster_size": 1
-  },
-  {
-   "id": "022a82290de7c6f502ac",
-   "published_at": "2026-12-17T10:09:31+05:30",
-   "source": "The Economic Times",
-   "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
-   "symbols": [
-    "TCS"
-   ],
-   "cluster_id": "022a82290de7c6f502ac",
-   "label": "positive",
-   "p_pos": 0.7856,
-   "p_neg": 0.0931,
-   "p_neu": 0.1213,
-   "score": 0.6925,
-   "cluster_size": 1
-  },
-  {
-   "id": "9c1d21a6aac3d47e4f8c",
-   "published_at": "2026-12-17T09:06:10+05:30",
-   "source": "The Economic Times",
-   "title": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "9c1d21a6aac3d47e4f8c",
-   "label": "neutral",
-   "p_pos": 0.025,
-   "p_neg": 0.0044,
-   "p_neu": 0.9706,
-   "score": 0.0206,
-   "cluster_size": 1
-  },
-  {
-   "id": "70b072a399b085df1362",
-   "published_at": "2026-12-17T09:00:49+05:30",
-   "source": "Mint",
-   "title": "Reliance enters Venezuela's oil exploration and production sector with $7.5 billion project alongside Repsol, ONGC",
-   "link": "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "70b072a399b085df1362",
-   "label": "neutral",
-   "p_pos": 0.3843,
-   "p_neg": 0.0037,
-   "p_neu": 0.6121,
-   "score": 0.3806,
-   "cluster_size": 1
-  },
-  {
-   "id": "f0be870dbedd289a661a",
-   "published_at": "2026-12-16T22:12:30+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "L&T architect AM Naik dies at 84",
-   "link": "https://www.thehindubusinessline.com/companies/lt-architect-am-naik-dies-at-84/article71824212.ece",
-   "symbols": [
-    "LT"
-   ],
-   "cluster_id": "f0be870dbedd289a661a",
-   "label": "neutral",
-   "p_pos": 0.0096,
-   "p_neg": 0.0301,
-   "p_neu": 0.9603,
-   "score": -0.0206,
-   "cluster_size": 1
-  },
-  {
-   "id": "f69b0df0fe5b3741e58f",
-   "published_at": "2026-12-16T21:40:52+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Reliance Industries set to join Repsol and ONGC in Venezuela oil project, sources say",
-   "link": "https://www.thehindubusinessline.com/companies/reliance-industries-set-to-join-repsol-and-ongc-in-venezuela-oil-project-sources-say/article71824086.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "f69b0df0fe5b3741e58f",
-   "label": "neutral",
-   "p_pos": 0.0165,
-   "p_neg": 0.004,
-   "p_neu": 0.9795,
-   "score": 0.0125,
-   "cluster_size": 1
-  },
-  {
-   "id": "10cac97c2668f1ebc99f",
-   "published_at": "2026-12-16T21:02:49+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "L&T Chairman Emeritus AM Naik passes away at 84",
-   "link": "https://www.thehindubusinessline.com/companies/lt-chairman-emeritus-am-naik-passes-away-at-84/article71823316.ece",
-   "symbols": [
-    "LT"
-   ],
-   "cluster_id": "10cac97c2668f1ebc99f",
-   "label": "neutral",
-   "p_pos": 0.0073,
-   "p_neg": 0.0138,
-   "p_neu": 0.979,
-   "score": -0.0065,
-   "cluster_size": 1
-  },
-  {
-   "id": "4104165f38371143b23f",
-   "published_at": "2026-12-16T18:31:22+05:30",
-   "source": "Mint",
-   "title": "Infosys tightens WFH rules: 6 hours required in office for a full workday from January 2027",
-   "link": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
-   "symbols": [
-    "INFY"
-   ],
-   "cluster_id": "4104165f38371143b23f",
-   "label": "neutral",
-   "p_pos": 0.0038,
-   "p_neg": 0.0583,
-   "p_neu": 0.9379,
-   "score": -0.0545,
-   "cluster_size": 1
-  },
-  {
-   "id": "5f39e8dd5a0eaa4ff40b",
-   "published_at": "2026-12-16T16:29:46+05:30",
-   "source": "Mint",
-   "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
-   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
-   "symbols": [
-    "HDFCBANK",
-    "SBIN"
-   ],
-   "cluster_id": "5f39e8dd5a0eaa4ff40b",
-   "label": "positive",
-   "p_pos": 0.9836,
-   "p_neg": 0.0082,
-   "p_neu": 0.0082,
-   "score": 0.9755,
-   "cluster_size": 1
-  },
-  {
-   "id": "a9226a7acf7c123227b8",
-   "published_at": "2026-12-16T14:17:57+05:30",
-   "source": "Mint",
-   "title": "Stocks to buy and sell: Jefferies cuts weight on RIL, Coforge, exits Hindustan Zinc; adds LG Electronics, M&amp;M | List",
-   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-and-sell-jefferies-cuts-weight-on-ril-coforge-exits-hindustan-zinc-adds-lg-electronics-m-m-list-11797409218255.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "a9226a7acf7c123227b8",
-   "label": "negative",
-   "p_pos": 0.082,
-   "p_neg": 0.8592,
-   "p_neu": 0.0588,
-   "score": -0.7772,
-   "cluster_size": 1
-  },
-  {
-   "id": "94ab613f90a991b743e3",
-   "published_at": "2026-12-16T10:53:01+05:30",
-   "source": "Mint",
-   "title": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
-   "link": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
-   "symbols": [
-    "RELIANCE",
-    "INFY"
-   ],
-   "cluster_id": "94ab613f90a991b743e3",
-   "label": "negative",
-   "p_pos": 0.0034,
-   "p_neg": 0.9885,
-   "p_neu": 0.0081,
-   "score": -0.9851,
-   "cluster_size": 1
-  },
-  {
-   "id": "7b652081e881b89adf06",
-   "published_at": "2026-12-16T10:30:56+05:30",
-   "source": "The Economic Times",
-   "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "7b652081e881b89adf06",
-   "label": "positive",
-   "p_pos": 0.9847,
-   "p_neg": 0.004,
-   "p_neu": 0.0114,
-   "score": 0.9807,
-   "cluster_size": 1
-  },
-  {
-   "id": "c3ebbccb1eef9010ccae",
-   "published_at": "2026-12-16T10:29:59+05:30",
-   "source": "Mint",
-   "title": "Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact",
-   "link": "https://www.livemint.com/market/stock-market-news/merger-news-itc-infotech-acquires-1-67-cr-shares-of-happiest-minds-separate-listing-planned-know-ratio-stock-impact-11797396700271.html",
-   "symbols": [
-    "ITC"
-   ],
-   "cluster_id": "c3ebbccb1eef9010ccae",
-   "label": "neutral",
-   "p_pos": 0.0214,
-   "p_neg": 0.009,
-   "p_neu": 0.9697,
-   "score": 0.0124,
-   "cluster_size": 1
-  },
-  {
-   "id": "6e6654797d12c20a20b3",
-   "published_at": "2026-12-16T10:04:30+05:30",
-   "source": "The Economic Times",
-   "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "6e6654797d12c20a20b3",
-   "label": "neutral",
-   "p_pos": 0.0093,
-   "p_neg": 0.0845,
-   "p_neu": 0.9062,
-   "score": -0.0752,
-   "cluster_size": 1
-  },
-  {
-   "id": "30809eb93b85ac0777df",
-   "published_at": "2026-12-16T07:29:55+05:30",
-   "source": "Mint",
-   "title": "Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here",
-   "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-groww-maruti-suzuki-shares-in-focus-on-wednesday-december-16-full-list-here-11797384943801.html",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "30809eb93b85ac0777df",
-   "label": "neutral",
-   "p_pos": 0.012,
-   "p_neg": 0.0071,
-   "p_neu": 0.9809,
-   "score": 0.005,
-   "cluster_size": 1
-  },
-  {
-   "id": "9732f5688332fc1e6306",
-   "published_at": "2026-12-15T20:28:41+05:30",
-   "source": "Mint",
-   "title": "Delhi HC asks Airtel to preserve call records of Sunjay Kapur, Priya Kapur in will dispute",
-   "link": "https://www.livemint.com/companies/news/delhi-hc-asks-airtel-to-preserve-call-records-of-sunjay-kapur-priya-kapur-in-will-dispute-11797339290230.html",
-   "symbols": [
-    "BHARTIARTL"
-   ],
-   "cluster_id": "9732f5688332fc1e6306",
-   "label": "neutral",
-   "p_pos": 0.005,
-   "p_neg": 0.075,
-   "p_neu": 0.92,
-   "score": -0.0701,
    "cluster_size": 1
   }
  ]
