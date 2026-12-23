@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-22T20:01:39+00:00",
+ "generated_at": "2026-12-23T19:42:31+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -35,36 +35,138 @@
   {
    "scheme_code": "100822",
    "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-   "date": "2026-12-21",
-   "nav": 177.2821,
-   "r": -0.006477,
-   "sigma": 0.008784,
-   "z": -0.737353,
+   "date": "2026-12-22",
+   "nav": 176.6055,
+   "r": -0.003817,
+   "sigma": 0.008663,
+   "z": -0.440567,
    "flag": false
   },
   {
    "scheme_code": "101758",
    "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-   "date": "2026-12-21",
-   "nav": 64.8505,
-   "r": -0.000165,
-   "sigma": 0.000702,
-   "z": -0.234917,
+   "date": "2026-12-22",
+   "nav": 64.8106,
+   "r": -0.000615,
+   "sigma": 0.000682,
+   "z": -0.902087,
    "flag": false
   },
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-21",
-   "nav": 5605.4508,
-   "r": 0.000178,
-   "sigma": 0.00023,
-   "z": 0.774778,
+   "date": "2026-12-22",
+   "nav": 5605.6893,
+   "r": 4.3e-05,
+   "sigma": 0.000227,
+   "z": 0.187627,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "2c04f03fb0ba4c473f30",
+   "published_at": "2026-12-23T21:15:33+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "RIL acquires 50.94% stake in Network18 from six promoter entities for ₹1,779 crore",
+   "link": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "2c04f03fb0ba4c473f30",
+   "label": "neutral",
+   "p_pos": 0.0571,
+   "p_neg": 0.0046,
+   "p_neu": 0.9383,
+   "score": 0.0525,
+   "cluster_size": 1
+  },
+  {
+   "id": "51de152391ae3343cb7d",
+   "published_at": "2026-12-23T18:47:52+05:30",
+   "source": "Mint",
+   "title": "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details",
+   "link": "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "51de152391ae3343cb7d",
+   "label": "neutral",
+   "p_pos": 0.0032,
+   "p_neg": 0.0147,
+   "p_neu": 0.982,
+   "score": -0.0115,
+   "cluster_size": 1
+  },
+  {
+   "id": "4a749c54862f02ae5417",
+   "published_at": "2026-12-23T16:39:33+05:30",
+   "source": "Mint",
+   "title": "Stocks to buy tomorrow, December 24: SBI Securities picks Groww, SJS Enterprises; check target prices",
+   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-december-24-sbi-securities-picks-groww-sjs-enterprises-check-target-prices-11798023932573.html",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "4a749c54862f02ae5417",
+   "label": "neutral",
+   "p_pos": 0.072,
+   "p_neg": 0.0051,
+   "p_neu": 0.9229,
+   "score": 0.067,
+   "cluster_size": 1
+  },
+  {
+   "id": "e8f50da0450b5b39b3eb",
+   "published_at": "2026-12-23T15:36:11+05:30",
+   "source": "Mint",
+   "title": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
+   "link": "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html",
+   "symbols": [
+    "ICICIBANK"
+   ],
+   "cluster_id": "e8f50da0450b5b39b3eb",
+   "label": "neutral",
+   "p_pos": 0.0032,
+   "p_neg": 0.0107,
+   "p_neu": 0.9861,
+   "score": -0.0075,
+   "cluster_size": 1
+  },
+  {
+   "id": "1efa6e5854409474936f",
+   "published_at": "2026-12-23T15:31:00+05:30",
+   "source": "Mint",
+   "title": "ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort",
+   "link": "https://www.livemint.com/market/stock-market-news/itc-hotels-shares-up-45-from-52-week-low-nomura-hikes-target-price-by-17-on-valuation-comfort-expansion-plan-11798019636338.html",
+   "symbols": [
+    "ITC"
+   ],
+   "cluster_id": "1efa6e5854409474936f",
+   "label": "positive",
+   "p_pos": 0.9904,
+   "p_neg": 0.0057,
+   "p_neu": 0.004,
+   "score": 0.9847,
+   "cluster_size": 1
+  },
+  {
+   "id": "81cb94979fd65ba67893",
+   "published_at": "2026-12-23T07:05:14+05:30",
+   "source": "The Economic Times",
+   "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3%",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
+   "symbols": [
+    "HINDUNILVR"
+   ],
+   "cluster_id": "81cb94979fd65ba67893",
+   "label": "positive",
+   "p_pos": 0.9902,
+   "p_neg": 0.0054,
+   "p_neu": 0.0045,
+   "score": 0.9848,
+   "cluster_size": 1
+  },
   {
    "id": "8aa5b082bc8287bb8026",
    "published_at": "2026-12-22T20:43:04+05:30",
@@ -233,23 +335,6 @@
    "p_neg": 0.0066,
    "p_neu": 0.699,
    "score": 0.2877,
-   "cluster_size": 1
-  },
-  {
-   "id": "683e56cba2fe055ef6f4",
-   "published_at": "2026-12-19T15:16:41+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Reliance Industries dissolves China-based subsidiary Radisys Shanghai",
-   "link": "https://www.thehindubusinessline.com/companies/reliance-industries-dissolves-china-based-subsidiary-radisys-shanghai/article71834617.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "683e56cba2fe055ef6f4",
-   "label": "neutral",
-   "p_pos": 0.0045,
-   "p_neg": 0.1484,
-   "p_neu": 0.8471,
-   "score": -0.1439,
    "cluster_size": 1
   }
  ]
