@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-23T19:42:31+00:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-24T19:39:35+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -35,36 +35,70 @@
   {
    "scheme_code": "100822",
    "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-   "date": "2026-12-22",
-   "nav": 176.6055,
-   "r": -0.003817,
-   "sigma": 0.008663,
-   "z": -0.440567,
+   "date": "2026-12-23",
+   "nav": 177.0257,
+   "r": 0.002379,
+   "sigma": 0.008451,
+   "z": 0.281552,
    "flag": false
   },
   {
    "scheme_code": "101758",
    "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-   "date": "2026-12-22",
-   "nav": 64.8106,
-   "r": -0.000615,
-   "sigma": 0.000682,
-   "z": -0.902087,
+   "date": "2026-12-23",
+   "nav": 64.8514,
+   "r": 0.00063,
+   "sigma": 0.000678,
+   "z": 0.928204,
    "flag": false
   },
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-22",
-   "nav": 5605.6893,
-   "r": 4.3e-05,
-   "sigma": 0.000227,
-   "z": 0.187627,
+   "date": "2026-12-23",
+   "nav": 5606.8496,
+   "r": 0.000207,
+   "sigma": 0.00022,
+   "z": 0.940389,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "eb6b386776a77c03286a",
+   "published_at": "2026-12-24T12:59:08+05:30",
+   "source": "Mint",
+   "title": "Merger News: Infosys subsidiary Optimum Achieve Holdings approves amalgamation of these 3 companies | Details of firms",
+   "link": "https://www.livemint.com/market/stock-market-news/merger-news-infosys-subsidiary-optimum-achieve-holdings-approves-amalgamation-of-these-3-companies-details-of-firms-11798096560212.html",
+   "symbols": [
+    "INFY"
+   ],
+   "cluster_id": "eb6b386776a77c03286a",
+   "label": "neutral",
+   "p_pos": 0.0042,
+   "p_neg": 0.0081,
+   "p_neu": 0.9877,
+   "score": -0.0039,
+   "cluster_size": 1
+  },
+  {
+   "id": "d305b8bc7ceb143999fa",
+   "published_at": "2026-12-24T09:59:06+05:30",
+   "source": "The Economic Times",
+   "title": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "d305b8bc7ceb143999fa",
+   "label": "positive",
+   "p_pos": 0.9805,
+   "p_neg": 0.0042,
+   "p_neu": 0.0152,
+   "score": 0.9763,
+   "cluster_size": 1
+  },
   {
    "id": "2c04f03fb0ba4c473f30",
    "published_at": "2026-12-23T21:15:33+05:30",
