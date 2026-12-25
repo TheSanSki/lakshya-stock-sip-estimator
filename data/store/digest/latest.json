@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-24T19:39:35+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-25T19:26:37+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -35,36 +35,106 @@
   {
    "scheme_code": "100822",
    "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth",
-   "date": "2026-12-23",
-   "nav": 177.0257,
-   "r": 0.002379,
-   "sigma": 0.008451,
-   "z": 0.281552,
+   "date": "2026-12-24",
+   "nav": 175.3211,
+   "r": -0.009629,
+   "sigma": 0.008214,
+   "z": -1.172287,
    "flag": false
   },
   {
    "scheme_code": "101758",
    "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
-   "date": "2026-12-23",
-   "nav": 64.8514,
-   "r": 0.00063,
-   "sigma": 0.000678,
-   "z": 0.928204,
+   "date": "2026-12-24",
+   "nav": 64.8731,
+   "r": 0.000335,
+   "sigma": 0.000675,
+   "z": 0.495428,
    "flag": false
   },
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-23",
-   "nav": 5606.8496,
-   "r": 0.000207,
-   "sigma": 0.00022,
-   "z": 0.940389,
+   "date": "2026-12-25",
+   "nav": 5608.4077,
+   "r": 0.000197,
+   "sigma": 0.000214,
+   "z": 0.920545,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "f51a1f93505196fc2832",
+   "published_at": "2026-12-25T16:19:48+05:30",
+   "source": "Mint",
+   "title": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns",
+   "link": "https://www.livemint.com/market/stock-market-news/best-it-stocks-to-buy-in-2027-tcs-infosys-hcl-tech-coforge-others-experts-suggest-10-shares-for-up-to-16-returns-11798190516810.html",
+   "symbols": [
+    "TCS",
+    "INFY"
+   ],
+   "cluster_id": "f51a1f93505196fc2832",
+   "label": "positive",
+   "p_pos": 0.9627,
+   "p_neg": 0.0022,
+   "p_neu": 0.0351,
+   "score": 0.9606,
+   "cluster_size": 1
+  },
+  {
+   "id": "39bb5f6ec66df45bbab2",
+   "published_at": "2026-12-25T14:12:43+05:30",
+   "source": "Mint",
+   "title": "Infosys employees remain on bench for months after training, says report; IT giant makes 60 office hours mandatory",
+   "link": "https://www.livemint.com/companies/news/infosys-employees-remain-on-bench-for-months-after-training-says-report-it-giant-makes-60-office-hours-mandatory-11798187739484.html",
+   "symbols": [
+    "INFY"
+   ],
+   "cluster_id": "39bb5f6ec66df45bbab2",
+   "label": "neutral",
+   "p_pos": 0.0058,
+   "p_neg": 0.2248,
+   "p_neu": 0.7694,
+   "score": -0.219,
+   "cluster_size": 1
+  },
+  {
+   "id": "968eda0d7f7750bd2bb3",
+   "published_at": "2026-12-25T13:40:04+05:30",
+   "source": "Mint",
+   "title": "TCS, TPG step up data centre bet with fresh ₹850 crore investment",
+   "link": "https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "968eda0d7f7750bd2bb3",
+   "label": "positive",
+   "p_pos": 0.8966,
+   "p_neg": 0.0035,
+   "p_neu": 0.0999,
+   "score": 0.8931,
+   "cluster_size": 1
+  },
+  {
+   "id": "8089dfa87d3993cfa2cc",
+   "published_at": "2026-12-25T11:08:37+05:30",
+   "source": "Mint",
+   "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
+   "link": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
+   "symbols": [
+    "SBIN",
+    "ICICIBANK"
+   ],
+   "cluster_id": "8089dfa87d3993cfa2cc",
+   "label": "positive",
+   "p_pos": 0.9869,
+   "p_neg": 0.0039,
+   "p_neu": 0.0092,
+   "score": 0.983,
+   "cluster_size": 1
+  },
   {
    "id": "eb6b386776a77c03286a",
    "published_at": "2026-12-24T12:59:08+05:30",
@@ -267,108 +337,6 @@
    "p_neg": 0.9879,
    "p_neu": 0.0075,
    "score": -0.9833,
-   "cluster_size": 1
-  },
-  {
-   "id": "01dafada918c7199f3aa",
-   "published_at": "2026-12-21T14:59:18+05:30",
-   "source": "Mint",
-   "title": "Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra",
-   "link": "https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "01dafada918c7199f3aa",
-   "label": "positive",
-   "p_pos": 0.9737,
-   "p_neg": 0.0025,
-   "p_neu": 0.0238,
-   "score": 0.9712,
-   "cluster_size": 1
-  },
-  {
-   "id": "451dc142df45383d6d2c",
-   "published_at": "2026-12-21T14:55:21+05:30",
-   "source": "Mint",
-   "title": "HDFC Bank, Nestle India, Godawari Power, Rentomojo and more: Nirmal Bang shares New Year 2027 picks; check targets",
-   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-nestle-india-godawari-power-rentomojo-and-more-nirmal-bang-shares-new-year-2027-picks-check-targets-11797844159678.html",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "451dc142df45383d6d2c",
-   "label": "positive",
-   "p_pos": 0.8962,
-   "p_neg": 0.005,
-   "p_neu": 0.0988,
-   "score": 0.8912,
-   "cluster_size": 1
-  },
-  {
-   "id": "c40ee6438863929cf4d7",
-   "published_at": "2026-12-21T14:44:09+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "HDFC Bank shares dip after flat opening; down 0.39% weekly",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-slip-after-flat-opening/article71840199.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "c40ee6438863929cf4d7",
-   "label": "negative",
-   "p_pos": 0.0037,
-   "p_neg": 0.9894,
-   "p_neu": 0.0069,
-   "score": -0.9858,
-   "cluster_size": 1
-  },
-  {
-   "id": "09001bcd8b57c19a2e32",
-   "published_at": "2026-12-21T12:54:37+05:30",
-   "source": "The Economic Times",
-   "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "09001bcd8b57c19a2e32",
-   "label": "positive",
-   "p_pos": 0.507,
-   "p_neg": 0.0065,
-   "p_neu": 0.4866,
-   "score": 0.5005,
-   "cluster_size": 1
-  },
-  {
-   "id": "2b074bff669b17c5fd81",
-   "published_at": "2026-12-21T12:43:40+05:30",
-   "source": "The Economic Times",
-   "title": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "2b074bff669b17c5fd81",
-   "label": "positive",
-   "p_pos": 0.566,
-   "p_neg": 0.0065,
-   "p_neu": 0.4275,
-   "score": 0.5594,
-   "cluster_size": 1
-  },
-  {
-   "id": "2251e8c074892ea5e206",
-   "published_at": "2026-12-21T11:02:43+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy’s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin",
-   "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "cluster_id": "2251e8c074892ea5e206",
-   "label": "neutral",
-   "p_pos": 0.2944,
-   "p_neg": 0.0066,
-   "p_neu": 0.699,
-   "score": 0.2877,
    "cluster_size": 1
   }
  ]
