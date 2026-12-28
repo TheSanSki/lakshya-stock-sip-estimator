@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-25T19:26:37+00:00",
+ "generated_at": "2026-12-28T23:30:46+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -55,16 +55,189 @@
   {
    "scheme_code": "100868",
    "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-   "date": "2026-12-25",
-   "nav": 5608.4077,
+   "date": "2026-12-27",
+   "nav": 5610.6154,
    "r": 0.000197,
-   "sigma": 0.000214,
-   "z": 0.920545,
+   "sigma": 0.000212,
+   "z": 0.929243,
    "flag": false
   }
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "5f11bc144384d256479a",
+   "published_at": "2026-12-28T21:54:56+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "SBI Funds International to manage $200 million Social Impact Fund",
+   "link": "https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "5f11bc144384d256479a",
+   "label": "neutral",
+   "p_pos": 0.012,
+   "p_neg": 0.0064,
+   "p_neu": 0.9816,
+   "score": 0.0056,
+   "cluster_size": 1
+  },
+  {
+   "id": "6e0cef122991fbb51b1a",
+   "published_at": "2026-12-28T15:17:25+05:30",
+   "source": "Mint",
+   "title": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
+   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "6e0cef122991fbb51b1a",
+   "label": "neutral",
+   "p_pos": 0.0586,
+   "p_neg": 0.3464,
+   "p_neu": 0.595,
+   "score": -0.2878,
+   "cluster_size": 1
+  },
+  {
+   "id": "7617d376f69a0077d3ab",
+   "published_at": "2026-12-28T13:19:17+05:30",
+   "source": "Mint",
+   "title": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
+   "link": "https://www.livemint.com/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "7617d376f69a0077d3ab",
+   "label": "neutral",
+   "p_pos": 0.0705,
+   "p_neg": 0.0061,
+   "p_neu": 0.9234,
+   "score": 0.0644,
+   "cluster_size": 1
+  },
+  {
+   "id": "4b0c184724be1a86b617",
+   "published_at": "2026-12-28T06:46:29+05:30",
+   "source": "Mint",
+   "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
+   "link": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+   "symbols": [
+    "AXISBANK"
+   ],
+   "cluster_id": "4b0c184724be1a86b617",
+   "label": "neutral",
+   "p_pos": 0.0076,
+   "p_neg": 0.4568,
+   "p_neu": 0.5356,
+   "score": -0.4491,
+   "cluster_size": 1
+  },
+  {
+   "id": "7aca0b127bb604453e19",
+   "published_at": "2026-12-27T21:30:27+05:30",
+   "source": "Mint",
+   "title": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
+   "link": "https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html",
+   "symbols": [
+    "INFY",
+    "TCS"
+   ],
+   "cluster_id": "7aca0b127bb604453e19",
+   "label": "positive",
+   "p_pos": 0.4757,
+   "p_neg": 0.1021,
+   "p_neu": 0.4222,
+   "score": 0.3736,
+   "cluster_size": 1
+  },
+  {
+   "id": "ef5278da5ad870d9a0be",
+   "published_at": "2026-12-27T19:35:27+05:30",
+   "source": "Mint",
+   "title": "New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office – Details",
+   "link": "https://www.livemint.com/companies/news/new-infosys-office-attendance-rules-from-january-1-2027-employees-will-now-have-to-spend-6-hours-in-office-details-11798376726963.html",
+   "symbols": [
+    "INFY"
+   ],
+   "cluster_id": "ef5278da5ad870d9a0be",
+   "label": "neutral",
+   "p_pos": 0.0032,
+   "p_neg": 0.0453,
+   "p_neu": 0.9515,
+   "score": -0.0421,
+   "cluster_size": 1
+  },
+  {
+   "id": "a34a6ce0e1c22a512d59",
+   "published_at": "2026-12-26T17:56:00+05:30",
+   "source": "The Economic Times",
+   "title": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "a34a6ce0e1c22a512d59",
+   "label": "positive",
+   "p_pos": 0.7362,
+   "p_neg": 0.011,
+   "p_neu": 0.2529,
+   "score": 0.7252,
+   "cluster_size": 1
+  },
+  {
+   "id": "73b8c1486defcc29ebeb",
+   "published_at": "2026-12-26T14:26:56+05:30",
+   "source": "The Economic Times",
+   "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+   "symbols": [
+    "TCS",
+    "INFY"
+   ],
+   "cluster_id": "73b8c1486defcc29ebeb",
+   "label": "neutral",
+   "p_pos": 0.414,
+   "p_neg": 0.0062,
+   "p_neu": 0.5798,
+   "score": 0.4078,
+   "cluster_size": 1
+  },
+  {
+   "id": "4945363db2085e7e15c1",
+   "published_at": "2026-12-26T10:22:06+05:30",
+   "source": "The Economic Times",
+   "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+   "symbols": [
+    "INFY",
+    "HDFCBANK"
+   ],
+   "cluster_id": "4945363db2085e7e15c1",
+   "label": "negative",
+   "p_pos": 0.0037,
+   "p_neg": 0.9847,
+   "p_neu": 0.0116,
+   "score": -0.9809,
+   "cluster_size": 1
+  },
+  {
+   "id": "160d531f8ad76f15e3d6",
+   "published_at": "2026-12-26T09:50:11+05:30",
+   "source": "The Economic Times",
+   "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "160d531f8ad76f15e3d6",
+   "label": "neutral",
+   "p_pos": 0.0605,
+   "p_neg": 0.0472,
+   "p_neu": 0.8923,
+   "score": 0.0132,
+   "cluster_size": 1
+  },
   {
    "id": "f51a1f93505196fc2832",
    "published_at": "2026-12-25T16:19:48+05:30",
@@ -133,210 +306,6 @@
    "p_neg": 0.0039,
    "p_neu": 0.0092,
    "score": 0.983,
-   "cluster_size": 1
-  },
-  {
-   "id": "eb6b386776a77c03286a",
-   "published_at": "2026-12-24T12:59:08+05:30",
-   "source": "Mint",
-   "title": "Merger News: Infosys subsidiary Optimum Achieve Holdings approves amalgamation of these 3 companies | Details of firms",
-   "link": "https://www.livemint.com/market/stock-market-news/merger-news-infosys-subsidiary-optimum-achieve-holdings-approves-amalgamation-of-these-3-companies-details-of-firms-11798096560212.html",
-   "symbols": [
-    "INFY"
-   ],
-   "cluster_id": "eb6b386776a77c03286a",
-   "label": "neutral",
-   "p_pos": 0.0042,
-   "p_neg": 0.0081,
-   "p_neu": 0.9877,
-   "score": -0.0039,
-   "cluster_size": 1
-  },
-  {
-   "id": "d305b8bc7ceb143999fa",
-   "published_at": "2026-12-24T09:59:06+05:30",
-   "source": "The Economic Times",
-   "title": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "d305b8bc7ceb143999fa",
-   "label": "positive",
-   "p_pos": 0.9805,
-   "p_neg": 0.0042,
-   "p_neu": 0.0152,
-   "score": 0.9763,
-   "cluster_size": 1
-  },
-  {
-   "id": "2c04f03fb0ba4c473f30",
-   "published_at": "2026-12-23T21:15:33+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "RIL acquires 50.94% stake in Network18 from six promoter entities for ₹1,779 crore",
-   "link": "https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "cluster_id": "2c04f03fb0ba4c473f30",
-   "label": "neutral",
-   "p_pos": 0.0571,
-   "p_neg": 0.0046,
-   "p_neu": 0.9383,
-   "score": 0.0525,
-   "cluster_size": 1
-  },
-  {
-   "id": "51de152391ae3343cb7d",
-   "published_at": "2026-12-23T18:47:52+05:30",
-   "source": "Mint",
-   "title": "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details",
-   "link": "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html",
-   "symbols": [
-    "TCS"
-   ],
-   "cluster_id": "51de152391ae3343cb7d",
-   "label": "neutral",
-   "p_pos": 0.0032,
-   "p_neg": 0.0147,
-   "p_neu": 0.982,
-   "score": -0.0115,
-   "cluster_size": 1
-  },
-  {
-   "id": "4a749c54862f02ae5417",
-   "published_at": "2026-12-23T16:39:33+05:30",
-   "source": "Mint",
-   "title": "Stocks to buy tomorrow, December 24: SBI Securities picks Groww, SJS Enterprises; check target prices",
-   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-december-24-sbi-securities-picks-groww-sjs-enterprises-check-target-prices-11798023932573.html",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "4a749c54862f02ae5417",
-   "label": "neutral",
-   "p_pos": 0.072,
-   "p_neg": 0.0051,
-   "p_neu": 0.9229,
-   "score": 0.067,
-   "cluster_size": 1
-  },
-  {
-   "id": "e8f50da0450b5b39b3eb",
-   "published_at": "2026-12-23T15:36:11+05:30",
-   "source": "Mint",
-   "title": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
-   "link": "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html",
-   "symbols": [
-    "ICICIBANK"
-   ],
-   "cluster_id": "e8f50da0450b5b39b3eb",
-   "label": "neutral",
-   "p_pos": 0.0032,
-   "p_neg": 0.0107,
-   "p_neu": 0.9861,
-   "score": -0.0075,
-   "cluster_size": 1
-  },
-  {
-   "id": "1efa6e5854409474936f",
-   "published_at": "2026-12-23T15:31:00+05:30",
-   "source": "Mint",
-   "title": "ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort",
-   "link": "https://www.livemint.com/market/stock-market-news/itc-hotels-shares-up-45-from-52-week-low-nomura-hikes-target-price-by-17-on-valuation-comfort-expansion-plan-11798019636338.html",
-   "symbols": [
-    "ITC"
-   ],
-   "cluster_id": "1efa6e5854409474936f",
-   "label": "positive",
-   "p_pos": 0.9904,
-   "p_neg": 0.0057,
-   "p_neu": 0.004,
-   "score": 0.9847,
-   "cluster_size": 1
-  },
-  {
-   "id": "81cb94979fd65ba67893",
-   "published_at": "2026-12-23T07:05:14+05:30",
-   "source": "The Economic Times",
-   "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3%",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
-   "symbols": [
-    "HINDUNILVR"
-   ],
-   "cluster_id": "81cb94979fd65ba67893",
-   "label": "positive",
-   "p_pos": 0.9902,
-   "p_neg": 0.0054,
-   "p_neu": 0.0045,
-   "score": 0.9848,
-   "cluster_size": 1
-  },
-  {
-   "id": "8aa5b082bc8287bb8026",
-   "published_at": "2026-12-22T20:43:04+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "Airtel launches IPTV in Chandigarh starting at ₹599/ month",
-   "link": "https://www.thehindubusinessline.com/info-tech/airtel-launches-iptv-in-chandigarh-starting-at-599-month/article71846014.ece",
-   "symbols": [
-    "BHARTIARTL"
-   ],
-   "cluster_id": "8aa5b082bc8287bb8026",
-   "label": "neutral",
-   "p_pos": 0.0108,
-   "p_neg": 0.0042,
-   "p_neu": 0.985,
-   "score": 0.0065,
-   "cluster_size": 1
-  },
-  {
-   "id": "3808bbceb93e392e66df",
-   "published_at": "2026-12-22T20:38:43+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "HDFC Bank shares slip as sellers dominate",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-sellers-dominate/article71844428.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "3808bbceb93e392e66df",
-   "label": "negative",
-   "p_pos": 0.0025,
-   "p_neg": 0.9887,
-   "p_neu": 0.0087,
-   "score": -0.9862,
-   "cluster_size": 1
-  },
-  {
-   "id": "bbb84ab88b98b8b2f97f",
-   "published_at": "2026-12-22T09:51:01+05:30",
-   "source": "The Economic Times",
-   "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
-   "symbols": [
-    "INFY"
-   ],
-   "cluster_id": "bbb84ab88b98b8b2f97f",
-   "label": "negative",
-   "p_pos": 0.0032,
-   "p_neg": 0.9857,
-   "p_neu": 0.0111,
-   "score": -0.9826,
-   "cluster_size": 1
-  },
-  {
-   "id": "fa2c6cd10e4e1229afb1",
-   "published_at": "2026-12-22T07:01:24+05:30",
-   "source": "The Economic Times",
-   "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "fa2c6cd10e4e1229afb1",
-   "label": "negative",
-   "p_pos": 0.0046,
-   "p_neg": 0.9879,
-   "p_neu": 0.0075,
-   "score": -0.9833,
    "cluster_size": 1
   }
  ]

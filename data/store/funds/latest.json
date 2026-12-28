@@ -22,11 +22,11 @@
  {
   "scheme_code": "100868",
   "name": "HDFC Liquid Fund - Regular Plan - Growth Option",
-  "date": "2026-12-25",
-  "nav": 5608.4077,
+  "date": "2026-12-27",
+  "nav": 5610.6154,
   "r": 0.000197,
-  "sigma": 0.000214,
-  "z": 0.920545,
+  "sigma": 0.000212,
+  "z": 0.929243,
   "flag": false
  }
 ]
