@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-28T23:30:46+00:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-29T20:57:00+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -65,6 +65,143 @@
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "34766533e05fd0d9e45a",
+   "published_at": "2026-12-30T00:43:35+05:30",
+   "source": "Mint",
+   "title": "Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps",
+   "link": "https://www.livemint.com/companies/news/will-businesses-risk-losing-itc-over-rcm-lapses-from-jan-2027-experts-explain-potential-e-invoicing-compliance-gaps-11798568661764.html",
+   "symbols": [
+    "ITC"
+   ],
+   "cluster_id": "34766533e05fd0d9e45a",
+   "label": "negative",
+   "p_pos": 0.0055,
+   "p_neg": 0.7397,
+   "p_neu": 0.2548,
+   "score": -0.7342,
+   "cluster_size": 1
+  },
+  {
+   "id": "7651b3fe42a7d1daaf98",
+   "published_at": "2026-12-29T22:17:05+05:30",
+   "source": "Mint",
+   "title": "Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma?",
+   "link": "https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "cluster_id": "7651b3fe42a7d1daaf98",
+   "label": "neutral",
+   "p_pos": 0.0131,
+   "p_neg": 0.0072,
+   "p_neu": 0.9797,
+   "score": 0.0059,
+   "cluster_size": 1
+  },
+  {
+   "id": "4b0ebae0ff2b7fc902d0",
+   "published_at": "2026-12-29T20:17:28+05:30",
+   "source": "Mint",
+   "title": "HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?",
+   "link": "https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "4b0ebae0ff2b7fc902d0",
+   "label": "neutral",
+   "p_pos": 0.0129,
+   "p_neg": 0.1676,
+   "p_neu": 0.8195,
+   "score": -0.1547,
+   "cluster_size": 1
+  },
+  {
+   "id": "7e8e9b4ff58c1a19b379",
+   "published_at": "2026-12-29T18:43:04+05:30",
+   "source": "Mint",
+   "title": "Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods | Check target price",
+   "link": "https://www.livemint.com/market/stock-market-news/mukul-agrawal-portfolio-stock-up-440-in-5-years-sbi-sec-bullish-on-daawat-rice-maker-lt-foods-check-target-price-11798549753937.html",
+   "symbols": [
+    "SBIN",
+    "LT"
+   ],
+   "cluster_id": "7e8e9b4ff58c1a19b379",
+   "label": "positive",
+   "p_pos": 0.9902,
+   "p_neg": 0.0053,
+   "p_neu": 0.0045,
+   "score": 0.9849,
+   "cluster_size": 1
+  },
+  {
+   "id": "17f54faedb76aaf956fd",
+   "published_at": "2026-12-29T17:14:28+05:30",
+   "source": "Mint",
+   "title": "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
+   "link": "https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "17f54faedb76aaf956fd",
+   "label": "negative",
+   "p_pos": 0.0093,
+   "p_neg": 0.606,
+   "p_neu": 0.3847,
+   "score": -0.5966,
+   "cluster_size": 1
+  },
+  {
+   "id": "3a5c234db002c8ee49c3",
+   "published_at": "2026-12-29T13:26:56+05:30",
+   "source": "Mint",
+   "title": "SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike",
+   "link": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "3a5c234db002c8ee49c3",
+   "label": "positive",
+   "p_pos": 0.988,
+   "p_neg": 0.0048,
+   "p_neu": 0.0072,
+   "score": 0.9832,
+   "cluster_size": 1
+  },
+  {
+   "id": "e13ab9cf4bd3964a10ba",
+   "published_at": "2026-12-29T12:26:21+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "HDFC Bank falls, annual streak at risk",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "e13ab9cf4bd3964a10ba",
+   "label": "negative",
+   "p_pos": 0.0034,
+   "p_neg": 0.9889,
+   "p_neu": 0.0077,
+   "score": -0.9855,
+   "cluster_size": 1
+  },
+  {
+   "id": "3d808d00c0e804ab371d",
+   "published_at": "2026-12-29T09:10:28+05:30",
+   "source": "Mint",
+   "title": "SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents | Details",
+   "link": "https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "3d808d00c0e804ab371d",
+   "label": "neutral",
+   "p_pos": 0.019,
+   "p_neg": 0.0224,
+   "p_neu": 0.9586,
+   "score": -0.0033,
+   "cluster_size": 1
+  },
   {
    "id": "5f11bc144384d256479a",
    "published_at": "2026-12-28T21:54:56+05:30",
@@ -236,76 +373,6 @@
    "p_neg": 0.0472,
    "p_neu": 0.8923,
    "score": 0.0132,
-   "cluster_size": 1
-  },
-  {
-   "id": "f51a1f93505196fc2832",
-   "published_at": "2026-12-25T16:19:48+05:30",
-   "source": "Mint",
-   "title": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns",
-   "link": "https://www.livemint.com/market/stock-market-news/best-it-stocks-to-buy-in-2027-tcs-infosys-hcl-tech-coforge-others-experts-suggest-10-shares-for-up-to-16-returns-11798190516810.html",
-   "symbols": [
-    "TCS",
-    "INFY"
-   ],
-   "cluster_id": "f51a1f93505196fc2832",
-   "label": "positive",
-   "p_pos": 0.9627,
-   "p_neg": 0.0022,
-   "p_neu": 0.0351,
-   "score": 0.9606,
-   "cluster_size": 1
-  },
-  {
-   "id": "39bb5f6ec66df45bbab2",
-   "published_at": "2026-12-25T14:12:43+05:30",
-   "source": "Mint",
-   "title": "Infosys employees remain on bench for months after training, says report; IT giant makes 60 office hours mandatory",
-   "link": "https://www.livemint.com/companies/news/infosys-employees-remain-on-bench-for-months-after-training-says-report-it-giant-makes-60-office-hours-mandatory-11798187739484.html",
-   "symbols": [
-    "INFY"
-   ],
-   "cluster_id": "39bb5f6ec66df45bbab2",
-   "label": "neutral",
-   "p_pos": 0.0058,
-   "p_neg": 0.2248,
-   "p_neu": 0.7694,
-   "score": -0.219,
-   "cluster_size": 1
-  },
-  {
-   "id": "968eda0d7f7750bd2bb3",
-   "published_at": "2026-12-25T13:40:04+05:30",
-   "source": "Mint",
-   "title": "TCS, TPG step up data centre bet with fresh ₹850 crore investment",
-   "link": "https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html",
-   "symbols": [
-    "TCS"
-   ],
-   "cluster_id": "968eda0d7f7750bd2bb3",
-   "label": "positive",
-   "p_pos": 0.8966,
-   "p_neg": 0.0035,
-   "p_neu": 0.0999,
-   "score": 0.8931,
-   "cluster_size": 1
-  },
-  {
-   "id": "8089dfa87d3993cfa2cc",
-   "published_at": "2026-12-25T11:08:37+05:30",
-   "source": "Mint",
-   "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
-   "link": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
-   "symbols": [
-    "SBIN",
-    "ICICIBANK"
-   ],
-   "cluster_id": "8089dfa87d3993cfa2cc",
-   "label": "positive",
-   "p_pos": 0.9869,
-   "p_neg": 0.0039,
-   "p_neu": 0.0092,
-   "score": 0.983,
    "cluster_size": 1
   }
  ]
