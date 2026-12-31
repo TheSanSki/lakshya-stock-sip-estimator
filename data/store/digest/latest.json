@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-30T23:36:05+00:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-31T20:40:48+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -65,6 +65,126 @@
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "24e61462fe162c9e17fe",
+   "published_at": "2026-12-31T19:41:02+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "TCS shares gain 3% ahead of January 12 results",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "24e61462fe162c9e17fe",
+   "label": "positive",
+   "p_pos": 0.9908,
+   "p_neg": 0.0049,
+   "p_neu": 0.0043,
+   "score": 0.9859,
+   "cluster_size": 1
+  },
+  {
+   "id": "6d362b0194a36c6f99b5",
+   "published_at": "2026-12-31T17:29:48+05:30",
+   "source": "The Economic Times",
+   "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
+   "symbols": [
+    "AXISBANK"
+   ],
+   "cluster_id": "6d362b0194a36c6f99b5",
+   "label": "neutral",
+   "p_pos": 0.0045,
+   "p_neg": 0.0071,
+   "p_neu": 0.9884,
+   "score": -0.0026,
+   "cluster_size": 1
+  },
+  {
+   "id": "379b6768a1081b7abaac",
+   "published_at": "2026-12-31T15:57:03+05:30",
+   "source": "Mint",
+   "title": "IPO market 2026: 141 companies raise record ₹1.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list",
+   "link": "https://www.livemint.com/market/ipo/ipo-market-2026-141-companies-raise-record-rs-1-98-lakh-crore-jio-platforms-nse-sbi-funds-top-the-list-11798711785853.html",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "379b6768a1081b7abaac",
+   "label": "positive",
+   "p_pos": 0.7469,
+   "p_neg": 0.0041,
+   "p_neu": 0.249,
+   "score": 0.7427,
+   "cluster_size": 1
+  },
+  {
+   "id": "96bba1c44fcd07430b1e",
+   "published_at": "2026-12-31T15:00:54+05:30",
+   "source": "Mint",
+   "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
+   "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "96bba1c44fcd07430b1e",
+   "label": "positive",
+   "p_pos": 0.9806,
+   "p_neg": 0.0043,
+   "p_neu": 0.0151,
+   "score": 0.9763,
+   "cluster_size": 1
+  },
+  {
+   "id": "3d2b14f858dc59e50e05",
+   "published_at": "2026-12-31T13:25:34+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "HDFC Bank shares gain on year’s last day",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-gain-on-years-last-day/article71875798.ece",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "3d2b14f858dc59e50e05",
+   "label": "positive",
+   "p_pos": 0.9897,
+   "p_neg": 0.0059,
+   "p_neu": 0.0044,
+   "score": 0.9838,
+   "cluster_size": 1
+  },
+  {
+   "id": "e3d1ef51c88dc9d66b32",
+   "published_at": "2026-12-31T12:13:23+05:30",
+   "source": "Mint",
+   "title": "New Infosys Gratuity Policy from 1 January 2027: How will employees' benefits change? All details here",
+   "link": "https://www.livemint.com/companies/news/new-infosys-gratuity-policy-from-jan-1-2027-how-employees-benefits-will-change-all-details-here-11798697106186.html",
+   "symbols": [
+    "INFY"
+   ],
+   "cluster_id": "e3d1ef51c88dc9d66b32",
+   "label": "neutral",
+   "p_pos": 0.0036,
+   "p_neg": 0.0164,
+   "p_neu": 0.98,
+   "score": -0.0128,
+   "cluster_size": 1
+  },
+  {
+   "id": "dc2ac1780f61b40fdc23",
+   "published_at": "2026-12-31T11:13:48+05:30",
+   "source": "The Economic Times",
+   "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+   "symbols": [
+    "ITC",
+    "HINDUNILVR"
+   ],
+   "cluster_id": "dc2ac1780f61b40fdc23",
+   "label": "positive",
+   "p_pos": 0.9658,
+   "p_neg": 0.0046,
+   "p_neu": 0.0296,
+   "score": 0.9612,
+   "cluster_size": 1
+  },
   {
    "id": "4a7198f80e5c2dcc8407",
    "published_at": "2026-12-30T23:23:37+05:30",
@@ -458,41 +578,6 @@
    "p_neg": 0.4568,
    "p_neu": 0.5356,
    "score": -0.4491,
-   "cluster_size": 1
-  },
-  {
-   "id": "7aca0b127bb604453e19",
-   "published_at": "2026-12-27T21:30:27+05:30",
-   "source": "Mint",
-   "title": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
-   "link": "https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html",
-   "symbols": [
-    "INFY",
-    "TCS"
-   ],
-   "cluster_id": "7aca0b127bb604453e19",
-   "label": "positive",
-   "p_pos": 0.4757,
-   "p_neg": 0.1021,
-   "p_neu": 0.4222,
-   "score": 0.3736,
-   "cluster_size": 1
-  },
-  {
-   "id": "ef5278da5ad870d9a0be",
-   "published_at": "2026-12-27T19:35:27+05:30",
-   "source": "Mint",
-   "title": "New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office – Details",
-   "link": "https://www.livemint.com/companies/news/new-infosys-office-attendance-rules-from-january-1-2027-employees-will-now-have-to-spend-6-hours-in-office-details-11798376726963.html",
-   "symbols": [
-    "INFY"
-   ],
-   "cluster_id": "ef5278da5ad870d9a0be",
-   "label": "neutral",
-   "p_pos": 0.0032,
-   "p_neg": 0.0453,
-   "p_neu": 0.9515,
-   "score": -0.0421,
    "cluster_size": 1
   }
  ]
