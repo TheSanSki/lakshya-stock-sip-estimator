@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-31T20:40:48+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2027-01-01T21:00:16+00:00",
  "mode": "public",
  "stale": {
   "prices": false,
@@ -65,6 +65,91 @@
  ],
  "announcements": [],
  "news": [
+  {
+   "id": "a2277c065d32d8b961d8",
+   "published_at": "2027-01-01T18:48:15+05:30",
+   "source": "The Hindu BusinessLine",
+   "title": "HDFC Bank shares slip on first trading session of 2027",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-trade-lower-on-first-trading-day-of-2027/article71879687.ece",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "cluster_id": "a2277c065d32d8b961d8",
+   "label": "negative",
+   "p_pos": 0.0024,
+   "p_neg": 0.988,
+   "p_neu": 0.0096,
+   "score": -0.9856,
+   "cluster_size": 1
+  },
+  {
+   "id": "b274d7048490151f6309",
+   "published_at": "2027-01-01T17:20:35+05:30",
+   "source": "Mint",
+   "title": "Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4–6%",
+   "link": "https://www.livemint.com/companies/news/long-bench-time-costs-infosys-staff-dearly-more-employees-hit-with-low-ratings-pip-risk-as-hikes-average-46-11798803353939.html",
+   "symbols": [
+    "INFY"
+   ],
+   "cluster_id": "b274d7048490151f6309",
+   "label": "negative",
+   "p_pos": 0.0044,
+   "p_neg": 0.9744,
+   "p_neu": 0.0212,
+   "score": -0.97,
+   "cluster_size": 1
+  },
+  {
+   "id": "73389bb1c58e916c862e",
+   "published_at": "2027-01-01T16:14:42+05:30",
+   "source": "Mint",
+   "title": "ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details",
+   "link": "https://www.livemint.com/market/stock-market-news/itc-hotels-indian-hotels-leela-palaces-lemon-tree-elara-capital-sets-target-prices-for-hospitality-stocks-details-11798799554074.html",
+   "symbols": [
+    "ITC"
+   ],
+   "cluster_id": "73389bb1c58e916c862e",
+   "label": "neutral",
+   "p_pos": 0.0054,
+   "p_neg": 0.0075,
+   "p_neu": 0.987,
+   "score": -0.0021,
+   "cluster_size": 1
+  },
+  {
+   "id": "325600ae5ec91db67ae8",
+   "published_at": "2027-01-01T13:13:28+05:30",
+   "source": "Mint",
+   "title": "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates",
+   "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-buyback-split-in-january-2027-tcs-sheetal-cool-products-shukra-medtech-more-check-record-dates-11798785769204.html",
+   "symbols": [
+    "TCS"
+   ],
+   "cluster_id": "325600ae5ec91db67ae8",
+   "label": "neutral",
+   "p_pos": 0.1761,
+   "p_neg": 0.0111,
+   "p_neu": 0.8127,
+   "score": 0.165,
+   "cluster_size": 1
+  },
+  {
+   "id": "338b8910961fccbd2134",
+   "published_at": "2027-01-01T07:27:46+05:30",
+   "source": "The Economic Times",
+   "title": "Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300 on 2027's 1st day; Adani Ports, SBI Life drop up to 3%",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+   "symbols": [
+    "SBIN"
+   ],
+   "cluster_id": "338b8910961fccbd2134",
+   "label": "negative",
+   "p_pos": 0.0036,
+   "p_neg": 0.9902,
+   "p_neu": 0.0062,
+   "score": -0.9866,
+   "cluster_size": 1
+  },
   {
    "id": "24e61462fe162c9e17fe",
    "published_at": "2026-12-31T19:41:02+05:30",
@@ -493,91 +578,6 @@
    "p_neg": 0.9889,
    "p_neu": 0.0077,
    "score": -0.9855,
-   "cluster_size": 1
-  },
-  {
-   "id": "3d808d00c0e804ab371d",
-   "published_at": "2026-12-29T09:10:28+05:30",
-   "source": "Mint",
-   "title": "SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents | Details",
-   "link": "https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "3d808d00c0e804ab371d",
-   "label": "neutral",
-   "p_pos": 0.019,
-   "p_neg": 0.0224,
-   "p_neu": 0.9586,
-   "score": -0.0033,
-   "cluster_size": 1
-  },
-  {
-   "id": "5f11bc144384d256479a",
-   "published_at": "2026-12-28T21:54:56+05:30",
-   "source": "The Hindu BusinessLine",
-   "title": "SBI Funds International to manage $200 million Social Impact Fund",
-   "link": "https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "5f11bc144384d256479a",
-   "label": "neutral",
-   "p_pos": 0.012,
-   "p_neg": 0.0064,
-   "p_neu": 0.9816,
-   "score": 0.0056,
-   "cluster_size": 1
-  },
-  {
-   "id": "6e0cef122991fbb51b1a",
-   "published_at": "2026-12-28T15:17:25+05:30",
-   "source": "Mint",
-   "title": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
-   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "cluster_id": "6e0cef122991fbb51b1a",
-   "label": "neutral",
-   "p_pos": 0.0586,
-   "p_neg": 0.3464,
-   "p_neu": 0.595,
-   "score": -0.2878,
-   "cluster_size": 1
-  },
-  {
-   "id": "7617d376f69a0077d3ab",
-   "published_at": "2026-12-28T13:19:17+05:30",
-   "source": "Mint",
-   "title": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
-   "link": "https://www.livemint.com/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
-   "symbols": [
-    "SBIN"
-   ],
-   "cluster_id": "7617d376f69a0077d3ab",
-   "label": "neutral",
-   "p_pos": 0.0705,
-   "p_neg": 0.0061,
-   "p_neu": 0.9234,
-   "score": 0.0644,
-   "cluster_size": 1
-  },
-  {
-   "id": "4b0c184724be1a86b617",
-   "published_at": "2026-12-28T06:46:29+05:30",
-   "source": "Mint",
-   "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
-   "link": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
-   "symbols": [
-    "AXISBANK"
-   ],
-   "cluster_id": "4b0c184724be1a86b617",
-   "label": "neutral",
-   "p_pos": 0.0076,
-   "p_neg": 0.4568,
-   "p_neu": 0.5356,
-   "score": -0.4491,
    "cluster_size": 1
   }
  ]
